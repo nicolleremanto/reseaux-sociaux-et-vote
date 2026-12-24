@@ -1,0 +1,12 @@
+# Python >= 3.11
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+pyarrow>=15.0          # tables en parquet
+requests>=2.31
+matplotlib>=3.8
+pyreadstat>=1.2        # enquêtes au format SPSS
+rdata>=0.11            # base V-Party, publiée au format R
+jupyter>=1.0
+pytest>=8.0
+statsmodels>=0.14      # tests seulement : contre-vérification des régressions
