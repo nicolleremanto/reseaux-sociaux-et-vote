@@ -1,0 +1,82 @@
+{
+ "articles/PMC10396953.xml": {
+  "octets": 141211,
+  "sha256": "a5dc8c112b64824e9f1808ea90e629698bc24a90abd4f7307d08ee51d7827d45"
+ },
+ "articles/PMC11126999.xml": {
+  "octets": 155275,
+  "sha256": "3fe5dd4a1412a9bd07217c362255286e3f9316feada87259b52d462b98dbc448"
+ },
+ "articles/PMC11461047.xml": {
+  "octets": 98375,
+  "sha256": "a65e820d128a7e3cabe9e6cc537ecc230386d281721a7e681f877273ff0b19ad"
+ },
+ "articles/PMC13061628.xml": {
+  "octets": 149527,
+  "sha256": "292ddd61c26cdca5d2976d93956c179560d2634d6974ee358f9ae8d9fbf1e83a"
+ },
+ "articles/PMC3834737.xml": {
+  "octets": 51085,
+  "sha256": "d4bafc1abec8545011bff89bbde96364627857b39d5c917a410721dd1abecf3d"
+ },
+ "articles/PMC8237683.xml": {
+  "octets": 122696,
+  "sha256": "d7d807e70bd240e8b4fb9abe2939654ade66ce2d04e174bdfde4c2d56c1bd5b2"
+ },
+ "articles/PMC9829855.xml": {
+  "octets": 105728,
+  "sha256": "2d30672fe015e2cb575fd9288365e2c01e8ddb79d95a4ae5348772e3ffddcdf6"
+ },
+ "articles/resumes.txt": {
+  "octets": 57372,
+  "sha256": "1cbbca98ce6474a8018b8a518e88dd29ffec284a8efd1d86b7d4a893e0c02fa0"
+ },
+ "enquetes/Argentine.sav": {
+  "octets": 789270,
+  "sha256": "d8e8f1e78b6ef063740d2dfdf0a149c286ef9e22821fdf8ae0bb983619e880d9"
+ },
+ "enquetes/Brésil.sav": {
+  "octets": 784654,
+  "sha256": "77aaddf855517659bcc8de0c95d968bdbc05159fed0851bd6aec5f44c46e2a7b"
+ },
+ "enquetes/Espagne.sav": {
+  "octets": 372416,
+  "sha256": "4773edf7d7f690564908b5a151b5f368a86a199e9b1c6422ad39a2371702ac6e"
+ },
+ "enquetes/France.sav": {
+  "octets": 356487,
+  "sha256": "ffc6c8eb4e05cdcea34e8594714364a198c590e76b531783422545d0d90e7b0d"
+ },
+ "enquetes/Pologne.sav": {
+  "octets": 299704,
+  "sha256": "b1eda3ca75f7d5c2d20e0c853348496aea8a69eafd2f3b9d434f356226e301ab"
+ },
+ "facebook/baseline_slim.csv": {
+  "octets": 1570492,
+  "sha256": "337c0c7531625818ec069ea1006b9bde854e0bdc723bae1ac4afc32d1b4ccba2"
+ },
+ "facebook/endline.csv": {
+  "octets": 3480114,
+  "sha256": "f561340f91b02fabf31f617527b7d0c2498d9be4dd26b65816156fdd48a726c8"
+ },
+ "pays/internet.csv": {
+  "octets": 175640,
+  "sha256": "fa47251d5a7378dfd9349a196bbb6a202158caf103c300cdcdf09b1da1c6d4f7"
+ },
+ "pays/vparty.RData": {
+  "octets": 3356399,
+  "sha256": "a4bde75e84c01ddfe5fc1fe8b32a87df2c13158eb658769f8a4ceb8f3ca5b964"
+ },
+ "reddit/discussions_anon.csv": {
+  "octets": 2351181,
+  "sha256": "0197de22a7ecd23dd96280617f07d76001903030bfc4cf374d63a57238148d94"
+ },
+ "reddit/post_surveys_anon.csv": {
+  "octets": 986375,
+  "sha256": "10712e8e48ec3b7e832dff68aa558cc27d1f551b4da769044f51e86237bff21e"
+ },
+ "reddit/pre_survey_anon.csv": {
+  "octets": 260309,
+  "sha256": "500831d85502da6ba0a66577b0404c5e6a32d362694299a6258bb605b6d48e6f"
+ }
+}

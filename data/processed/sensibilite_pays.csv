@@ -1,0 +1,8 @@
+modele,critere,variable,effet,bas,haut,es,p,n,pays,variante
++ pays et années,score,internet,0.2007,-0.45388,0.85528,0.33043,0.5448,713,115,modèle principal
++ pays et années,part_populiste,internet,0.46374,-0.77808,1.70556,0.62687,0.46096,713,115,part des partis populistes
++ pays et années,score,internet,0.77358,-0.18811,1.73527,0.46489,0.10968,198,24,Europe de l'Ouest et Amérique du Nord
++ pays et années,score,internet,0.3274,-0.5068,1.16161,0.4199,0.4376,515,91,reste du monde
++ pays et années,score,internet,-0.30548,-1.59501,0.98404,0.65049,0.63958,401,108,depuis 2004 (naissance de Facebook)
++ pays et années,score,internet,0.2161,-0.51968,0.95187,0.37111,0.56161,569,107,au moins 80 % des voix décrites
++ pays et années,score,internet_futur,0.1413,-0.44662,0.72922,0.29678,0.63491,705,115,témoin : internet cinq ans plus tard

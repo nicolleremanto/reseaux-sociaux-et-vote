@@ -1,0 +1,23 @@
+contrôle,constat,statut,commentaire
+unicité des participants (Facebook),"2823 lignes, 0 doublon(s)",ok,
+unicité des participants (Reddit),"788 lignes, 0 doublon(s)",ok,
+unicité des avis,"4761 lignes, 0 doublon(s)",ok,
+unicité des scrutins,"713 lignes, 0 doublon(s)",ok,
+"valeurs dans leur échelle, Facebook",0 hors bornes sur 4 variables,ok,
+"valeurs dans leur échelle, enquêtes",0 hors bornes sur 12 variables,ok,
+"valeurs dans leur échelle, Reddit",0 hors bornes sur 2 variables,ok,
+"valeurs dans leur échelle, pays",0 hors bornes sur 3 variables,ok,
+témoin positif : le temps passé sur Facebook chute,"-71 minutes par jour, sur 81",ok,
+groupes tirés au sort semblables au départ,écart maximal +0.03 écart-type (diplômé du supérieur),ok,
+réponses manquantes semblables dans les deux groupes,0.6 % et 0.0 %,ok,
+corrigé du quiz plausible,corrélation 0.56 avec l'intérêt pour la politique,ok,"corrigé absent des fichiers publics, reconstitué"
+camp déclaré et vote concordent,56 % des républicains votent républicain,ok,
+équilibre politique de l'échantillon,64 % proches des démocrates,alerte,"échantillon recruté en ligne, pas représentatif des États-Unis"
+vote déclaré contre résultats de 2022,écart maximal +2.6 points (Le Pen),ok,
+poids de sondage,"moyenne 1.00 à 1.00, maximum 5.2",ok,
+échelles de même sens dans les cinq pays,corrélation minimale 0.63 (Argentine),ok,
+commentaires de personnes non inscrites,3 personne(s),alerte,écartées de l'analyse de qui parle
+l'accès à internet progresse partout,0 pays en recul sur 115,ok,
+aucune grande liste sans note d'expert,la plus grande : 19 % des voix,ok,
+score populiste de pays repères,5 justes sur 5,ok,"Bolivie et Venezuela au-dessus de la médiane depuis 2000 ; Allemagne, Suède et Pays-Bas en dessous"
+extraits d'études retrouvés mot pour mot,44 sur 44,ok,

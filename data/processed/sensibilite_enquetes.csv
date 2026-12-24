@@ -1,0 +1,71 @@
+pays,critere,item,specification,effet,bas,haut,es,p,n,variante
+France,complot,Q15_119,+ confiance dans les institutions,1.17439,0.95775,1.39103,0.11044,0.0,1537,modèle principal
+Espagne,complot,Q15_119,+ confiance dans les institutions,0.55134,0.30656,0.79613,0.12479,1e-05,1553,modèle principal
+Pologne,complot,Q15_119,+ confiance dans les institutions,0.29318,0.03556,0.5508,0.13133,0.02574,1394,modèle principal
+Brésil,complot,Q15_119,+ confiance dans les institutions,0.42113,0.2098,0.63245,0.10773,0.0001,1504,modèle principal
+Argentine,complot,Q15_119,+ confiance dans les institutions,0.03063,-0.19262,0.25388,0.11381,0.78789,1506,modèle principal
+France,populisme,Q15_119,+ confiance dans les institutions,0.5321,0.31799,0.74621,0.10915,0.0,1537,modèle principal
+Espagne,populisme,Q15_119,+ confiance dans les institutions,0.64169,0.41921,0.86416,0.11342,0.0,1553,modèle principal
+Pologne,populisme,Q15_119,+ confiance dans les institutions,0.48222,0.22829,0.73614,0.12944,0.0002,1394,modèle principal
+Brésil,populisme,Q15_119,+ confiance dans les institutions,0.15524,-0.03604,0.34653,0.09752,0.11161,1504,modèle principal
+Argentine,populisme,Q15_119,+ confiance dans les institutions,0.20835,0.00365,0.41304,0.10435,0.04606,1506,modèle principal
+France,complot,Q15_119,+ confiance dans les institutions,1.15489,0.93976,1.37003,0.10968,0.0,1537,sans pondération
+Espagne,complot,Q15_119,+ confiance dans les institutions,0.61242,0.38067,0.84417,0.11815,0.0,1553,sans pondération
+Pologne,complot,Q15_119,+ confiance dans les institutions,0.33132,0.09249,0.57015,0.12175,0.00658,1394,sans pondération
+Brésil,complot,Q15_119,+ confiance dans les institutions,0.40068,0.1957,0.60566,0.1045,0.00013,1504,sans pondération
+Argentine,complot,Q15_119,+ confiance dans les institutions,0.01299,-0.19898,0.22497,0.10806,0.90431,1506,sans pondération
+France,populisme,Q15_119,+ confiance dans les institutions,0.53477,0.32487,0.74467,0.10701,0.0,1537,sans pondération
+Espagne,populisme,Q15_119,+ confiance dans les institutions,0.58937,0.37408,0.80466,0.10976,0.0,1553,sans pondération
+Pologne,populisme,Q15_119,+ confiance dans les institutions,0.50449,0.27108,0.73791,0.11899,2e-05,1394,sans pondération
+Brésil,populisme,Q15_119,+ confiance dans les institutions,0.1523,-0.04127,0.34587,0.09868,0.12296,1504,sans pondération
+Argentine,populisme,Q15_119,+ confiance dans les institutions,0.22687,0.03119,0.42256,0.09976,0.0231,1506,sans pondération
+France,complot,Q15_119,+ confiance dans les institutions,0.9944,0.59015,1.39866,0.20572,0.0,473,moins de 40 ans
+Espagne,complot,Q15_119,+ confiance dans les institutions,0.72041,0.28135,1.15947,0.22345,0.00135,495,moins de 40 ans
+Pologne,complot,Q15_119,+ confiance dans les institutions,0.27944,-0.18962,0.7485,0.23876,0.24238,525,moins de 40 ans
+Brésil,complot,Q15_119,+ confiance dans les institutions,0.31145,0.01025,0.61265,0.15343,0.04272,767,moins de 40 ans
+Argentine,complot,Q15_119,+ confiance dans les institutions,0.15963,-0.23436,0.55361,0.20062,0.42653,624,moins de 40 ans
+France,populisme,Q15_119,+ confiance dans les institutions,0.1702,-0.22615,0.56656,0.20169,0.39918,473,moins de 40 ans
+Espagne,populisme,Q15_119,+ confiance dans les institutions,0.68278,0.28264,1.08293,0.20365,0.00086,495,moins de 40 ans
+Pologne,populisme,Q15_119,+ confiance dans les institutions,0.07388,-0.38805,0.53582,0.23513,0.75348,525,moins de 40 ans
+Brésil,populisme,Q15_119,+ confiance dans les institutions,0.17563,-0.10848,0.45973,0.14472,0.2253,767,moins de 40 ans
+Argentine,populisme,Q15_119,+ confiance dans les institutions,0.28367,-0.05661,0.62395,0.17327,0.10212,624,moins de 40 ans
+France,complot,Q15_119,+ confiance dans les institutions,1.14091,0.88804,1.39377,0.12887,0.0,1064,40 ans et plus
+Espagne,complot,Q15_119,+ confiance dans les institutions,0.43454,0.14404,0.72504,0.14805,0.00341,1058,40 ans et plus
+Pologne,complot,Q15_119,+ confiance dans les institutions,0.29034,-0.01621,0.59689,0.15618,0.06338,869,40 ans et plus
+Brésil,complot,Q15_119,+ confiance dans les institutions,0.49489,0.19838,0.79141,0.15103,0.0011,737,40 ans et plus
+Argentine,complot,Q15_119,+ confiance dans les institutions,-0.05275,-0.32415,0.21865,0.13828,0.70293,882,40 ans et plus
+France,populisme,Q15_119,+ confiance dans les institutions,0.56943,0.32208,0.81678,0.12605,1e-05,1064,40 ans et plus
+Espagne,populisme,Q15_119,+ confiance dans les institutions,0.54763,0.2813,0.81395,0.13573,6e-05,1058,40 ans et plus
+Pologne,populisme,Q15_119,+ confiance dans les institutions,0.63491,0.34092,0.92891,0.14979,2e-05,869,40 ans et plus
+Brésil,populisme,Q15_119,+ confiance dans les institutions,0.14214,-0.12262,0.40689,0.13486,0.29225,737,40 ans et plus
+Argentine,populisme,Q15_119,+ confiance dans les institutions,0.20899,-0.05537,0.47336,0.13469,0.12112,882,40 ans et plus
+France,complot,Q15_119,+ confiance dans les institutions,1.45701,1.00524,1.90879,0.22974,0.0,379,gauche (0-4)
+Espagne,complot,Q15_119,+ confiance dans les institutions,0.47032,0.10257,0.83807,0.18726,0.01227,634,gauche (0-4)
+Pologne,complot,Q15_119,+ confiance dans les institutions,0.49752,0.11457,0.88048,0.19488,0.011,476,gauche (0-4)
+Brésil,complot,Q15_119,+ confiance dans les institutions,0.15013,-0.34495,0.64521,0.25162,0.55117,326,gauche (0-4)
+Argentine,complot,Q15_119,+ confiance dans les institutions,0.1144,-0.46699,0.69579,0.29483,0.69841,212,gauche (0-4)
+France,populisme,Q15_119,+ confiance dans les institutions,-0.15629,-0.62651,0.31393,0.23912,0.51377,379,gauche (0-4)
+Espagne,populisme,Q15_119,+ confiance dans les institutions,0.43923,0.07261,0.80585,0.18669,0.01895,634,gauche (0-4)
+Pologne,populisme,Q15_119,+ confiance dans les institutions,0.49513,0.09845,0.89181,0.20187,0.01454,476,gauche (0-4)
+Brésil,populisme,Q15_119,+ confiance dans les institutions,0.14924,-0.26397,0.56245,0.21001,0.47783,326,gauche (0-4)
+Argentine,populisme,Q15_119,+ confiance dans les institutions,0.24284,-0.28009,0.76577,0.26518,0.36091,212,gauche (0-4)
+France,complot,Q15_119,+ confiance dans les institutions,0.96108,0.62803,1.29412,0.16961,0.0,660,droite (6-10)
+Espagne,complot,Q15_119,+ confiance dans les institutions,0.50501,0.11366,0.89637,0.19917,0.01154,502,droite (6-10)
+Pologne,complot,Q15_119,+ confiance dans les institutions,-0.16035,-0.60984,0.28915,0.22879,0.48372,518,droite (6-10)
+Brésil,complot,Q15_119,+ confiance dans les institutions,0.27561,0.00063,0.55058,0.14007,0.04948,764,droite (6-10)
+Argentine,complot,Q15_119,+ confiance dans les institutions,0.0904,-0.22641,0.40721,0.16137,0.57551,732,droite (6-10)
+France,populisme,Q15_119,+ confiance dans les institutions,0.80287,0.465,1.14073,0.17206,0.0,660,droite (6-10)
+Espagne,populisme,Q15_119,+ confiance dans les institutions,0.72428,0.35639,1.09217,0.18723,0.00012,502,droite (6-10)
+Pologne,populisme,Q15_119,+ confiance dans les institutions,0.30772,-0.12648,0.74192,0.22101,0.16442,518,droite (6-10)
+Brésil,populisme,Q15_119,+ confiance dans les institutions,0.24412,-0.01538,0.50362,0.13219,0.06518,764,droite (6-10)
+Argentine,populisme,Q15_119,+ confiance dans les institutions,0.37525,0.0768,0.67369,0.15201,0.0138,732,droite (6-10)
+France,complot,Q15_119,+ confiance dans les institutions,1.25382,1.02619,1.48146,0.11605,0.0,1537,à tendance égale à dire oui
+Espagne,complot,Q15_119,+ confiance dans les institutions,0.73198,0.48627,0.97769,0.12526,0.0,1553,à tendance égale à dire oui
+Pologne,complot,Q15_119,+ confiance dans les institutions,0.30816,0.04911,0.5672,0.13205,0.01976,1394,à tendance égale à dire oui
+Brésil,complot,Q15_119,+ confiance dans les institutions,0.43808,0.23357,0.6426,0.10426,3e-05,1504,à tendance égale à dire oui
+Argentine,complot,Q15_119,+ confiance dans les institutions,0.05305,-0.16082,0.26692,0.10903,0.62666,1506,à tendance égale à dire oui
+France,populisme,Q15_119,+ confiance dans les institutions,0.71971,0.50057,0.93885,0.11172,0.0,1537,à tendance égale à dire oui
+Espagne,populisme,Q15_119,+ confiance dans les institutions,0.89399,0.65605,1.13192,0.1213,0.0,1553,à tendance égale à dire oui
+Pologne,populisme,Q15_119,+ confiance dans les institutions,0.5242,0.27594,0.77246,0.12656,4e-05,1394,à tendance égale à dire oui
+Brésil,populisme,Q15_119,+ confiance dans les institutions,0.1769,-0.00121,0.35501,0.0908,0.05157,1504,à tendance égale à dire oui
+Argentine,populisme,Q15_119,+ confiance dans les institutions,0.23973,0.0466,0.43286,0.09846,0.01501,1506,à tendance égale à dire oui
