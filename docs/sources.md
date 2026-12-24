@@ -38,6 +38,7 @@ Collecte de référence : 24 décembre 2026. `data/processed/manifeste.json` don
 | Facebook ou Instagram, États-Unis 2020 | [38739793](https://pubmed.ncbi.nlm.nih.gov/38739793/) | significantly affected issue polarization , and the 95% CI bounds rule out effects of ± 0.04 SD |
 | Quitter Facebook, 2020 | [38739793](https://pubmed.ncbi.nlm.nih.gov/38739793/) | a reduction of 0.026 units ( P = 0.015 , Q = 0.076 , 95% CI bounds = − 0.046 , − 0.005 ) |
 | Message « j'ai voté » des amis, 2010 | [22972300](https://pubmed.ncbi.nlm.nih.gov/22972300/) | users who received the social message were 0.39% (s.e.m., 0.17%; t -test, P =0.02) more likely to vote |
+| Le même message, sans les amis, 2010 | [22972300](https://pubmed.ncbi.nlm.nih.gov/22972300/) | treatment effect 0.00%, s.e.m., 0.28%; P =0.98 |
 | Quitter Facebook ou Instagram, 2020 | [38739793](https://pubmed.ncbi.nlm.nih.gov/38739793/) | rule out effects larger than about 1.6 percentage points in either direction |
 | Huit mois de publicité anti-Trump, 2020 : pro-Biden | [36635584](https://pubmed.ncbi.nlm.nih.gov/36635584/) | increased voting among Biden leaners by 0.4 percentage points (s.e. = 0.2 pp) |
 | Huit mois de publicité anti-Trump, 2020 : pro-Trump | [36635584](https://pubmed.ncbi.nlm.nih.gov/36635584/) | decreased voting among Trump leaners by 0.3 percentage points (s.e. = 0.3 pp) |

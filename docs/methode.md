@@ -4,7 +4,7 @@ Les décisions dans l'ordre où elles ont été prises, y compris celles qui ont
 
 ## 1. L'expérience Facebook
 
-**Le dispositif.** À l'automne 2018, des chercheurs demandent à chaque participant à quel prix il quitterait Facebook quatre semaines, puis tirent une offre au sort : 102 dollars pour environ un tiers, rien pour les autres. Ceux qui reçoivent l'offre et demandaient 102 dollars ou moins partent. Le questionnaire final suit les élections du 6 novembre.
+**Le dispositif.** À l'automne 2018, des chercheurs demandent à chaque participant à quel prix il quitterait Facebook quatre semaines, puis tirent une offre au sort : 102 dollars pour environ un tiers, rien pour les autres, à six exceptions près. Ceux qui reçoivent l'offre et demandaient 102 dollars ou moins partent. Le questionnaire final suit les élections du 6 novembre.
 
 **Exclusions**, dans cet ordre :
 

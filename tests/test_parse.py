@@ -89,6 +89,15 @@ def test_source_modifiee():
     assert collect.sources_modifiees(a, a) == [] and collect.sources_modifiees(a, {**a, "g": {"sha256": "3"}}) == ["g"]
 
 
+def test_prevenir(tmp_path, monkeypatch, capsys):
+    monkeypatch.setattr(collect.config, "PROCESSED", tmp_path)
+    (tmp_path / "manifeste.json").write_text('{"f": {"sha256": "1"}}')
+    collect.prevenir({"f": {"sha256": "1"}})
+    assert capsys.readouterr().out == ""
+    collect.prevenir({"f": {"sha256": "2"}})
+    assert "f a changé" in capsys.readouterr().out
+
+
 def test_verification_des_extraits(monkeypatch):
     monkeypatch.setattr(litterature, "extraits", lambda: pd.DataFrame(
         {"pmid": ["1", "1", "2"], "pmc": ["", "9", ""], "source": "x", "extrait": ["effet de -0,1", "p < 0.05", "absent"], "empreinte": ["a", "b", "c"]}))

@@ -68,21 +68,31 @@ def facebook() -> None:
     """Version figée (commit) : les deux fichiers ne peuvent pas changer sans que l'adresse change."""
     for nom in ("endline", "baseline_slim"):
         telecharger(config.FACEBOOK.format(nom=nom), config.RAW / "facebook" / f"{nom}.csv")
+    prevenir(empreintes(config.RAW / "facebook"))
 
 
 def sources_modifiees(ancien: dict, nouveau: dict) -> list[str]:
     return sorted(f for f in ancien if f in nouveau and ancien[f]["sha256"] != nouveau[f]["sha256"])
 
 
+def prevenir(m: dict) -> None:
+    """Signale les fichiers bruts qui ne sont plus ceux de l'analyse de référence."""
+    reference = config.PROCESSED / "manifeste.json"
+    if reference.exists():
+        for f in sources_modifiees(json.loads(reference.read_text(encoding="utf-8")), m):
+            print(f"Attention : {f} a changé depuis l'analyse de référence, les résultats peuvent différer.")
+
+
+def empreintes(dossier: Path) -> dict:
+    return {str(f.relative_to(config.RAW)): {"octets": f.stat().st_size, "sha256": hashlib.sha256(f.read_bytes()).hexdigest()}
+            for f in sorted(dossier.rglob("*")) if f.is_file() and f.suffix != ".part"}
+
+
 def manifeste() -> None:
     """Empreinte de chaque fichier brut : elle dit si une source a changé depuis cette analyse."""
-    m = {str(f.relative_to(config.RAW)): {"octets": f.stat().st_size,
-                                          "sha256": hashlib.sha256(f.read_bytes()).hexdigest()}
-         for f in sorted(config.RAW.rglob("*")) if f.is_file() and f.suffix != ".part"}
+    m = empreintes(config.RAW)
     config.PROCESSED.mkdir(parents=True, exist_ok=True)
-    if (config.PROCESSED / "manifeste.json").exists():
-        for f in sources_modifiees(json.loads((config.PROCESSED / "manifeste.json").read_text(encoding="utf-8")), m):
-            print(f"Attention : {f} a changé depuis l'analyse de référence, les résultats peuvent différer.")
+    prevenir(m)
     (config.PROCESSED / "manifeste.json").write_text(json.dumps(m, indent=1, ensure_ascii=False), encoding="utf-8")
 
 

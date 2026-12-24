@@ -27,8 +27,8 @@ Petit n'est pas négligeable : beaucoup d'élections se jouent à moins.**
 
 | Question | Ce que l'analyse montre | Ce qu'elle ne montre pas |
 | --- | --- | --- |
-| Quitter Facebook change-t-il le vote ? | Dans nos données, rien de visible : participation −1,7 point [−5,9 ; 2,5]. Dans une étude dix fois plus grande, 2,6 points d'écart Trump − Biden en moins [−4,6 ; −0,5], juste sous le seuil que les auteurs s'étaient fixé | Que l'effet est nul : nous ne verrions un effet de 2 points que dans 19 % des cas |
-| Un réseau peut-il faire voter ? | Oui : un message montrant les amis qui ont voté a ajouté 0,39 point de participation, sur 61 millions de personnes | Qu'il fait voter *pour quelqu'un* |
+| Quitter Facebook change-t-il le vote ? | Dans nos données, rien de visible : participation −1,7 point [−5,9 ; 2,5]. Dans une étude dix fois plus grande, 2,6 points d'écart Trump − Biden en moins [−4,6 ; −0,5], résultat qui manque de peu le seuil de preuve fixé par les auteurs | Que l'effet est nul : nous ne verrions un effet de 2 points que dans 19 % des cas |
+| Un réseau peut-il faire voter ? | Oui, un peu : un message montrant les amis qui ont voté a ajouté 0,39 point de participation, mesuré sur 6,3 millions de personnes retrouvées dans les listes électorales. Le même message sans les amis n'a rien changé | Qu'il fait voter *pour quelqu'un* |
 | Rend-il mieux informé ? | On connaît un peu mieux l'actualité avec Facebook, y compris en France | Qu'on est mieux informé au total : on distingue peut-être moins bien le vrai du faux |
 | Polarise-t-il ? | En 2018, quitter Facebook réduit la polarisation sur les sujets (étude d'origine) ; en 2020, rien de visible | L'effet de dix ans d'usage : ces expériences durent quelques semaines |
 | Va-t-il avec le complotisme ? | Oui en France, en Espagne et au Brésil, à confiance égale dans les institutions ; fragile en Pologne, absent en Argentine | Qui cause quoi : les réseaux peuvent créer ces croyances ou les attirer |
@@ -86,7 +86,7 @@ sur une anomalie fabriquée.
 
 **Comment lire.** À gauche de zéro, quitter Facebook fait baisser le critère. Si le trait touche zéro, on ne peut pas exclure l'absence d'effet.
 
-**Ce qu'on en conclut.** L'intérêt pour la politique recule, et ce résultat résiste à la correction pour onze tests. L'attention à Trump et le score au quiz d'actualité baissent aussi, juste au-dessus de ce seuil corrigé. Pour le vote, rien de visible.
+**Ce qu'on en conclut.** L'intérêt pour la politique recule, et ce résultat résiste à la correction pour onze tests. L'attention à Trump et le score au quiz d'actualité baissent aussi, mais manquent de peu ce seuil corrigé. Pour le vote, rien de visible.
 
 **Limites.** Vote déclaré, donc embelli : 77 % disent avoir voté. Et l'article d'origine, qui disposait d'un questionnaire rempli avant l'expérience, est plus précis que nous : il conclut à une *baisse* de la polarisation, nette sur les sujets, non sur les sentiments. Nos chiffres vont dans ce sens sans pouvoir le confirmer.
 
@@ -108,8 +108,8 @@ sur une anomalie fabriquée.
 
 **Ce qu'on en conclut.** Trois résultats méritent l'attention :
 
-* **Faire voter.** En 2010, un message Facebook montrant les amis ayant voté a augmenté la participation, vérifiée sur les listes électorales, de [0,39 point](https://pubmed.ncbi.nlm.nih.gov/22972300/).
-* **Changer de candidat.** En 2020, quitter Facebook a réduit l'écart Trump − Biden de [2,6 points](https://pubmed.ncbi.nlm.nih.gov/38739793/) parmi les participants, soit 1,2 point de part de voix. Une fois corrigé du nombre de tests, l'effet passe juste sous le seuil fixé d'avance. C'est l'indice le plus sérieux en faveur d'une influence sur le choix.
+* **Faire voter.** En 2010, 61 millions d'Américains ont participé à un essai sur Facebook. Un message montrant les amis ayant voté a augmenté la participation, vérifiée sur les listes électorales, de [0,39 point](https://pubmed.ncbi.nlm.nih.gov/22972300/) chez les 6,3 millions de personnes retrouvées dans ces listes. Sans les amis, le message n'a rien changé.
+* **Changer de candidat.** En 2020, quitter Facebook a réduit l'écart Trump − Biden de [2,6 points](https://pubmed.ncbi.nlm.nih.gov/38739793/) parmi les participants, soit 1,2 point de part de voix. Une fois corrigé du nombre de tests, l'effet manque de peu le seuil de preuve fixé d'avance. C'est l'indice le plus sérieux en faveur d'une influence sur le choix.
 * **La publicité.** Huit mois de publicité contre Trump changent la participation de [quelques dixièmes de point](https://pubmed.ncbi.nlm.nih.gov/36635584/). Retirer toute publicité politique pendant six semaines n'a eu [aucun effet détectable](https://pubmed.ncbi.nlm.nih.gov/41772056/).
 
 **Limites.** Études choisies pour représenter le débat, pas une revue systématique. Celle sur les comptes russes n'a pas de tirage au sort, et son intervalle est à 90 %.

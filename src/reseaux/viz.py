@@ -62,7 +62,7 @@ def _signe(x: float, d: int = 1) -> str:
     return ("+" if round(x, d) > 0 else "") + _fr(x + 0.0, d)
 
 
-def _foret(ax, y, t, couleur, etiquette=None, colonnes=("effet", "bas", "haut"), d=1, texte=True):
+def _foret(ax, y, t, couleur, etiquette=None, colonnes=("effet", "bas", "haut"), d=1, texte=True, marge=0.09):
     """Effets et intervalles à 95 % ; le trait vertical à 0 signifie « aucun effet »."""
     e, bas, haut = (t[c].to_numpy(float) for c in colonnes)
     ax.hlines(y, bas, haut, color=couleur, lw=2)
@@ -71,7 +71,8 @@ def _foret(ax, y, t, couleur, etiquette=None, colonnes=("effet", "bas", "haut"),
         for v, h, yy in zip(e, np.where(np.isnan(haut), e, haut), y):
             if np.isnan(v):
                 continue
-            h = 0.0 if h < 0 and h > -0.045 * np.ptp(ax.get_xlim()) else h      # ne pas écrire sur le trait du zéro
+            large = marge * np.ptp(ax.get_xlim())
+            h = 0.0 if -large < h < 0 else h      # ne pas écrire sur le trait du zéro
             ax.annotate(_signe(v, d), (h, yy), xytext=(6, 0), textcoords="offset points", va="center", fontsize=8.5, color=ENCRE)
 
 
@@ -104,7 +105,7 @@ def effets_facebook(e: pd.DataFrame):
 
 
 def vote_en_points(t: pd.DataFrame):
-    fig, ax = plt.subplots(figsize=(9.5, 5.4), layout="constrained")
+    fig, ax = plt.subplots(figsize=(9.5, 5.9), layout="constrained")
     ax.set_xlim(-7, 7)
     y = np.arange(len(t))[::-1]
     for k, c, mot in ((t["ici"].to_numpy(bool), BLEU, "notre calcul"), (~t["ici"].to_numpy(bool), GRIS, "études publiées")):
@@ -207,7 +208,7 @@ def inversion(liens: pd.DataFrame):
                                   (analyse.SPECIFICATIONS[2], BLEU, -0.15, "et à confiance égale dans les institutions")):
             ax.set_xlim(-0.8, 1.6)
             g = liens[(liens["critere"] == critere) & (liens["specification"] == spec)].set_index("pays").loc[pays]
-            _foret(ax, np.arange(5)[::-1] + dec, g, c, mot, d=2)
+            _foret(ax, np.arange(5)[::-1] + dec, g, c, mot, d=2, marge=0.16)
         _lignes(ax, np.arange(5)[::-1], pays)
         ax.set_title(titre, loc="left", fontsize=11)
         ax.set(xlabel="écart entre une confiance de 0 et de 10 (en écarts-types)", xlim=(-0.8, 1.6))

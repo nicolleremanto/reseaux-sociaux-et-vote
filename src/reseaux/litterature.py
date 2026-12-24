@@ -49,6 +49,8 @@ VOTE = pd.DataFrame([
      "a reduction of 0.026 units ( P = 0.015 , Q = 0.076 , 95% CI bounds = − 0.046 , − 0.005 )"),
     ("Message « j'ai voté » des amis, 2010", "participation", 0.39, 0.39 - 1.96 * 0.17, 0.39 + 1.96 * 0.17, "22972300", "3834737",
      "users who received the social message were 0.39% (s.e.m., 0.17%; t -test, P =0.02) more likely to vote"),
+    ("Le même message, sans les amis, 2010", "participation", 0.0, -1.96 * 0.28, 1.96 * 0.28, "22972300", "3834737",
+     "treatment effect 0.00%, s.e.m., 0.28%; P =0.98"),
     # L'article exclut les effets de plus de 1,6 point sans donner ici l'estimation centrale.
     ("Quitter Facebook ou Instagram, 2020", "participation", np.nan, -1.6, 1.6, "38739793", "11126999",
      "rule out effects larger than about 1.6 percentage points in either direction"),
@@ -113,7 +115,7 @@ SYNTHESE = pd.DataFrame([
     ("Informer sur l'actualité", "oui, un peu ; peut-être aussi désinformer", "expériences"),
     ("Déplacer priorités et opinions du moment", "oui sur X en 2023, non sur Facebook en 2020", "expériences"),
     ("Faire détester l'autre camp", "faible, et contradictoire", "expériences"),
-    ("Faire croire aux complots", "lien dans quatre pays sur cinq, cause inconnue", "sondages"),
+    ("Faire croire aux complots", "lien net dans trois pays, fragile dans un quatrième, cause inconnue", "sondages"),
     ("Déformer l'image de l'opinion", "peu, dans de petits forums", "une expérience"),
     ("Faire monter les partis populistes", "indécidable avec ces données", "comparaison de pays"),
 ], columns=["mecanisme", "verdict", "preuve"])
