@@ -154,11 +154,11 @@ The attitude scales were short, and their reliability was modest (α from 0.54 t
 
 Across the eight samples, equal loadings were tolerable (ΔCFI = −0.007) but equal intercepts were not (ΔCFI = −0.047), and overall fit was mediocre (CFI = 0.903). Links can be compared with caution; country means cannot, and we do not compare them. Usual cut-offs for such changes themselves depend on the quality of the items [@kang2016].
 
-In the specification curve (Figure 4), the choice that mattered most was the adjustment for other trust. Without it, 7% of 640 specifications were positive and 67% significantly negative. With it, 87% of 2,560 were positive and 47% significantly so. For conspiracy beliefs the adjusted share was 92%. Weights, exclusion of identical answers, left-right position and agreement tendency changed the average link little.
+In the specification curve (Figure 4), the analytic choice that mattered most was the adjustment for other trust. Without it, 7% of 640 specifications were positive and 67% significantly negative. With it, 87% of 2,560 were positive and 47% significantly so. For conspiracy beliefs the adjusted share was 92%. Weights, exclusion of identical answers, left-right position and agreement tendency changed the average link little.
 
 ![Figure 4. Specification curve, with and without adjustment for trust in other objects.](figures/figure4_specifications.png)
 
-The outcome scale mattered more. With the second, eight-item populism scale, the conditional link was again positive in all eight samples (+0.45 [0.29, 0.62]), and social media again exceeded the mean of the others (+0.79 [0.52, 1.05]). But the descriptive link was close to zero (−0.07 [−0.23, 0.08]) and negative in 6 of 8 samples. In the replication samples alone it was negative (−0.20 [−0.35, −0.06]). A clear change of sign on average thus belongs to the anti-elitist scale. What generalises is a shift upwards once other trust is held constant.
+The choice of populism scale also mattered, for the descriptive link. With the second, eight-item populism scale, the conditional link was again positive in all eight samples (+0.45 [0.29, 0.62]), and social media again exceeded the mean of the others (+0.79 [0.52, 1.05]). But the descriptive link was close to zero (−0.07 [−0.23, 0.08]) and negative in 6 of 8 samples. In the replication samples alone it was negative (−0.20 [−0.35, −0.06]). A clear change of sign on average thus belongs to the anti-elitist scale. What generalises is a shift upwards once other trust is held constant.
 
 ## Discussion
 

@@ -1,6 +1,6 @@
 """Puissance annoncée au § 7 du protocole : python -m reseaux.puissance.
 
-Le calcul date de l'exploration, mais son script n'avait pas été versionné. Il ne lit que les enquêtes de 2023. On tire
+Le protocole donne ces chiffres, mais le script n'a été versionné qu'après la relecture : sa date n'est pas vérifiable. Il ne lit que les enquêtes de 2023. On tire
 des synthèses fictives de trois échantillons de 1 080 personnes, autour des estimations de 2023, de deux façons :
 « homogène », trois échantillons de même vrai lien (la moyenne de 2023) ; « hétérogène », trois pays tirés parmi les cinq.
 """

@@ -157,7 +157,7 @@ def courbe(langue: str = "fr"):
         ax.set_xlabel("specifications, from lowest to highest estimate (%)" if en else "calculs, du résultat le plus bas au plus haut (%)")
     axes[0].set_ylabel("SD per ten trust points" if en else "écarts-types pour dix points")
     fig.legend(*axes[0].get_legend_handles_labels(), loc="outside lower right", ncols=2, fontsize=9)
-    return _finir(fig, langue, "The estimates depend most on whether other trust is held constant" if en else "Le résultat dépend surtout d'un choix : tenir compte ou non du reste de la confiance",
+    return _finir(fig, langue, "Among analytic choices, holding other trust constant matters most" if en else "Parmi les choix d'analyse, tenir compte du reste de la confiance pèse le plus",
                   "Every combination of sample, outcome item, covariates, weights and exclusions" if en else
                   "Toutes les combinaisons d'enquête, de question, de covariables, de poids et d'exclusions")
 

@@ -58,7 +58,7 @@ sapent la confiance dans les institutions, l'ajuster efface une partie de leur e
 
 ![Deux histoires causales et ce que la seconde exige](../reports/figures/16_deux_mondes.png)
 
-**Tous les choix à la fois.** 5 120 calculs croisent enquête, question, covariables, poids, exclusions et façon de prendre en compte la confiance. Ce dernier choix pèse le plus. Pour le populisme : 7 % de résultats positifs sans, 87 % avec ; pour les complots, 40 % et 92 %.
+**Tous les choix à la fois.** 5 120 calculs croisent enquête, question, covariables, poids, exclusions et façon de prendre en compte la confiance. De tous ces choix d'analyse, le dernier pèse le plus. Pour le populisme : 7 % de résultats positifs sans, 87 % avec ; pour les complots, 40 % et 92 %.
 
 ![Courbe de spécifications](../reports/figures/15_specifications.png)
 
