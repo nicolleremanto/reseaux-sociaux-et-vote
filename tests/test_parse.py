@@ -50,7 +50,7 @@ def test_corrige_du_quiz():
 
 def test_enquete_autre_casse():
     d = pd.DataFrame({**{c: [5.0, 99.0] for c in config.CONFIANCES}, **{c: [4.0, 2.0] for c in config.COMPLOT + config.POPULISME + config.ACCORD},
-                      "gender": 1, "age": 40, "education_BR": 3, "weight": 1.0, "q16_1": 7, "Q1": 2, "Q14_107": 5})
+                      "gender": 1, "age": 40, "education_BR": 3, "weight": 1.0, "q16_1": 7, "Q1": 2, "Q14_107": 5, **{c: 4 for c in config.AKKERMAN}})
     s = parse.enquete(d, "Brésil")
     assert s["complot"].tolist() == [4, 2] and np.isnan(s.loc[1, config.RESEAUX]) and s["droite"].tolist() == [7, 7]
 

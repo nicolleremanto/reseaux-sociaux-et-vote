@@ -49,6 +49,23 @@ en précision : sans elles, les conclusions sont les mêmes (variante « sans aj
 **Pourquoi présenter les deux derniers ?** Parce qu'ils répondent à deux questions. Le deuxième décrit : ceux qui font confiance aux réseaux sont-ils plus complotistes ? Le troisième isole ce qui est propre aux réseaux, sachant que la confiance va par paquets. Le troisième n'est pas « le vrai » : si les réseaux
 sapent la confiance dans les institutions, l'ajuster efface une partie de leur effet. **Aucun des deux n'est causal.**
 
+**Une troisième quantité : l'écart aux autres objets.** Pour dire que les réseaux ont quelque chose de propre, il faut les comparer à la police, aux scientifiques, aux médias, chacun traité de la même façon. `specificite.ecarts` calcule la différence entre deux coefficients issus de modèles différents ; les fonctions d'influence donnent leur covariance, vérifiée par rééchantillonnage.
+
+**Suppression ou collision ?** Deux histoires donnent exactement les mêmes corrélations. Dans la première, la confiance générale masque un lien propre aux réseaux. Dans la seconde, ce lien n'existe pas : il est fabriqué par l'ajustement, parce que les réseaux et un facteur caché agissent tous deux sur la confiance.
+`specificite.deux_mondes` calcule ce que la seconde exige. Pour le populisme, elle reste possible partout. Pour les complots, elle supposerait dans quatre enquêtes que la confiance dans les institutions *nourrisse* la croyance aux complots.
+
+![Deux histoires causales et ce que la seconde exige](../reports/figures/16_deux_mondes.png)
+
+**Tous les choix à la fois.** 5 120 calculs croisent enquête, question, covariables, poids, exclusions et façon de prendre en compte la confiance. Pour le populisme, ce dernier choix décide du signe : 7 % de résultats positifs sans, 87 % avec.
+
+![Courbe de spécifications](../reports/figures/15_specifications.png)
+
+**Synthèse.** Moyenne à effets aléatoires (Paule-Mandel), intervalle de Hartung-Knapp : avec huit enquêtes, il est plus large et plus honnête que l'intervalle classique.
+
+**Réplication.** Le [protocole](protocole.md) a été publié avant le calcul. Trois écarts : l'âge des fichiers de 2022 est un rang et non un nombre d'années (refait avec les tranches d'âge, mêmes verdicts) ; 27 personnes au code 99 sont écartées ; une seconde échelle de populisme et une coupe par âge ont été ajoutées après coup.
+
+**Mesure.** Les échelles sont courtes et peu fiables (alpha de 0,54 à 0,76 pour les complots). Entre pays, les questions pèsent à peu près autant, mais les niveaux de réponse ne sont pas comparables : on compare des liens, jamais des moyennes. Le détail est dans le [supplément](../article/supplement.md).
+
 **Répondre oui à tout.** Certaines personnes approuvent toutes les phrases qu'on leur propose, complots compris. On mesure cette tendance par l'accord moyen avec sept phrases modérées et pluralistes, à l'opposé du populisme. À tendance égale, le lien avec les complots tient : France +1,25, Espagne +0,73, Brésil +0,44, Pologne +0,31, Argentine +0,05.
 
 **Vote.** Vote déclaré au premier tour de 2022, à une bonne année de distance. `robustesse.vote_france` refait le calcul candidat par candidat, à position gauche-droite égale, à tendance égale à dire oui, sans pondération, et séparément selon la confiance dans les institutions. Le lien vient de Le Pen ; il est divisé par deux à position

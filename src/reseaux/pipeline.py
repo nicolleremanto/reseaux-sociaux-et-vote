@@ -142,8 +142,9 @@ def main(arguments=None) -> int:
                            "sensibilite_vote_france": robustesse.vote_france(d["enquetes"])}.items():
                 t.round(5).to_csv(config.PROCESSED / f"{nom}.csv", index=False)
         elif etape == "figures":
-            from . import viz
+            from . import viz, viz_article
             viz.tout()
+            viz_article.tout(("fr",))      # les anglaises se font avec « make article »
         print(f"[{etape}] {time.perf_counter() - debut:.1f} s")
     return 0
 

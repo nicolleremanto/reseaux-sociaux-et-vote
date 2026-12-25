@@ -71,6 +71,7 @@ def variantes(enq: pd.DataFrame) -> pd.DataFrame:
     jeux = {"principal": (enq, (), True), "sans poids": (enq, (), False), "à tendance égale à dire oui": (enq, ("accord",), True),
             "à position gauche-droite égale": (enq, ("droite",), True), "sans réponses en ligne droite": (enq[~droit], (), True),
             "populisme sans « politiciens immoraux »": (sans_politiciens, (), True),
+            "populisme selon Akkerman": (enq.assign(populisme=enq["akkerman"]).dropna(subset=["populisme"]), (), True),
             "moins de 45 ans": (enq[enq["age"] < 45], (), True), "45 ans et plus": (enq[enq["age"] >= 45], (), True)}
     s = []
     for nom, (t, plus, w) in jeux.items():

@@ -1,6 +1,6 @@
 # Raccourcis du projet. « make » seul affiche l'aide.
 .DEFAULT_GOAL := aide
-.PHONY: aide installation pipeline rapide qualite figures tests rapport
+.PHONY: aide installation pipeline rapide qualite figures tests rapport article
 
 PYTHON ?= python
 export PYTHONPATH := $(CURDIR)/src$(if $(PYTHONPATH),:$(PYTHONPATH))
@@ -27,6 +27,12 @@ figures:                  ## régénère uniquement les figures
 
 tests:                    ## suite de tests
 	$(PYTHON) -m pytest -q
+
+article:                  ## tables, figures, texte et .docx de l'article (environ cinq minutes)
+	OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 $(PYTHON) -m reseaux.article      # plus rapide sans fils concurrents
+	$(PYTHON) -m reseaux.viz_article
+	$(PYTHON) article/verifier_chiffres.py --ecrire
+	cd article && for t in manuscript supplement; do pandoc $$t.md --citeproc --reference-doc=modeles/reference.docx -o $$t.docx; done
 
 rapport:                  ## exécute le notebook de bout en bout
 	jupyter nbconvert --to notebook --execute --inplace notebooks/rapport.ipynb \

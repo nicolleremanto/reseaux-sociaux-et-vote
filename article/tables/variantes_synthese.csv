@@ -143,6 +143,30 @@ exploration,populisme sans « politiciens immoraux »,populisme,écart : Scienti
 exploration,populisme sans « politiciens immoraux »,populisme,écart : Médias traditionnels,5,0.35965,0.20884,-0.22018,0.93949,0.16015,0.43538,88.23507,0.0,-1.17708,1.89638,0.29205,0.0728,0.14935,0.43475,6e-05,4,2,0
 exploration,populisme sans « politiciens immoraux »,populisme,écart : moyenne des huit autres,5,0.6501,0.14273,0.25382,1.04637,0.01038,0.29059,84.36608,4e-05,-0.38023,1.68042,0.62222,0.05798,0.50859,0.73585,0.0,5,5,0
 exploration,populisme sans « politiciens immoraux »,populisme,écart : moyenne des non politiques,5,0.48109,0.17755,-0.01186,0.97405,0.05356,0.37321,89.15013,0.0,-0.83418,1.79636,0.4305,0.05951,0.31385,0.54714,0.0,5,3,0
+exploration,populisme selon Akkerman,complot,descriptif,5,0.04981,0.13107,-0.3141,0.41373,0.72322,0.27292,86.46944,1e-05,-0.91372,1.01334,0.05686,0.04741,-0.03607,0.14979,0.23041,3,1,2
+exploration,populisme selon Akkerman,complot,conditionnel,5,0.49536,0.19122,-0.03555,1.02628,0.06065,0.41102,93.03674,0.0,-0.94732,1.93804,0.50969,0.05216,0.40745,0.61193,0.0,5,4,0
+exploration,populisme selon Akkerman,populisme,descriptif,5,-0.00746,0.08793,-0.2516,0.23668,0.93645,0.16394,68.92681,0.01191,-0.59949,0.58457,0.01725,0.04742,-0.0757,0.1102,0.71608,2,0,1
+exploration,populisme selon Akkerman,populisme,conditionnel,5,0.40462,0.08736,0.16208,0.64716,0.00979,0.15765,62.20934,0.03165,-0.16898,0.97822,0.39671,0.05093,0.29688,0.49653,0.0,5,5,0
+exploration,populisme selon Akkerman,complot,écart : Parlement,5,0.73809,0.25834,0.02082,1.45537,0.04607,0.53876,87.34938,0.0,-1.1634,2.63959,0.70177,0.09143,0.52258,0.88097,0.0,5,3,0
+exploration,populisme selon Akkerman,complot,écart : Justice,5,0.84421,0.27272,0.08703,1.6014,0.03638,0.57571,89.00187,0.0,-1.18311,2.87154,0.84479,0.08901,0.67034,1.01925,0.0,5,3,0
+exploration,populisme selon Akkerman,complot,écart : Police,5,0.32784,0.26502,-0.40796,1.06365,0.28372,0.56435,91.01155,0.0,-1.65635,2.31204,0.33722,0.07903,0.18232,0.49212,2e-05,3,2,0
+exploration,populisme selon Akkerman,complot,écart : Responsables politiques,5,0.71548,0.11762,0.38891,1.04204,0.00369,0.17697,45.73788,0.11751,0.03923,1.39172,0.72594,0.08641,0.55659,0.8953,0.0,5,5,0
+exploration,populisme selon Akkerman,complot,écart : Partis politiques,5,0.57581,0.13027,0.21413,0.93748,0.01151,0.21485,54.93346,0.06428,-0.22381,1.37542,0.57891,0.08733,0.40775,0.75007,0.0,5,3,0
+exploration,populisme selon Akkerman,complot,écart : Union européenne,5,0.95413,0.32241,0.05896,1.84929,0.04158,0.69539,92.95852,0.0,-1.4852,3.39345,0.90585,0.08379,0.74162,1.07007,0.0,5,4,0
+exploration,populisme selon Akkerman,complot,écart : Scientifiques,5,0.8379,0.30051,0.00356,1.67224,0.0494,0.64644,92.71527,0.0,-1.43079,3.1066,0.83687,0.08162,0.6769,0.99685,0.0,5,4,0
+exploration,populisme selon Akkerman,complot,écart : Médias traditionnels,5,0.56545,0.29255,-0.2468,1.37771,0.12541,0.62986,92.35423,0.0,-1.64471,2.77561,0.49644,0.07788,0.34379,0.64909,0.0,4,3,0
+exploration,populisme selon Akkerman,complot,écart : moyenne des huit autres,5,0.69471,0.23574,0.04018,1.34924,0.0421,0.50923,93.75775,0.0,-1.09113,2.48054,0.70491,0.06032,0.58669,0.82314,0.0,5,4,0
+exploration,populisme selon Akkerman,complot,écart : moyenne des non politiques,5,0.70607,0.28055,-0.07285,1.48498,0.06558,0.61093,95.10535,0.0,-1.43339,2.84552,0.68255,0.06309,0.5589,0.8062,0.0,5,4,0
+exploration,populisme selon Akkerman,populisme,écart : Parlement,5,0.90018,0.16147,0.45188,1.34849,0.00507,0.29336,65.74862,0.01991,-0.16549,1.96585,0.8792,0.09209,0.6987,1.0597,0.0,5,5,0
+exploration,populisme selon Akkerman,populisme,écart : Justice,5,0.65839,0.08556,0.42083,0.89596,0.00153,0.0,0.0,0.71504,0.38609,0.9307,0.65839,0.08556,0.49069,0.8261,0.0,5,5,0
+exploration,populisme selon Akkerman,populisme,écart : Police,5,0.25014,0.07807,0.03338,0.46689,0.03278,0.0,0.0,0.83477,0.00168,0.49859,0.25014,0.07807,0.09712,0.40315,0.00136,5,1,0
+exploration,populisme selon Akkerman,populisme,écart : Responsables politiques,5,1.39038,0.19646,0.84491,1.93585,0.0021,0.39051,78.52825,0.00093,-0.00081,2.78157,1.33917,0.08881,1.16511,1.51324,0.0,5,5,0
+exploration,populisme selon Akkerman,populisme,écart : Partis politiques,5,1.16103,0.16025,0.7161,1.60596,0.00193,0.29713,65.43991,0.02082,0.08667,2.23538,1.13318,0.08869,0.95935,1.30701,0.0,5,5,0
+exploration,populisme selon Akkerman,populisme,écart : Union européenne,5,0.57427,0.18286,0.06657,1.08196,0.03483,0.36757,81.34754,0.00026,-0.73225,1.88078,0.59196,0.07835,0.4384,0.74552,0.0,5,3,0
+exploration,populisme selon Akkerman,populisme,écart : Scientifiques,5,-0.08757,0.18597,-0.60391,0.42878,0.66227,0.37392,79.36272,0.00066,-1.41662,1.24148,-0.05114,0.07951,-0.20699,0.10471,0.52014,2,1,1
+exploration,populisme selon Akkerman,populisme,écart : Médias traditionnels,5,0.39322,0.07719,0.1789,0.60755,0.00701,0.02074,1.49105,0.39787,0.13884,0.6476,0.39273,0.0766,0.24259,0.54287,0.0,5,3,0
+exploration,populisme selon Akkerman,populisme,écart : moyenne des huit autres,5,0.6548,0.10601,0.36047,0.94914,0.00349,0.19617,65.96534,0.01929,-0.05482,1.36443,0.6346,0.05874,0.51947,0.74973,0.0,5,5,0
+exploration,populisme selon Akkerman,populisme,écart : moyenne des non politiques,5,0.35858,0.08247,0.1296,0.58757,0.01218,0.1244,43.6359,0.13086,-0.11641,0.83358,0.35217,0.06012,0.23433,0.47001,0.0,5,3,0
 exploration,moins de 45 ans,complot,descriptif,5,0.19412,0.13645,-0.18472,0.57297,0.22791,0.26329,72.49831,0.00575,-0.74962,1.13786,0.18949,0.06657,0.05902,0.31996,0.00442,3,2,0
 exploration,moins de 45 ans,complot,conditionnel,5,0.55541,0.15866,0.11489,0.99593,0.02488,0.30754,75.84932,0.00235,-0.54591,1.65673,0.53958,0.07628,0.39008,0.68908,0.0,5,3,0
 exploration,moins de 45 ans,populisme,descriptif,5,-0.24963,0.06737,-0.43667,-0.06259,0.02074,0.0,0.0,0.57578,-0.46403,-0.03523,-0.24963,0.06737,-0.38167,-0.11759,0.00021,0,0,2
@@ -335,6 +359,30 @@ replication,populisme sans « politiciens immoraux »,populisme,écart : Scienti
 replication,populisme sans « politiciens immoraux »,populisme,écart : Médias traditionnels,3,0.50239,0.15977,-0.18504,1.18981,0.08799,0.21193,61.09972,0.07648,-2.86989,3.87466,0.47979,0.10185,0.28017,0.67942,0.0,3,2,0
 replication,populisme sans « politiciens immoraux »,populisme,écart : moyenne des huit autres,3,0.69287,0.07982,0.34944,1.0363,0.01301,0.0,0.0,0.84528,-0.32133,1.70707,0.69287,0.07982,0.53642,0.84932,0.0,3,3,0
 replication,populisme sans « politiciens immoraux »,populisme,écart : moyenne des non politiques,3,0.52412,0.10883,0.05584,0.9924,0.04052,0.12595,43.12595,0.17234,-1.59097,2.6392,0.51745,0.08033,0.36,0.6749,0.0,3,3,0
+replication,populisme selon Akkerman,complot,descriptif,3,-0.10918,0.07505,-0.43212,0.21375,0.28298,0.04554,12.26452,0.31989,-1.22467,1.0063,-0.1086,0.07029,-0.24636,0.02917,0.12234,1,0,0
+replication,populisme selon Akkerman,complot,conditionnel,3,0.55332,0.13851,-0.04265,1.1493,0.05733,0.20724,75.35252,0.0173,-2.61396,3.7206,0.5645,0.06954,0.42819,0.7008,0.0,3,3,0
+replication,populisme selon Akkerman,populisme,descriptif,3,-0.20432,0.07506,-0.5273,0.11865,0.11262,0.0,0.0,0.644,-1.1581,0.74945,-0.20432,0.07506,-0.35145,-0.0572,0.00649,0,0,1
+replication,populisme selon Akkerman,populisme,conditionnel,3,0.53671,0.1237,0.00447,1.06894,0.04923,0.17614,65.79211,0.05376,-2.19813,3.27155,0.5501,0.06983,0.41323,0.68696,0.0,3,3,0
+replication,populisme selon Akkerman,complot,écart : Parlement,3,1.06955,0.24785,0.00314,2.13595,0.04973,0.35606,68.20399,0.04306,-4.44275,6.58184,1.08769,0.13818,0.81687,1.35852,0.0,3,3,0
+replication,populisme selon Akkerman,complot,écart : Justice,3,0.77689,0.28188,-0.43596,1.98974,0.11029,0.43389,78.71466,0.00911,-5.7975,7.35128,0.78999,0.12914,0.53686,1.04311,0.0,3,2,0
+replication,populisme selon Akkerman,complot,écart : Police,3,0.23809,0.33106,-1.18636,1.66254,0.54671,0.54037,88.48711,0.00017,-7.81406,8.29024,0.22745,0.11062,0.01063,0.44427,0.03978,2,1,0
+replication,populisme selon Akkerman,complot,écart : Responsables politiques,3,1.09388,0.13711,0.50393,1.68382,0.01535,0.0,0.0,0.59391,-0.64829,2.83604,1.09388,0.13711,0.82514,1.36262,0.0,3,3,0
+replication,populisme selon Akkerman,complot,écart : Partis politiques,3,0.93104,0.13398,0.35455,1.50752,0.02009,0.0,0.0,0.92339,-0.77139,2.63346,0.93104,0.13398,0.66843,1.19364,0.0,3,3,0
+replication,populisme selon Akkerman,complot,écart : Union européenne,3,1.47767,0.23511,0.46608,2.48926,0.02439,0.34563,72.28587,0.0271,-3.83373,6.78907,1.48972,0.12411,1.24647,1.73297,0.0,3,3,0
+replication,populisme selon Akkerman,complot,écart : Scientifiques,3,1.30877,0.29161,0.05409,2.56345,0.04623,0.46284,83.81471,0.00207,-5.64206,8.25959,1.32466,0.11633,1.09665,1.55268,0.0,3,3,0
+replication,populisme selon Akkerman,complot,écart : Médias traditionnels,3,0.48967,0.10761,0.02668,0.95266,0.04505,0.0,0.0,0.49248,-0.87759,1.85693,0.48967,0.10761,0.27876,0.70058,1e-05,3,2,0
+replication,populisme selon Akkerman,complot,écart : moyenne des huit autres,3,0.92303,0.15576,0.25283,1.59323,0.02732,0.2265,70.79254,0.03259,-2.56974,4.4158,0.93802,0.08436,0.77268,1.10335,0.0,3,3,0
+replication,populisme selon Akkerman,complot,écart : moyenne des non politiques,3,0.85798,0.21391,-0.0624,1.77835,0.05691,0.33912,84.39127,0.00165,-4.23659,5.95255,0.87595,0.08597,0.70744,1.04445,0.0,3,3,0
+replication,populisme selon Akkerman,populisme,écart : Parlement,3,1.41944,0.32012,0.04207,2.79681,0.04728,0.50144,81.46201,0.00454,-6.13964,8.97852,1.41542,0.13656,1.14777,1.68307,0.0,3,3,0
+replication,populisme selon Akkerman,populisme,écart : Justice,3,1.01294,0.14821,0.37524,1.65065,0.02075,0.12864,23.92463,0.26861,-1.4807,3.50658,1.01846,0.12804,0.7675,1.26942,0.0,3,3,0
+replication,populisme selon Akkerman,populisme,écart : Police,3,0.38937,0.11103,-0.08834,0.86707,0.07257,0.0,0.0,0.44188,-1.02134,1.80008,0.38937,0.11103,0.17176,0.60698,0.00045,3,2,0
+replication,populisme selon Akkerman,populisme,écart : Responsables politiques,3,1.67506,0.18167,0.8934,2.45673,0.01156,0.2058,43.1924,0.17199,-1.81297,5.1631,1.6714,0.13739,1.40211,1.94069,0.0,3,3,0
+replication,populisme selon Akkerman,populisme,écart : Partis politiques,3,1.38056,0.25473,0.28456,2.47656,0.0324,0.37428,71.70692,0.02918,-4.37199,7.1331,1.38726,0.13464,1.12336,1.65116,0.0,3,3,0
+replication,populisme selon Akkerman,populisme,écart : Union européenne,3,1.16022,0.39946,-0.5585,2.87894,0.10091,0.65953,90.46312,3e-05,-8.63715,10.9576,1.19226,0.12001,0.95705,1.42748,0.0,3,2,0
+replication,populisme selon Akkerman,populisme,écart : Scientifiques,3,0.60252,0.28014,-0.60282,1.80786,0.16444,0.44361,81.78627,0.00413,-6.06393,7.26897,0.64797,0.11131,0.42979,0.86614,0.0,3,2,0
+replication,populisme selon Akkerman,populisme,écart : Médias traditionnels,3,0.40439,0.18912,-0.40932,1.21809,0.16592,0.26534,64.4217,0.06016,-3.73578,4.54455,0.39726,0.11035,0.18098,0.61354,0.00032,3,1,0
+replication,populisme selon Akkerman,populisme,écart : moyenne des huit autres,3,1.00558,0.20032,0.14369,1.86747,0.03747,0.31442,81.00561,0.00517,-3.7314,5.74256,1.02705,0.08428,0.86186,1.19223,0.0,3,3,0
+replication,populisme selon Akkerman,populisme,écart : moyenne des non politiques,3,0.71248,0.20742,-0.17998,1.60495,0.07531,0.32606,81.01496,0.00516,-4.19771,5.62267,0.74437,0.08629,0.57525,0.9135,0.0,3,2,0
 replication,moins de 45 ans,complot,descriptif,3,-0.16379,0.10864,-0.63121,0.30363,0.27064,0.0,0.0,0.95733,-1.54413,1.21655,-0.16379,0.10864,-0.37671,0.04914,0.13163,0,0,0
 replication,moins de 45 ans,complot,conditionnel,3,0.36164,0.18684,-0.44227,1.16555,0.19257,0.25678,63.29698,0.06557,-3.67333,4.3966,0.36511,0.1137,0.14226,0.58795,0.00132,3,1,0
 replication,moins de 45 ans,populisme,descriptif,3,-0.55449,0.10561,-1.00891,-0.10007,0.03442,0.0,0.0,0.7534,-1.89645,0.78746,-0.55449,0.10561,-0.7615,-0.34749,0.0,0,0,3
@@ -527,6 +575,30 @@ ensemble,populisme sans « politiciens immoraux »,populisme,écart : Scientifiq
 ensemble,populisme sans « politiciens immoraux »,populisme,écart : Médias traditionnels,8,0.41292,0.13862,0.08515,0.7407,0.02055,0.35221,83.08749,0.0,-0.51325,1.3391,0.35554,0.05923,0.23945,0.47163,0.0,7,4,0
 ensemble,populisme sans « politiciens immoraux »,populisme,écart : moyenne des huit autres,8,0.66451,0.08739,0.45786,0.87117,0.00013,0.20752,73.51941,0.00042,0.11353,1.2155,0.64662,0.04691,0.55468,0.73856,0.0,8,8,0
 ensemble,populisme sans « politiciens immoraux »,populisme,écart : moyenne des non politiques,8,0.49743,0.11298,0.23027,0.76459,0.00315,0.28847,82.98487,0.0,-0.26064,1.25549,0.46131,0.04782,0.36758,0.55504,0.0,8,6,0
+ensemble,populisme selon Akkerman,complot,descriptif,8,-0.00862,0.0878,-0.21623,0.19898,0.92451,0.2214,80.36507,1e-05,-0.59141,0.57416,0.00512,0.03931,-0.07192,0.08216,0.89635,4,1,2
+ensemble,populisme selon Akkerman,complot,conditionnel,8,0.5167,0.12358,0.22448,0.80891,0.00413,0.32866,89.3869,0.0,-0.34247,1.37587,0.52942,0.04173,0.44763,0.61121,0.0,8,7,0
+ensemble,populisme selon Akkerman,populisme,descriptif,8,-0.07465,0.06659,-0.23211,0.08282,0.2993,0.14815,64.96538,0.00561,-0.4721,0.32281,-0.04596,0.04009,-0.12454,0.03262,0.25165,2,0,2
+ensemble,populisme selon Akkerman,populisme,conditionnel,8,0.45335,0.07033,0.28704,0.61966,0.00035,0.16031,64.25072,0.00655,0.02498,0.88171,0.44997,0.04115,0.36932,0.53063,0.0,8,8,0
+ensemble,populisme selon Akkerman,complot,écart : Parlement,8,0.85676,0.18515,0.41895,1.29456,0.0024,0.47509,83.84656,0.0,-0.3909,2.10442,0.81929,0.07625,0.66984,0.96873,0.0,8,6,0
+ensemble,populisme selon Akkerman,complot,écart : Justice,8,0.81942,0.18805,0.37474,1.2641,0.00332,0.48882,84.74549,0.0,-0.46215,2.10099,0.82714,0.07329,0.6835,0.97079,0.0,8,5,0
+ensemble,populisme selon Akkerman,complot,écart : Police,8,0.2947,0.19269,-0.16093,0.75033,0.17001,0.51267,88.80454,0.0,-1.04543,1.63483,0.30013,0.06431,0.17409,0.42617,0.0,5,3,0
+ensemble,populisme selon Akkerman,complot,écart : Responsables politiques,8,0.83521,0.10292,0.59184,1.07859,8e-05,0.20162,48.40736,0.05942,0.28131,1.38912,0.83053,0.0731,0.68725,0.97381,0.0,8,8,0
+ensemble,populisme selon Akkerman,complot,écart : Partis politiques,8,0.69381,0.1027,0.45097,0.93664,0.00026,0.20135,49.57786,0.05331,0.14075,1.24687,0.6839,0.07316,0.54051,0.82729,0.0,8,6,0
+ensemble,populisme selon Akkerman,complot,écart : Union européenne,8,1.14579,0.22875,0.60489,1.68668,0.00155,0.61534,91.16456,0.0,-0.46056,2.75214,1.08864,0.06944,0.95254,1.22475,0.0,8,7,0
+ensemble,populisme selon Akkerman,complot,écart : Scientifiques,8,1.01199,0.22102,0.48937,1.53462,0.00255,0.59537,91.14468,0.0,-0.54198,2.56596,0.99778,0.06681,0.86682,1.12873,0.0,8,7,0
+ensemble,populisme selon Akkerman,complot,écart : Médias traditionnels,8,0.53251,0.17801,0.11158,0.95344,0.02018,0.46966,86.97328,0.0,-0.69647,1.76149,0.49412,0.06309,0.37046,0.61777,0.0,7,5,0
+ensemble,populisme selon Akkerman,complot,écart : moyenne des huit autres,8,0.77833,0.1557,0.41015,1.1465,0.00157,0.41748,90.787,0.0,-0.31195,1.8686,0.78378,0.04907,0.68761,0.87995,0.0,8,7,0
+ensemble,populisme selon Akkerman,complot,écart : moyenne des non politiques,8,0.76186,0.18396,0.32687,1.19685,0.00434,0.49969,92.84433,0.0,-0.54106,2.06478,0.75024,0.05086,0.65055,0.84993,0.0,8,7,0
+ensemble,populisme selon Akkerman,populisme,écart : Parlement,8,1.09144,0.17007,0.68927,1.4936,0.00036,0.42734,78.83011,3e-05,-0.034,2.21687,1.04683,0.07635,0.89718,1.19648,0.0,8,8,0
+ensemble,populisme selon Akkerman,populisme,écart : Justice,8,0.77756,0.08663,0.5727,0.98241,4e-05,0.13735,31.42933,0.17707,0.38021,1.1749,0.76955,0.07114,0.63011,0.90899,0.0,8,8,0
+ensemble,populisme selon Akkerman,populisme,écart : Police,8,0.2962,0.06386,0.14519,0.44721,0.00237,0.0,0.0,0.76355,0.13994,0.45247,0.2962,0.06386,0.17103,0.42137,0.0,8,3,0
+ensemble,populisme selon Akkerman,populisme,écart : Responsables politiques,8,1.48928,0.14247,1.1524,1.82616,2e-05,0.34092,73.35759,0.00045,0.58518,2.39338,1.43708,0.07458,1.29089,1.58326,0.0,8,8,0
+ensemble,populisme selon Akkerman,populisme,écart : Partis politiques,8,1.23905,0.13276,0.92512,1.55297,3e-05,0.3095,66.86615,0.00359,0.41501,2.06309,1.21006,0.07406,1.0649,1.35523,0.0,8,8,0
+ensemble,populisme selon Akkerman,populisme,écart : Union européenne,8,0.78912,0.20074,0.31445,1.26379,0.00567,0.53472,88.32563,0.0,-0.60846,2.18671,0.77136,0.0656,0.64277,0.89994,0.0,8,5,0
+ensemble,populisme selon Akkerman,populisme,écart : Scientifiques,8,0.1653,0.19197,-0.28864,0.61924,0.41773,0.50947,87.60649,0.0,-1.1669,1.49749,0.18507,0.0647,0.05825,0.31188,0.00423,5,3,1
+ensemble,populisme selon Akkerman,populisme,écart : Médias traditionnels,8,0.40208,0.07515,0.22439,0.57978,0.00106,0.11396,27.70901,0.20726,0.06806,0.73611,0.3942,0.06293,0.27087,0.51754,0.0,8,4,0
+ensemble,populisme selon Akkerman,populisme,écart : moyenne des huit autres,8,0.78627,0.11107,0.52364,1.0489,0.0002,0.28201,81.0174,0.0,0.04463,1.52791,0.76291,0.04819,0.66846,0.85737,0.0,8,8,0
+ensemble,populisme selon Akkerman,populisme,écart : moyenne des non politiques,8,0.49161,0.10545,0.24227,0.74095,0.00231,0.26208,77.80513,5e-05,-0.19964,1.18286,0.48035,0.04933,0.38367,0.57704,0.0,8,5,0
 ensemble,moins de 45 ans,complot,descriptif,8,0.07051,0.10546,-0.17886,0.31988,0.52517,0.24739,68.63856,0.00224,-0.58755,0.72857,0.09306,0.05676,-0.01819,0.2043,0.1011,3,2,0
 ensemble,moins de 45 ans,complot,conditionnel,8,0.48537,0.11844,0.2053,0.76543,0.00458,0.27983,70.38388,0.00132,-0.25815,1.22889,0.48543,0.06334,0.36127,0.60958,0.0,8,4,0
 ensemble,moins de 45 ans,populisme,descriptif,8,-0.3421,0.06807,-0.50305,-0.18116,0.00152,0.10156,25.39375,0.22634,-0.64126,-0.04295,-0.3378,0.0568,-0.44912,-0.22648,0.0,0,0,5

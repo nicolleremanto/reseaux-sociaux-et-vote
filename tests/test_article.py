@@ -44,7 +44,7 @@ def test_parse_replication(tmp_path, monkeypatch):
     n = 30
     r = np.random.default_rng(0)
     d = pd.DataFrame({f"trust{i}": r.integers(0, 11, n) for i in range(1, 10)})
-    for c in [f"social_views1.{i}" for i in range(1, 6)] + [f"pol_ideas1.{i}" for i in range(1, 15)]:
+    for c in [f"social_views1.{i}" for i in range(1, 6)] + [f"pol_ideas1.{i}" for i in range(1, 15)] + [f"pol_ideas2.{i}" for i in range(9, 17)]:
         d[c] = r.integers(1, 6, n)
     d = d.assign(age_yrs=np.arange(1, n + 1), gender=1, education=3, age_groups=np.arange(n) % 5 + 1, lrscale=5)
     d.loc[0, "gender"] = 99
@@ -56,3 +56,4 @@ def test_parse_replication(tmp_path, monkeypatch):
     a = t[t["pays"] == "Italie"]
     assert len(a) == n - 1 and a["age"].tolist() == list(range(19, 18 + n))
     assert (a["tranche"].to_numpy() == (a["age"].to_numpy() - 18) % 5 + 1).all() and (a["droite"] == 5).all()
+    assert a["akkerman"].tolist() == pytest.approx(d[[f"pol_ideas2.{i}" for i in range(9, 17)]].mean(axis=1)[1:].tolist())

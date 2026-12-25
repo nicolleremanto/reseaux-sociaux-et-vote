@@ -3,9 +3,11 @@
 [![tests](https://github.com/nicolleremanto/reseaux-sociaux-et-vote/actions/workflows/tests.yml/badge.svg)](https://github.com/nicolleremanto/reseaux-sociaux-et-vote/actions/workflows/tests.yml)
 
 On accuse les réseaux sociaux de fabriquer des électeurs, des complotistes et des populistes. Ce projet confronte l'accusation à quatre jeux de données : une expérience où l'on a payé des gens
-pour quitter Facebook avant une élection, des sondages dans cinq pays, des forums politiques observés de près, et trente ans d'élections dans 115 pays.
+pour quitter Facebook avant une élection, des sondages dans sept pays, des forums politiques observés de près, et trente ans d'élections dans 115 pays.
 
 Le rapport complet est le notebook [`notebooks/rapport.ipynb`](notebooks/rapport.ipynb). Ce README en donne la version courte, lisible sans connaissance en statistiques.
+
+La partie sur la confiance, le populisme et les complots fait l'objet d'un **article en anglais** : [manuscrit](article/manuscript.md), [supplément](article/supplement.md), [protocole public](docs/protocole.md) déposé avant l'analyse des trois dernières enquêtes. Le manuscrit attend la relecture et la signature d'un auteur humain.
 
 ## Sommaire
 
@@ -31,7 +33,9 @@ Petit n'est pas négligeable : beaucoup d'élections se jouent à moins.**
 | Un réseau peut-il faire voter ? | Oui, un peu : un message montrant les amis qui ont voté a ajouté 0,39 point de participation, mesuré sur 6,3 millions de personnes retrouvées dans les listes électorales. Le même message sans les amis n'a rien changé | Qu'il fait voter *pour quelqu'un* |
 | Rend-il mieux informé ? | On connaît un peu mieux l'actualité avec Facebook, y compris en France | Qu'on est mieux informé au total : on distingue peut-être moins bien le vrai du faux |
 | Polarise-t-il ? | En 2018, quitter Facebook réduit la polarisation sur les sujets (étude d'origine) ; en 2020, rien de visible | L'effet de dix ans d'usage : ces expériences durent quelques semaines |
-| Va-t-il avec le complotisme ? | Oui en France, en Espagne et au Brésil, à confiance égale dans les institutions ; fragile en Pologne, absent en Argentine | Qui cause quoi : les réseaux peuvent créer ces croyances ou les attirer |
+| Ceux qui font confiance aux réseaux sont-ils plus populistes ? | Pris tels quels, non : plutôt moins, ou autant, selon les questions posées. À confiance égale dans tout le reste, oui, dans les huit enquêtes | Qu'une des deux réponses est « la bonne » : ce sont deux questions |
+| Plus complotistes ? | À confiance égale dans le reste, oui en moyenne ; très net en France et en Italie, nul en Argentine | Qui cause quoi : les réseaux peuvent créer ces croyances ou les attirer |
+| Les réseaux sont-ils un cas à part ? | Plus que la moyenne des autres objets de confiance, dans les huit enquêtes. Plus que *chacun* d'eux, dans cinq cas sur seize seulement | Que c'est propre aux réseaux : la police et les scientifiques les suivent de près |
 | Internet nourrit-il le populisme ? | Selon le calcul : moins, plus, ou rien | La réponse : indécidable avec ces données |
 
 ## Contexte
@@ -55,7 +59,7 @@ Du plus solide au plus fragile :
 
 1. **Rejouer** une expérience avec tirage au sort sur 1 650 Américains, et mesurer ce qu'elle est *capable* de voir.
 2. **Confronter** à 20 études publiées, y compris celles qui contredisent nos résultats, dont chaque chiffre est recherché mot pour mot dans l'article.
-3. **Comparer** dans cinq pays ceux qui font confiance aux réseaux et les autres, avec et sans prise en compte de la confiance dans les institutions.
+3. **Comparer** dans sept pays ceux qui font confiance aux réseaux et les autres, avec et sans prise en compte du reste de leur confiance ; refaire le calcul pour huit autres objets de confiance ; puis annoncer publiquement sept prédictions et les tester sur trois nouvelles enquêtes.
 4. **Observer** qui parle et qui se tait dans des forums créés pour l'étude.
 5. **Tester** le lien entre internet et populisme avec un témoin absurde : l'internet de cinq ans *plus tard* ne peut pas agir sur une élection passée.
 
@@ -67,6 +71,7 @@ Le détail est dans [`docs/methode.md`](docs/methode.md).
 | --- | --- | --- |
 | [Allcott, Braghieri, Eichmeyer et Gentzkow](https://doi.org/10.1257/aer.20190658) | arrêt de Facebook pendant quatre semaines, élections américaines de 2018 (table non redistribuée) | 2 823 personnes, dont 1 650 retenues |
 | [Enquêtes UNED](https://zenodo.org/records/12706958) | attitudes politiques en 2023 : France, Espagne, Pologne, Brésil, Argentine | 7 494 personnes |
+| [Enquêtes UNED de 2022](https://zenodo.org/records/20772797) | mêmes questions, réservées à la vérification : Italie, Grèce, Espagne | 3 219 personnes |
 | [Oswald, Schulz et Lorenz-Spreen](https://zenodo.org/records/16109520) | forums politiques Reddit créés pour l'étude, 2024 | 520 inscrits, 5 744 messages |
 | [V-Party](https://www.v-dem.net/data/v-party-dataset/) et [accès à internet](https://ourworldindata.org/grapher/share-of-individuals-using-the-internet) | score populiste des partis et part de la population connectée, 1990-2019 | 713 élections, 115 pays |
 
@@ -75,7 +80,7 @@ Les garder ferait passer de trois à cinq le nombre d'effets « significatifs »
 
 **Une table absente.** Faute de licence claire, les réponses individuelles de l'expérience Facebook ne sont pas redistribuées ici. Le programme les télécharge depuis la source publique à la première exécution (5 Mo).
 
-**Contrôles.** Vingt-deux contrôles, aucun échec, deux alertes : l'échantillon Facebook penche démocrate (64 %), et trois personnes ont écrit sur Reddit sans être notées comme inscrites. Ils sont dans [`controles_qualite.csv`](data/processed/controles_qualite.csv), et chacun est testé
+**Contrôles.** Vingt-quatre contrôles, aucun échec, deux alertes : l'échantillon Facebook penche démocrate (64 %), et trois personnes ont écrit sur Reddit sans être notées comme inscrites. Ils sont dans [`controles_qualite.csv`](data/processed/controles_qualite.csv), et chacun est testé
 sur une anomalie fabriquée.
 
 ## Les résultats en neuf points
@@ -152,19 +157,33 @@ institutions que chez les autres. Il tombe à +11 [0 ; 21] si l'on compare des g
 
 ### 7. Populisme et complots : la comparaison change la réponse
 
-![Lien entre confiance dans les réseaux et attitudes, selon l'ajustement](reports/figures/07_inversion.png)
+![Lien entre confiance dans les réseaux et attitudes, selon l'ajustement, dans huit enquêtes](reports/figures/07_signe.png)
 
-**Comment lire.** En gris, à âge, genre et études égaux. En bleu, on compare en plus des gens qui font la même confiance aux institutions.
+**Comment lire.** En gris, à âge, genre et études égaux. En bleu, on compare en plus des gens qui font la même confiance aux huit autres objets : Parlement, police, scientifiques, médias… À droite de zéro, plus on fait confiance aux réseaux, plus on adhère.
 
-**Ce qu'on en conclut.** Sur le **populisme**, l'estimation passe de négative à positive dans les cinq pays ; après ajustement, elle est nette en France, en Espagne et en Pologne, limite en Argentine, et compatible avec zéro au Brésil. Sur les **complots**, le lien se renforce en France, en Espagne et au Brésil. Il change de signe en Pologne, où il reste fragile, et il est nul en Argentine.
+**Ce qu'on en conclut.** Pour le **populisme**, le lien change de sens dans les huit enquêtes : −0,43 écart-type [−0,63 ; −0,22] pris tel quel, +0,34 [0,18 ; 0,49] à confiance égale. Pour les **complots**, il passe de rien du tout à +0,52 [0,22 ; 0,81], avec de grands écarts entre pays.
+Les deux calculs sont justes. Le premier décrit ceux qui font confiance aux réseaux. Le second isole ce que cette confiance a de particulier.
 
-![Lien avec les complots pour neuf objets de confiance](reports/figures/08_objets_de_confiance.png)
+**Vérifié sur des données neuves.** Ces résultats viennent d'abord de cinq enquêtes explorées librement. Sept prédictions ont ensuite été [publiées](docs/protocole.md) avant tout calcul sur l'Italie, la Grèce et l'Espagne de 2022. Six se sont vérifiées. La septième était fausse : nous pensions que, pour le populisme, les réseaux ne dépasseraient pas les scientifiques.
 
-**Comment lire.** Un point par pays. À droite de zéro, plus on fait confiance à cet objet, plus on croit aux complots.
+![Le même calcul pour neuf objets de confiance](reports/figures/08_objets_de_confiance.png)
 
-**Ce qu'on en conclut.** Sur neuf objets de confiance, les réseaux sociaux sont en moyenne le plus lié aux complots. À l'autre bout, l'Union européenne, la justice et les scientifiques. Ce n'est pas une simple habitude de répondre oui : le lien tient quand on en tient compte.
+**Comment lire.** Un gros point par objet pour la moyenne, un petit par enquête.
 
-**Limites.** Une corrélation : les réseaux ont pu nourrir ces croyances, ou accueillir ceux qui les avaient déjà.
+**Les réseaux sont-ils un cas à part ?** En moyenne, ils arrivent en tête pour les deux attitudes. Mais un rival les suit de près à chaque fois : la confiance dans les **scientifiques** pour le populisme, dans la **police** pour les complots. En Argentine, faire confiance aux scientifiques va même davantage avec le populisme.
+
+![Réseaux sociaux comparés à chaque autre objet](reports/figures/14_ecarts.png)
+
+**Comment lire.** À droite de zéro, les réseaux ont un lien plus fort que cet objet. En bleu, les trois enquêtes de vérification.
+
+**Ce qu'on en conclut.** Dans la vérification, les réseaux dépassent chacun des huit autres objets, mais de justesse pour ces deux rivaux (p = 0,04 et 0,048). Enquête par enquête, ils ne les dépassent nettement tous que dans cinq cas sur seize.
+
+**Limites.**
+
+* Une corrélation : les réseaux ont pu nourrir ces idées, ou accueillir ceux qui les avaient déjà. Pour le populisme, un facteur caché pourrait même tout expliquer.
+* Avec une autre série de questions sur le populisme, le lien pris tel quel est proche de zéro au lieu d'être négatif. Celui à confiance égale reste positif partout.
+* Un lien plus fort chez les gens confiants en général : tentant à interpréter, mais la plupart des autres objets montrent la même chose.
+* L'échantillon n'est pas tiré au sort dans la population : ce sont des volontaires de panels en ligne.
 
 ### 8. Une minorité parle, une minorité plus petite reçoit la désinformation
 
@@ -211,7 +230,8 @@ institutions que chez les autres. Il tombe à +11 [0 ; 21] si l'on compare des g
 | **Écart-type** | Unité commune pour comparer des mesures différentes. 0,1 est petit, 0,8 est grand. |
 | **Puissance** | Probabilité de voir un effet quand il existe. |
 | **Correction pour onze tests** | En posant onze questions, le hasard en rend souvent une « significative ». On relève donc l'exigence. |
-| **À confiance égale** | On compare des gens qui font la même confiance aux institutions, pour isoler ce qui est propre aux réseaux. |
+| **À confiance égale** | On compare des gens qui font la même confiance à tout le reste, pour isoler ce que la confiance dans les réseaux a de particulier. |
+| **Protocole public** | Les prédictions et le calcul sont publiés avant de regarder les données. On ne peut donc pas les ajuster après coup. |
 | **Polarisation affective** | Écart entre la sympathie pour son camp et pour l'autre. |
 | **Témoin** | Question dont on connaît la réponse. Si le calcul se trompe dessus, on se méfie du reste. |
 
@@ -223,7 +243,7 @@ cd reseaux-sociaux-et-vote
 pip install -r requirements.txt
 ```
 
-Ouvrir `notebooks/rapport.ipynb` et faire **Run All** (Python 3.11 ou plus récent, moins d'une minute). Les tables nécessaires, moins de 1 Mo, sont dans le dépôt, sauf celle de l'expérience Facebook, téléchargée automatiquement (connexion nécessaire la première fois).
+Ouvrir `notebooks/rapport.ipynb` et faire **Run All** (Python 3.11 ou plus récent, moins d'une minute). Les tables nécessaires, environ 2 Mo, sont dans le dépôt, sauf celle de l'expérience Facebook, téléchargée automatiquement (connexion nécessaire la première fois).
 
 Pour tout reconstruire depuis les sources (environ 15 Mo) :
 
@@ -231,7 +251,7 @@ Pour tout reconstruire depuis les sources (environ 15 Mo) :
 make pipeline
 ```
 
-Autres cibles : `make rapide` (depuis les tables versionnées), `make tests`, `make qualite`, `make figures`, `make rapport`. À chaque poussée, GitHub Actions lance les tests et exécute le notebook sur un clone neuf.
+Autres cibles : `make rapide` (depuis les tables versionnées), `make tests`, `make qualite`, `make figures`, `make rapport`, `make article` (tous les chiffres, figures et textes de l'article, avec pandoc). À chaque poussée, GitHub Actions lance les tests et exécute le notebook sur un clone neuf.
 
 ## Organisation du dépôt
 
@@ -244,13 +264,19 @@ src/reseaux/
 ├── litterature.py   études citées, extraits et vérification
 ├── robustesse.py    variantes, permutations et effets introduits
 ├── quality.py       contrôles de qualité
-├── viz.py           treize figures
+├── viz.py           figures du rapport
+├── specificite.py   lien propre aux réseaux : écarts, décomposition, deux mondes, synthèses
+├── mesure.py        fiabilité et analyse factorielle entre pays
+├── confirmatoire.py les sept tests du protocole, figés avant l'analyse
+├── article.py       toutes les tables de l'article
+├── viz_article.py   ses figures, en anglais et en français
 └── pipeline.py      orchestration (python -m reseaux.pipeline)
 
 notebooks/rapport.ipynb   le rapport
-docs/                     méthode, sources, journal des décisions
+article/                  manuscrit, supplément, références, figures et tables (anglais)
+docs/                     méthode, sources, protocole, journal des décisions
 data/processed/           tables légères versionnées
-reports/                  figures et resultats.json
+reports/                  figures, resultats.json et article.json
 tests/                    tests sur données fabriquées
 ```
 
@@ -261,6 +287,6 @@ Par ordre de gravité :
 1. **L'essentiel est peut-être hors de portée.** Ces expériences retirent un réseau à quelques personnes, quelques semaines, dans un monde où tous les autres y restent. Elles ne mesurent ni l'effet sur les médias, les partis et les candidats, ni celui de dix ans d'usage.
 2. **Notre expérience est trop petite pour le vote** : elle ne verrait un effet de 6 points que dans 85 % des cas, et un effet de 2 points dans 19 %.
 3. **La seule preuve causale que nous calculons est américaine et date de 2018.** Ni TikTok, ni la France.
-4. **Les sondages mesurent la confiance dans les réseaux, pas leur usage**, et ne disent pas ce qui cause quoi.
+4. **Les sondages mesurent la confiance dans les réseaux, pas leur usage**, et ne disent pas ce qui cause quoi. Ils ont été remplis par des volontaires de panels en ligne.
 5. **Le vote et l'opinion sont déclarés**, et l'échantillon Facebook penche démocrate.
 6. **Les études publiées sont une sélection**, pas une revue systématique.

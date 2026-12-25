@@ -8,7 +8,7 @@
 | Exclure les 1 059 personnes qui demandaient plus de 102 dollars | l'offre ne pouvait pas les faire partir, et le fichier les range avec les restés |
 | Calculer la puissance avant d'interpréter l'absence d'effet | « rien vu » dans une petite étude ne dit presque rien |
 | Montrer le lien avec et sans la confiance dans les institutions | le signe change ; n'en montrer qu'un serait choisir la conclusion |
-| Refaire le calcul pour neuf objets de confiance | sinon rien ne dit que les réseaux sont un cas à part |
+| Refaire le calcul pour neuf objets de confiance | sinon rien ne dit que les réseaux sont un cas à part (fait pour les complots seulement : voir le 25 décembre) |
 | Garder les quatre modèles de pays | leur désaccord est le résultat |
 | Remplacer les identifiants d'origine | la publication n'en a pas besoin |
 
@@ -31,3 +31,22 @@
 * « Quitter Facebook rend moins informé » cachait que l'indice global de connaissances ne bouge pas, et qu'on distingue peut-être mieux le vrai du faux.
 * L'extrait « vérifié » d'une étude n'était que son titre. Remplacé par son résultat.
 * Réponses individuelles de l'expérience Facebook retirées du dépôt : licence non établie.
+
+## 25 décembre 2026 : de rapport à article
+
+| Décision | Raison |
+| --- | --- |
+| Une seule question : le lien avec les réseaux leur est-il propre ? | le rapport en posait quatre, sans contribution unique |
+| Facebook, Reddit, pays et recension restent ici mais sortent de l'article | d'autres les ont mieux traités |
+| Publier prédictions et code avant d'ouvrir les enquêtes de 2022 | les cinq premières ont servi à trouver les idées ; elles ne peuvent pas les confirmer |
+| Tester les écarts, pas les comparer à l'œil | « significatif ici, pas là » n'est pas une différence |
+| Une seconde échelle de populisme, après la réplication | la nôtre a quatre phrases, surtout contre les élites ; décision tardive, donc exploratoire |
+
+**Ce que ces analyses ont corrigé**
+
+* « Les réseaux sont un cas à part » n'avait été testé que pour les complots. Pour le populisme, les scientifiques font presque autant, et davantage en Argentine.
+* La prédiction H7 (les réseaux ne dépasseraient pas tous les objets pour le populisme) a été infirmée, de justesse. Elle est rapportée comme telle.
+* « Le lien dépend de la confiance générale » : l'interaction existe aussi pour la plupart des autres objets, et sa taille change avec la forme du modèle. Aucune conclusion n'en est tirée.
+* « Les réseaux vont avec moins de populisme » ne vaut que pour notre échelle : avec la seconde, le lien pris tel quel est proche de zéro.
+
+**Erreur vue en cours de route.** L'âge de 2022 semblait être un nombre d'années moins 17. C'est un rang, avec quelques saisies atypiques. Vérifié contre les tranches d'âge du fichier.

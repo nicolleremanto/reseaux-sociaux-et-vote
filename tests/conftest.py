@@ -41,7 +41,7 @@ def fabriquer_enquetes(n=1500, graine=0, liste=tuple(config.ENQUETES)):
                           droite=r.integers(0, 11, n), vote_2022=r.choice(votes, n, p=poids / poids.sum()) if pays == "France" else None))
     t = pd.concat(t, ignore_index=True)
     items = {c: (t[k] + r.normal(0, 0.4, len(t))).round().clip(1, 5) for k, cs in (("complot", config.COMPLOT), ("populisme", config.POPULISME)) for c in cs}
-    return t.assign(**items, interet=1.0, tranche=pd.cut(t["age"], [0, 24, 34, 44, 54, 100], labels=False) + 1)
+    return t.assign(**items, interet=1.0, akkerman=t["populisme"], tranche=pd.cut(t["age"], [0, 24, 34, 44, 54, 100], labels=False) + 1)
 
 
 def fabriquer_reddit(n=400, graine=0):

@@ -11,16 +11,20 @@ Collecte de référence : 24 décembre 2026. `data/processed/manifeste.json` don
 | [Our World in Data](https://ourworldindata.org/grapher/share-of-individuals-using-the-internet), d'après l'UIT | part de la population connectée | CC BY 4.0 |
 | Résultats du premier tour de 2022 | Conseil constitutionnel | information publique |
 | [PubMed et PubMed Central](https://pubmed.ncbi.nlm.nih.gov/) (NCBI) | résumés et textes pour vérifier les citations | non redistribués |
+| [Olivas Osuna et coll., Italie, Grèce et Espagne 2022](https://zenodo.org/records/20772797) | mêmes questions, 3 246 personnes, terrain de Qualtrics du 23 mars au 5 avril 2022 ; réservé à la réplication | CC BY 4.0 |
 
 ## Pièges rencontrés
 
 * **Facebook** : 1 059 personnes que l'offre ne pouvait pas faire partir sont rangées avec les restés, y compris celles qui l'ont refusée.
 * **Facebook** : le corrigé du quiz et le questionnaire d'avant l'expérience manquent.
 * **UNED** : mêmes questions, mais la casse des variables et les codes d'études changent d'un pays à l'autre ; le nom du fichier aussi.
+* **UNED 2022** : `age_yrs` n'est pas un âge mais le rang de l'âge dans le fichier, et 99 code une non-réponse au genre et aux études ; le codebook ne dit ni l'un ni l'autre.
 * **V-Party** : les listes de coalition ont des voix mais pas de note.
 * **Reddit** : trois personnes ont écrit sans être notées comme inscrites.
 
-## Études citées
+## Études citées dans le rapport
+
+Celles de l'article sont dans `article/references.bib`, écrit et vérifié par `article/references.py`.
 
 | Source | PMID | Extrait vérifié |
 | --- | --- | --- |

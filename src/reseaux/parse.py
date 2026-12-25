@@ -82,6 +82,7 @@ def enquete(d: pd.DataFrame, pays: str) -> pd.DataFrame:
     s["accord"] = pd.concat([borne(c, 5) for c in config.ACCORD], axis=1).mean(axis=1)
     for c in config.COMPLOT + config.POPULISME:      # question par question : nécessaire pour juger la mesure
         s[c] = borne(c, 5)
+    s["akkerman"] = pd.concat([borne(c, 5) for c in config.AKKERMAN], axis=1).mean(axis=1, skipna=False)
     s["democratie"] = borne("Q14_107", 10)
     s["vote_2022"] = d["Q18_FR"].map(config.VOTE_2022) if "Q18_FR" in d else None
     return s
@@ -102,8 +103,11 @@ def replication() -> pd.DataFrame:
         d = pd.read_csv(config.RAW / "replication" / f"{nom}.csv")
         d = d.assign(age_yrs=d["age_yrs"] + 17, gender=d["gender"].where(d["gender"].isin([1, 2])), education=d["education"].where(d["education"].between(1, 5)))
         t = confirmatoire.replication(d, pays)
-        # Même filtre, donc mêmes lignes : la tranche d'âge emprunte la colonne gauche-droite, qui n'exclut personne.
-        t["tranche"] = confirmatoire.replication(d.assign(lrscale=d["age_groups"].fillna(0)), pays)["droite"].astype(int)
+        # Même filtre, donc mêmes lignes : la colonne ajoutée emprunte la place de la position gauche-droite, qui n'exclut personne.
+        ajouter = lambda v: confirmatoire.replication(d.assign(lrscale=v), pays)["droite"]
+        t["tranche"] = ajouter(d["age_groups"].fillna(0)).astype(int)
+        phrases = d[[f"pol_ideas2.{i}" for i in range(9, 17)]]
+        t["akkerman"] = ajouter(phrases.where((phrases >= 1) & (phrases <= 5)).mean(axis=1, skipna=False))
         s.append(t)
     return pd.concat(s, ignore_index=True)
 

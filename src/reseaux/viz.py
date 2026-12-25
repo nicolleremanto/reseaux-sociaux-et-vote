@@ -200,41 +200,6 @@ def vote_france(t: pd.DataFrame):
     return fig
 
 
-def inversion(liens: pd.DataFrame):
-    fig, axes = plt.subplots(1, 2, figsize=(10.5, 3.9), layout="constrained", sharey=True)
-    pays = ["France", "Espagne", "Brésil", "Pologne", "Argentine"]
-    for ax, (critere, titre) in zip(axes, (("complot", "croire aux complots"), ("populisme", "attitudes populistes"))):
-        for spec, c, dec, mot in ((analyse.SPECIFICATIONS[1], GRIS, 0.15, "à âge, genre et études égaux"),
-                                  (analyse.SPECIFICATIONS[2], BLEU, -0.15, "et à confiance égale dans les institutions")):
-            ax.set_xlim(-0.8, 1.6)
-            g = liens[(liens["critere"] == critere) & (liens["specification"] == spec)].set_index("pays").loc[pays]
-            _foret(ax, np.arange(5)[::-1] + dec, g, c, mot, d=2, marge=0.16)
-        _lignes(ax, np.arange(5)[::-1], pays)
-        ax.set_title(titre, loc="left", fontsize=11)
-        ax.set(xlabel="écart entre une confiance de 0 et de 10 (en écarts-types)", xlim=(-0.8, 1.6))
-    fig.legend(*axes[0].get_legend_handles_labels(), loc="outside lower right", ncols=2, fontsize=9)
-    _habiller(fig, "Le lien apparaît, ou change de sens, quand on compare à confiance égale dans les institutions",
-              "Lien entre la confiance dans les réseaux sociaux et deux attitudes, dans cinq enquêtes de 2023 ; traits : intervalles à 95 %", UNED)
-    return fig
-
-
-def objets(t: pd.DataFrame):
-    g = t.pivot(index="objet", columns="pays", values="effet")
-    g = g.loc[g.mean(axis=1).sort_values().index]
-    fig, ax = plt.subplots(figsize=(8.5, 4.2), layout="constrained")
-    for i, (nom, l) in enumerate(g.iterrows()):
-        c = BLEU if nom == "Réseaux sociaux" else GRIS
-        ax.hlines(i, l.min(), l.max(), color="#dddddd", lw=2.5, zorder=1)
-        ax.scatter(l, [i] * len(l), s=40, color=c, edgecolor="white", zorder=3)
-        ax.scatter([l.mean()], [i], marker="|", s=220, color=ENCRE, lw=2, zorder=4)
-    ax.annotate("France", (g.loc["Réseaux sociaux", "France"], len(g) - 1), xytext=(0, -13), textcoords="offset points", ha="center", fontsize=8.5)
-    _lignes(ax, range(len(g)), g.index)
-    ax.set_xlabel("lien avec la croyance aux complots, à confiance égale dans tout le reste (en écarts-types)")
-    _habiller(fig, "Les réseaux sociaux sont l'objet de confiance le plus lié aux complots, surtout en France",
-              "Un point par pays, un trait noir pour la moyenne. À droite de zéro : plus on fait confiance, plus on croit aux complots", UNED)
-    return fig
-
-
 # --- 3. Qui parle ----------------------------------------------------------------------------------------
 def concentration(part: pd.DataFrame):
     c = analyse.concentration(part)
@@ -329,8 +294,7 @@ def tout() -> dict:
         "01_effets_facebook": effets_facebook(e), "02_vote": vote_en_points(analyse.vote_en_points(fb)),
         "03_puissance": puissance(lire("injection")), "04_croyance": croyance(fb, e), "05_etudes_publiees": publiees(),
         "06_vote_france": vote_france(analyse.vote_selon_confiance(enq)),
-        "07_inversion": inversion(pd.concat([analyse.liens_confiance(enq, c) for c in ("complot", "populisme")])),
-        "08_objets_de_confiance": objets(analyse.tous_les_objets(enq)), "09_concentration": concentration(part),
+        "09_concentration": concentration(part),
         "10_parleurs": parleurs(analyse.parleurs(part)), "11_perception": perception(analyse.perception(avis)),
         "12_tendances": tendances(scr), "13_pays": pays(analyse.effet_internet(scr), lire("sensibilite_pays")),
     }

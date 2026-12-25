@@ -64,6 +64,8 @@ COMPLOT = ["Q9_61", "Q9_62"]
 ACCORD = [f"Q11_{i}" for i in range(75, 82)]     # sept phrases modérées et pluralistes, à l'opposé des phrases
                                                  # populistes : y dire oui aussi trahit une façon de répondre
 POPULISME = ["Q11_68", "Q11_71", "Q11_72", "Q11_74"]
+AKKERMAN = [f"Q12_{i}" for i in range(92, 100)]   # huit phrases que le codebook attribue à Akkerman et al. (2014) :
+                                                  # une seconde échelle de populisme, analysée après coup
 # Premier tour de 2022 : candidat -> bloc. Les blocs suivent la grille du ministère de l'Intérieur
 # de façon simplifiée ; « autre » rassemble les scores trop faibles pour être lus à part.
 VOTE_2022 = {1: "abstention", 2: "Macron", 3: "Le Pen", 4: "Mélenchon", 5: "Zemmour", 6: "Pécresse", 7: "Jadot",
