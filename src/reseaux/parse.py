@@ -80,6 +80,8 @@ def enquete(d: pd.DataFrame, pays: str) -> pd.DataFrame:
     s["complot"] = pd.concat([borne(c, 5) for c in config.COMPLOT], axis=1).mean(axis=1, skipna=False)
     s["populisme"] = pd.concat([borne(c, 5) for c in config.POPULISME], axis=1).mean(axis=1, skipna=False)
     s["accord"] = pd.concat([borne(c, 5) for c in config.ACCORD], axis=1).mean(axis=1)
+    for c in config.COMPLOT + config.POPULISME:      # question par question : nécessaire pour juger la mesure
+        s[c] = borne(c, 5)
     s["democratie"] = borne("Q14_107", 10)
     s["vote_2022"] = d["Q18_FR"].map(config.VOTE_2022) if "Q18_FR" in d else None
     return s
