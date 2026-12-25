@@ -34,7 +34,7 @@ EN = {"France": "France", "Espagne": "Spain 2023", "Pologne": "Poland", "Brésil
       "trois facteurs": "three factors", "quatre facteurs": "four factors", "confirmée": "confirmed", "infirmée": "refuted"}
 # Nombres tapés à la main : ils viennent du protocole, du plan de sondage ou d'une convention, pas d'un calcul.
 TAPES = {"0.05": "seuil", "0.30": "marge du protocole, § 6", "0.010": "seuil usuel du ΔCFI",
-         "4.0": "licence CC BY 4.0", "1,000": "tirages", "200,000": "taille simulée", "3,246": "effectif des fichiers bruts, contrôlé dans tests/test_article_texte.py"}
+         "4.0": "licence CC BY 4.0", "1,000": "tirages", "4,000": "tirages de puissance.py", "1,080": "personnes par échantillon, puissance.py", "2.4": "seuil de puissance.py", "0.001": "seuil d'affichage", "200,000": "taille simulée", "3,246": "effectif des fichiers bruts, contrôlé dans tests/test_article_texte.py"}
 
 
 # --- Lecture et mise en forme --------------------------------------------------------------------------------
@@ -122,8 +122,8 @@ def tableau(entetes: list[str], lignes: list[list[str]]) -> str:
 # --- Tableaux ------------------------------------------------------------------------------------------------
 def t_echantillons() -> str:
     f = T["fiabilites"].set_index("pays")
-    return tableau(["Sample", "n", "Mean age", "Women (%)", "Trust in social media", "Trust in other objects", "Conspiracy", "Populism", "α conspiracy", "α populism", "α trust"],
-                   [[EN[l["pays"]], n(l["n"], 0), n(l["age"], 1), n(l["femmes"], 0), n(l["reseaux"], 1), n(l["autres"], 1), n(l["complot"], 1), n(l["populisme"], 1),
+    return tableau(["Sample", "n", "Mean age", "45 or over (%)", "Women (%)", "Trust in social media", "Trust in other objects", "Conspiracy", "Populism", "α conspiracy", "α populism", "α trust"],
+                   [[EN[l["pays"]], n(l["n"], 0), "n/a" if pd.isna(l["age"]) else n(l["age"], 1), n(l["plus_de_45"], 0), n(l["femmes"], 0), n(l["reseaux"], 1), n(l["autres"], 1), n(l["complot"], 1), n(l["populisme"], 1),
                      *(n(f.loc[l["pays"], f"alpha_{k}"]) for k in ("complot", "populisme", "confiance"))] for _, l in T["description"].iterrows()])
 
 
@@ -181,10 +181,12 @@ def t_invariance() -> str:
 
 
 def t_mondes() -> str:
-    f = T["facteur_omis"].set_index(["pays", "critere"])
+    f, r = (T[k].set_index(["pays", "critere"]) for k in ("facteur_omis", "requis"))
+    dit = {"compatible": "yes", "douteux": "undecided", "exclu": "no"}
+    iv = lambda l, c: (lambda q: f"{n(q[c], 2, c == 'requis')} [{n(q[c + '_bas'])}, {n(q[c + '_haut'])}]")(r.loc[(l["pays"], l["critere"])])
     return tableau(["Sample, outcome", "r(SM, trust)", "r(SM, Y)", "r(trust, Y)", "Trust effect needed in B", "Hidden correlation needed", "Sign-compatible", "Robustness value", "Largest benchmark R²"],
-                   [[f"{EN[l['pays']]}, {EN[l['critere']].lower()}", *(n(l[c]) for c in ("r_reseaux_institutions", "r_reseaux_attitude", "r_institutions_attitude", "institutions_vers_attitude_B", "force_B")),
-                     "yes" if l["B_credible"] else "no", n(f.loc[(l["pays"], l["critere"]), "valeur_robustesse"], 3), n(f.loc[(l["pays"], l["critere"]), [c for c in f if c.startswith("r2_")]].max(), 3)]
+                   [[f"{EN[l['pays']]}, {EN[l['critere']].lower()}", *(n(l[c]) for c in ("r_reseaux_institutions", "r_reseaux_attitude", "r_institutions_attitude")), iv(l, "requis"), iv(l, "force"),
+                     dit[r.loc[(l["pays"], l["critere"]), "statut"]], n(f.loc[(l["pays"], l["critere"]), "valeur_robustesse"], 3), n(f.loc[(l["pays"], l["critere"]), [c for c in f if c.startswith("r2_")]].max(), 3)]
                     for _, l in T["mondes"].iterrows()])
 
 
@@ -214,6 +216,96 @@ def t_specifications() -> str:
     return tableau(["Outcome, trust adjustment", "Specifications", "Median", "Range", "Positive (%)", "Positive, p < 0.05 (%)", "Negative, p < 0.05 (%)"],
                    [[f"{EN[l['critere']]}, {nom[l['institutions']]}", n(l["n"], 0), n(l["mediane"], 2, True), f"{n(l['minimum'])} to {n(l['maximum'])}",
                      *(n(100 * l[c], 0) for c in ("positifs", "sig_pos", "sig_neg"))] for _, l in b.iterrows()])
+
+
+def t_retrait() -> str:
+    dit = {"aucun": "None (all three)", **{k: f"{EN[k]}" for k in REPLICATION}}
+    t = T["retrait"]
+    return tableau(["Sample left out", "H6, minus police", "p", "I² (%)", "Contrasts > 0 at p < 0.05", "H7, minus scientists", "p", "I² (%)", "Contrasts > 0 at p < 0.05"],
+                   [[dit[k], *(x for h in ("H6", "H7") for l in [t[(t["hypothese"] == h) & (t["sans"] == k)].iloc[0]]
+                               for x in (ic(l), p(l["p"]).replace("p = ", "").replace("p ", ""), n(l["i2"], 0), f"{l['nets']:.0f} of 8"))] for k in dit])
+
+
+def t_conjoint() -> str:
+    s = T["ecarts_synthese"].query("quantite == 'conjoint' and phase == 'replication'")
+    s = s[s["compare_a"].str.startswith("Q15")]
+    f = lambda c, k: s[(s["critere"] == c) & (s["libelle"] == k)].iloc[0]
+    q = lambda l: p(l["commun_p"]).replace("p = ", "").replace("p ", "")
+    return tableau(["Social media minus…", "Conspiracy beliefs", "p", "Populist attitudes", "p"],
+                   [[EN[k], ic(f("complot", k), True), q(f("complot", k)), ic(f("populisme", k), True), q(f("populisme", k))] for k in s["libelle"].unique()])
+
+
+def t_facteur() -> str:
+    t = T["facteur_unique"].set_index(["critere", "pays"])
+    return tableau(["Sample", *(f"{o}: {m}" for o in ("Populism", "Conspiracy") for m in ("observed", "one factor", "two factors"))],
+                   [[EN[k], *(n(t.loc[(c, k), m], 2, True) for c in ("populisme", "complot") for m in ("observe", "un_facteur", "deux_facteurs"))] for k in PAYS])
+
+
+def t_sept_pays() -> str:
+    q = {"descriptif": "descriptive", "conditionnel": "conditional", "écart : moyenne des huit autres": "minus mean of the eight"}
+    return tableau(["Outcome, quantity", "Eight samples", "Seven countries", "Prediction interval, seven countries"],
+                   [[f"{EN[c]}, {m}", huit(c, k), ic(l := ligne("sept_pays", critere=c, quantite=k)), f"{n(l['pred_bas'])} to {n(l['pred_haut'])}"]
+                    for c, proche in (("populisme", "écart : Scientifiques"), ("complot", "écart : Police"))
+                    for k, m in {**q, proche: "minus " + ("scientists" if c == "populisme" else "police")}.items()])
+
+
+def huit(critere: str, quantite: str) -> str:
+    return D(critere, quantite.removeprefix("écart : ")) if quantite.startswith("écart") else S(critere, quantite)
+
+
+def t_puissance() -> str:
+    t = T["puissance"]
+    return tableau(["Prediction", "Same true link in the three samples (%)", "Links differ as much as in 2023 (%)"],
+                   [[h, *(n(100 * ligne("puissance", hypothese=h, pays=k)["puissance"], 0) for k in ("homogène", "hétérogène"))] for h in t["hypothese"].unique()])
+
+
+# --- Petites formules du manuscrit ---------------------------------------------------------------------------
+def R(h: str, sans: str) -> str:
+    """Estimation d'une hypothèse sans un des échantillons."""
+    l = ligne("retrait", hypothese=h, sans=sans)
+    return f"{ic(l)}, {p(l['p'])}"
+
+
+def C(critere: str, contre: str) -> str:
+    """Écart entre réseaux et un objet quand les neuf confiances sont dans la même régression ; réplication."""
+    l = ligne("ecarts_synthese", critere=critere, quantite="conjoint", phase="replication", libelle=contre)
+    return f"{ic(l, True)}, {p(l['commun_p'])}"
+
+
+def nets(critere: str) -> list[str]:
+    """Enquêtes où le lien descriptif est négatif et le conditionnel positif, zéro exclu des deux intervalles."""
+    m = T["matrice"].query("critere == @critere and libelle == 'Réseaux sociaux'").set_index(["pays", "quantite"])
+    return [EN[k] for k in PAYS if m.loc[(k, "descriptif"), "haut"] < 0 < m.loc[(k, "conditionnel"), "bas"]]
+
+
+def touchent_zero(critere: str) -> list[str]:
+    m = T["matrice"].query("critere == @critere and libelle == 'Réseaux sociaux' and quantite == 'conditionnel'").set_index("pays")
+    return [EN[k] for k in PAYS if m.loc[k, "bas"] <= 0]
+
+
+def statuts(critere: str, *lesquels: str) -> list[str]:
+    r = T["requis"].query("critere == @critere").set_index("pays")
+    return [EN[k] for k in PAYS if r.loc[k, "statut"] in lesquels]
+
+
+def requis(pays: str, critere: str) -> str:
+    l = ligne("requis", pays=pays, critere=critere)
+    return f"{n(l['requis'], 2, True)} [{n(l['requis_bas'])}, {n(l['requis_haut'])}]"
+
+
+def pred(critere: str, quantite: str = "conditionnel") -> str:
+    l = ligne("matrice_synthese", critere=critere, quantite=quantite, phase="ensemble", libelle="Réseaux sociaux")
+    return f"{n(l['pred_bas'])} to {n(l['pred_haut'])}"
+
+
+def pw(*h: str) -> str:
+    t = T["puissance"]
+    v = 100 * t[t["hypothese"].isin(h)]["puissance"]
+    return f"{v.min():.0f}%" if len(h) > 1 else f"{v.min():.0f}% to {v.max():.0f}%"
+
+
+def et(noms: list[str]) -> str:
+    return noms[0] if len(noms) == 1 else ", ".join(noms[:-1]) + " and " + noms[-1]
 
 
 # --- Petites formules du supplément ---------------------------------------------------------------------------

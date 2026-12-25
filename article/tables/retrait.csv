@@ -1,0 +1,29 @@
+hypothese,critere,quantite,sans,effet,es,bas,haut,p,i2,nets,moins_net
+H1,populisme,conditionnel,aucun,0.23686,0.063,0.11337,0.36034,0.00017,0.0,,
+H1,populisme,conditionnel,Italie,0.26007,0.07828,0.10664,0.4135,0.00089,0.0,,
+H1,populisme,conditionnel,Grèce,0.24555,0.08144,0.08593,0.40517,0.00257,0.0,,
+H1,populisme,conditionnel,Espagne 2022,0.21,0.07256,0.06778,0.35223,0.0038,0.0,,
+H2,complot,conditionnel,aucun,0.5645,0.06954,0.42819,0.7008,0.0,75.35252,,
+H2,complot,conditionnel,Italie,0.43088,0.08824,0.25793,0.60384,0.0,51.5281,,
+H2,complot,conditionnel,Grèce,0.68363,0.08407,0.51886,0.84841,0.0,42.91268,,
+H2,complot,conditionnel,Espagne 2022,0.5666,0.08345,0.40304,0.73016,0.0,87.67311,,
+H3,populisme,descriptif,aucun,-0.70261,0.07115,-0.84206,-0.56316,0.0,51.30734,,
+H3,populisme,descriptif,Italie,-0.61228,0.08893,-0.78658,-0.43797,0.0,19.44207,,
+H3,populisme,descriptif,Grèce,-0.69614,0.08505,-0.86284,-0.52944,0.0,75.53886,,
+H3,populisme,descriptif,Espagne 2022,-0.79704,0.08756,-0.96866,-0.62541,0.0,0.0,,
+H4,complot,écart à la moyenne des huit,aucun,0.93802,0.08436,0.77268,1.10335,0.0,70.79254,,
+H4,complot,écart à la moyenne des huit,Italie,0.78478,0.1068,0.57545,0.9941,0.0,27.18715,,
+H4,complot,écart à la moyenne des huit,Grèce,1.05865,0.10068,0.86131,1.25599,0.0,50.77076,,
+H4,complot,écart à la moyenne des huit,Espagne 2022,0.95423,0.10274,0.75286,1.1556,0.0,85.23146,,
+H5,populisme,écart à la moyenne des huit,aucun,0.75954,0.0766,0.6094,0.90968,0.0,0.0,,
+H5,populisme,écart à la moyenne des huit,Italie,0.7671,0.09446,0.58195,0.95225,0.0,0.0,,
+H5,populisme,écart à la moyenne des huit,Grèce,0.73807,0.09847,0.54506,0.93108,0.0,0.0,,
+H5,populisme,écart à la moyenne des huit,Espagne 2022,0.77043,0.08921,0.59558,0.94529,0.0,0.0,,
+H6,complot,écart : Police,aucun,0.22745,0.11062,0.01063,0.44427,0.03978,88.48711,8.0,Police
+H6,complot,écart : Police,Italie,-0.03149,0.13323,-0.29263,0.22964,0.81314,80.81135,7.0,Police
+H6,complot,écart : Police,Grèce,0.51386,0.13546,0.24837,0.77935,0.00015,74.67263,8.0,Police
+H6,complot,écart : Police,Espagne 2022,0.20801,0.13788,-0.06224,0.47826,0.1314,94.22501,7.0,Police
+H7,populisme,écart : Scientifiques,aucun,0.19802,0.10006,0.0019,0.39413,0.04782,0.0,8.0,Scientifiques
+H7,populisme,écart : Scientifiques,Italie,0.2078,0.12259,-0.03247,0.44807,0.09005,6.91167,7.0,Scientifiques
+H7,populisme,écart : Scientifiques,Grèce,0.11791,0.13499,-0.14667,0.38249,0.38241,0.0,7.0,Scientifiques
+H7,populisme,écart : Scientifiques,Espagne 2022,0.24582,0.11298,0.02438,0.46727,0.02957,0.0,8.0,Scientifiques

@@ -85,8 +85,8 @@ def signe(langue: str = "fr"):
         axes[0].text(0.0, h, texte, transform=axes[0].get_yaxis_transform(), fontsize=8.5, color=ENCRE2, style="italic", va="center")
     axes[0].set_ylim(0.5, 12.2)
     fig.legend(*axes[0].get_legend_handles_labels(), loc="outside lower right", ncols=2, fontsize=9)
-    return _finir(fig, langue, "Holding other trust constant flips the link with populism in all eight samples" if en else
-                  "Pour le populisme, le lien change de sens dans les huit enquêtes",
+    return _finir(fig, langue, "The link rises in every sample once other trust is held constant" if en else
+                  "À confiance égale dans le reste, le lien remonte dans les huit enquêtes",
                   "Trust in social media and two attitudes; bars are 95% intervals, diamonds random-effects averages (Hartung-Knapp)" if en else
                   "Confiance dans les réseaux sociaux et deux attitudes ; traits : intervalles à 95 % ; losanges : moyenne à effets aléatoires")
 
@@ -148,14 +148,16 @@ def courbe(langue: str = "fr"):
             g = t[(t["critere"] == c) & ((t["institutions"] != "aucune") == ajuste)].sort_values("effet")
             x = np.linspace(0, 100, len(g))
             ax.scatter(x, g["effet"], s=9, color=couleur, lw=0)
-            ax.scatter([], [], s=30, color=couleur, label=f"{mot} ({len(g)})" if ax is axes[0] else None)
+            ax.scatter([], [], s=30, color=couleur, label=mot)
+            ax.text(0.03, 0.93 if ajuste else 0.86, f"{len(g):,} {'specifications' if en else 'calculs'}".replace(",", "," if en else "\u202f"),
+                    transform=ax.transAxes, color=couleur if ajuste else "#777777", fontsize=9)
         ax.axhline(0, color="#777777", lw=1)
         _axe(ax, langue, y=True)
         ax.set_title(nom(c, langue), loc="left", fontsize=11)
         ax.set_xlabel("specifications, from lowest to highest estimate (%)" if en else "calculs, du résultat le plus bas au plus haut (%)")
     axes[0].set_ylabel("SD per ten trust points" if en else "écarts-types pour dix points")
     fig.legend(*axes[0].get_legend_handles_labels(), loc="outside lower right", ncols=2, fontsize=9)
-    return _finir(fig, langue, "One choice drives the sign: whether other trust is held constant" if en else "Un seul choix décide du signe : tenir compte ou non du reste de la confiance",
+    return _finir(fig, langue, "The estimates depend most on whether other trust is held constant" if en else "Le résultat dépend surtout d'un choix : tenir compte ou non du reste de la confiance",
                   "Every combination of sample, outcome item, covariates, weights and exclusions" if en else
                   "Toutes les combinaisons d'enquête, de question, de covariables, de poids et d'exclusions")
 
@@ -204,7 +206,7 @@ def produits(langue: str = "fr"):
 def mondes(langue: str = "fr"):
     """Deux histoires causales qui produisent les mêmes corrélations, et ce que la seconde exige."""
     en = langue == "en"
-    t = lire("mondes")
+    t = lire("requis")
     pays = sum(article.PHASES.values(), [])
     fig, axes = plt.subplots(1, 3, figsize=(11.5, 3.9), layout="constrained", width_ratios=[1, 1, 1.35])
     noeuds = {"S": (0.12, 0.25), "T": (0.5, 0.85), "Y": (0.88, 0.25), "U": (0.92, 0.88)}
@@ -222,20 +224,24 @@ def mondes(langue: str = "fr"):
     axes[0].text(0.5, 0.12, "adjusted link is the direct link" if en else "le lien ajusté est le lien direct", ha="center", fontsize=8.5, color=ENCRE2)
     axes[1].text(0.5, 0.12, "no direct link at all" if en else "aucun lien direct", ha="center", fontsize=8.5, color=ENCRE2)
     ax = axes[2]
-    for c, couleur, dec in (("populisme", BLEU, 0.15), ("complot", ORANGE, -0.15)):
-        g = t[t["critere"] == c].set_index("pays").loc[pays]
-        y, ok = np.arange(8)[::-1] + dec, g["B_credible"].to_numpy(bool)
-        ax.scatter(g["force_B"][ok], y[ok], s=42, color=couleur, label=nom(c, langue), zorder=3)
-        ax.scatter(g["force_B"][~ok], y[~ok], s=42, facecolor="white", edgecolor=couleur, zorder=3)
-    ax.set_yticks(np.arange(8)[::-1], [nom(p, langue) for p in pays])
-    ax.set_xlim(0, 0.8)
+    ax.axvline(0, color="#777777", lw=1, zorder=1)
+    y = np.arange(8)[::-1]
+    for c, couleur, dec in (("populisme", BLEU, 0.16), ("complot", ORANGE, -0.16)):
+        _points(ax, y + dec, t[t["critere"] == c].set_index("pays").loc[pays], couleur, nom(c, langue), ("requis", "requis_bas", "requis_haut"))
+    ax.set_yticks(y, [nom(p, langue) for p in pays])
+    ax.grid(axis="y", visible=False)
+    ax.axvspan(0, 0.5, color=GRIS, alpha=0.18, lw=0, zorder=0)
+    ax.set_xlim(-0.7, 0.5)
+    ax.text(0.485, 7.55, "implausible" if en else "peu plausible", ha="right", va="center", fontsize=8.5, color=ENCRE2, style="italic")
+    ax.set_ylim(-0.5, 7.9)
     _axe(ax, langue)
-    ax.set_xlabel("correlation of hidden factor with trust and attitude" if en else "corrélation du facteur caché avec la confiance et l'attitude", fontsize=9)
-    ax.set_title("What world B requires" if en else "Ce que le monde B exige", loc="left", fontsize=11)
+    ax.set_xlabel("effect of other trust on the attitude (standardised)" if en else "effet du reste de la confiance sur l'attitude (standardisé)", fontsize=9)
+    ax.set_title("Effect that B requires" if en else "Effet que B exige", loc="left", fontsize=11)
     ax.legend(fontsize=8.5, loc="lower left", bbox_to_anchor=(0, -0.42), ncols=2)
-    return _finir(fig, langue, "Two causal stories fit the same correlations" if en else "Deux histoires causales donnent les mêmes corrélations",
-                  "Hollow dots: world B would need trust in institutions to raise the attitude, which we treat as implausible" if en else
-                  "Points creux : le monde B exigerait que la confiance dans les institutions renforce l'attitude, ce que nous jugeons peu plausible")
+    return _finir(fig, langue, "Two causal stories fit the same correlations; only France clearly rules one out, for conspiracies" if en else
+                  "Deux histoires causales donnent les mêmes corrélations ; seule la France en exclut une, pour les complots",
+                  "Right: how other trust would have to act on the attitude if social media had no direct link; bars are 95% bootstrap intervals" if en else
+                  "À droite : l'effet que le reste de la confiance devrait avoir si les réseaux n'avaient aucun lien direct ; traits : intervalles à 95 %")
 
 
 FIGURES = {"signe": (signe, "figure1_sign", "07_signe"), "placebos": (placebos, "figure2_placebos", "08_objets_de_confiance"),

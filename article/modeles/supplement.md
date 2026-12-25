@@ -19,17 +19,25 @@ The four-item populism scale had been chosen for an earlier descriptive report o
 
 **Contrasts between models.** For each coefficient we stored the influence value of every respondent. The variance of a difference is the sum of squared differences of influence values. Resampling people 1,000 times gave standard errors within 5% of the analytic ones for the descriptive and conditional links (ratio {{bornes_boot()}}).
 
-**Decomposition.** With the eight other items entered jointly, the change in the social media coefficient equals, exactly, the sum over items of (their coefficient) × (their slope on social media trust given covariates). Intervals come from the influence functions.
+**Decomposition.** With the eight other items entered jointly [@gelbach2016], the change in the social media coefficient equals, exactly, the sum over items of (their coefficient) × (their slope on social media trust given covariates). Intervals come from the influence functions.
 
-**Two worlds.** Let *s*, *i*, *y* be trust in social media, mean trust in the eight other objects, and the attitude, all standardised, with correlations r(si), r(sy), r(iy). In world B, *s* acts on *i* only, so the total effect r(sy) must pass through *i*, whose effect on *y* is r(sy)/r(si). The hidden factor supplies the rest of r(iy). We report the correlation it needs with each of *i* and *y* (assumed equal, given *s*). World B is called sign-compatible when r(sy)/r(si) is not positive. Simulated data with 200,000 people reproduced the adjusted coefficients in both worlds.
+**Two worlds.** Let *s*, *i*, *y* be trust in social media, mean trust in the eight other objects, and the attitude, all standardised, with correlations r(si), r(sy), r(iy). In world B, *s* acts on *i* only, so the total effect r(sy) must pass through *i*, whose effect on *y* is r(sy)/r(si) ("trust effect needed in B"). The hidden factor supplies the rest of r(iy). We report the correlation it needs with each of *i* and *y* (assumed equal). These are partial correlations, *given* trust in social media; they are not raw correlations. World B needs r(sy)/r(si) to be zero or negative. We call it incompatible only when the 95% bootstrap interval (1,000 draws of people) lies above zero, undecided when the estimate is positive but the interval includes zero, and compatible otherwise. Simulated data with 200,000 people reproduced the adjusted coefficients in both worlds.
 
-**Omitted factor.** The robustness value is the share of residual variance of both trust in social media and the attitude that an omitted factor would have to explain to bring the conditional link to zero (formula of Cinelli and Hazlett). Benchmarks are the partial R² of left-right position and agreement tendency.
+**Omitted factor.** The robustness value is the share of residual variance of both trust in social media and the attitude that an omitted factor would have to explain to bring the conditional link to zero (robustness value, a tool we associate with Cinelli and Hazlett [@cinelli2020]). Benchmarks are the partial R² of left-right position and agreement tendency.
 
-**Synthesis.** Paule-Mandel between-sample variance; Hartung-Knapp intervals with *k* − 1 degrees of freedom, not allowed to fall below the classical variance [@inthout2014; @rover2015]. The precision-weighted average is reported where the protocol calls for it.
+**One-factor benchmark.** For each sample and outcome we fitted a maximum-likelihood factor model to the correlations of the nine trust items and the attitude, after removing covariates, then computed the conditional link that the fitted model implies.
+
+**Power.** We drew 4,000 replications of three samples of 1,080 people around the 2023 estimates, with sampling errors from the influence functions. The script was written before the protocol but added to the repository only after review; rerun, it gives the figures stated in the protocol. H1 to H5 use |z| > 2.4, an approximation of Holm's threshold, and ignore the rule on agreement between samples.
+
+{{t_puissance()}}
+
+: **Table S0.** Expected power (%) of the seven tests. For H7, the probability that the prediction would be confirmed.
+
+**Synthesis.** Paule-Mandel between-sample variance [@paule1982]; Hartung-Knapp intervals with *k* − 1 degrees of freedom, not allowed to fall below the classical variance [@inthout2014; @rover2015]. The precision-weighted average is reported where the protocol calls for it.
 
 **Factor models.** Maximum likelihood on weighted covariance matrices, written for this project and tested on simulated data. Items have five categories and are treated as continuous. Latent intervals come from 300 bootstrap samples.
 
-Four method papers are named in the article or here without a formal reference, because we could not open them from our working environment: Gelbach (decomposition), Cinelli and Hazlett (robustness value), Paule and Mandel (variance estimator), and Akkerman and colleagues (populism items). The authors should add these references after consulting them.
+**What was read.** `article/references_lues.csv` states, for each reference, whether we read the full text, the abstract, or only the data returned by a search engine. Four entries are in the last group [@gelbach2016; @cinelli2020; @akkerman2014; @thorisdottir2023]; the authors should open them before submission.
 
 # S3. Results by sample
 
@@ -69,7 +77,27 @@ Four method papers are named in the article or here without a formal reference, 
 
 : **Table S8.** Conspiracy beliefs, same layout.
 
-The advantage of social media over police (conspiracy) and over scientists (populism) is not stable across these settings. Among people under 45, the contrast with police is absent in the replication, and the contrast with scientists is absent in all samples together.
+In 2022 the split at age 45 uses the supplied age groups (18 to 44 against 45 and over), because the age variable is a rank; two people without an age group are left out. The advantage of social media over police (conspiracy) and over scientists (populism) is not stable across these settings. Among people under 45 in the replication, the contrast with police is {{V('moins de 45 ans', 'complot', 'écart : Police', 'replication', True)}} and the contrast with scientists {{V('moins de 45 ans', 'populisme', 'écart : Scientifiques', 'replication', True)}}.
+
+**Fragility of H6 and H7.** Table S8a leaves out one replication sample at a time. H1 to H5 keep their sign and stay significant in every case.
+
+{{t_retrait()}}
+
+: **Table S8a.** H6 (conspiracy beliefs, social media minus police) and H7 (populism, social media minus scientists) without one sample. Precision-weighted averages. "Contrasts": how many of the eight objects social media still exceed.
+
+**Eight separate trust items (S5 of the protocol).** The contrasts can also be computed within one regression that contains all nine trust items.
+
+{{t_conjoint()}}
+
+: **Table S8b.** Contrasts in the joint regression, precision-weighted average of the three replication samples. By the rule of H6, conspiracy beliefs would fail because of police.
+
+**Holm over seven tests.** The protocol corrected H1 to H5 as a family and argued that H6 and H7, which require all eight contrasts, need no correction. If all seven are treated as one family, p = {{n(ligne('holm_sept', hypothese='H6')['p_holm_sept'], 3)}} for H6 and {{n(ligne('holm_sept', hypothese='H7')['p_holm_sept'], 3)}} for H7; H1 to H5 stay below 0.001.
+
+**Spain counted once.**
+
+{{t_sept_pays()}}
+
+: **Table S8c.** Random-effects averages when the two Spanish samples are first merged into one estimate (precision-weighted).
 
 **Age groups instead of rank of age (replication only).** With the supplied age groups in place of the rank, the estimates were: H1 {{tr('populisme', 'conditionnel')}}, H2 {{tr('complot', 'conditionnel')}}, H3 {{tr('populisme', 'descriptif')}}, H4 {{tr('complot', 'écart : moyenne des huit autres')}}, H5 {{tr('populisme', 'écart : moyenne des huit autres')}}, H6 {{tr('complot', 'écart : Police')}}, H7 {{tr('populisme', 'écart : Scientifiques')}}. No verdict changes.
 
@@ -86,6 +114,12 @@ The advantage of social media over police (conspiracy) and over scientists (popu
 {{t_latent()}}
 
 : **Table S11.** Links with latent attitudes, before and after adjustment for latent general trust. Random effects, Hartung-Knapp intervals. The single item on social media remains uncorrected.
+
+**One-factor benchmark.**
+
+{{t_facteur()}}
+
+: **Table S11a.** Conditional link of social media: observed, and implied by a model where the nine trust items and the attitude share one or two common factors.
 
 # S7. Decomposition
 
@@ -109,11 +143,11 @@ The advantage of social media over police (conspiracy) and over scientists (popu
 
 # S9. Two causal worlds and omitted factors
 
-![Figure S1. Suppression and collision, and the hidden correlation that collision requires.](figures/figureS1_two_worlds.png)
+![Figure S1. Suppression and collision, and the effect of trust that collision requires. World B is excluded only where the whole interval lies in the shaded area.](figures/figureS1_two_worlds.png)
 
 {{t_mondes()}}
 
-: **Table S15.** Correlations, requirements of world B, and robustness values. SM: trust in social media; trust: mean of the eight others; Y: outcome.
+: **Table S15.** Correlations, requirements of world B with 95% bootstrap intervals, and robustness values. The hidden correlation is given trust in social media. SM: trust in social media; trust: mean of the eight others; Y: outcome.
 
 # S10. Secondary analyses announced in the protocol
 
@@ -123,19 +157,21 @@ The advantage of social media over police (conspiracy) and over scientists (popu
 | S2. For populism, the change comes more from the three political objects than from the five others | Yes on average ({{dec('objets politiques')}} against {{dec('objets non politiques')}}), but not in Spain 2022, and the difference was not tested |
 | S3. Equal loadings acceptable (ΔCFI no worse than −0.010), equal intercepts refused | Yes (Table S10) |
 | S4. Same signs with latent variables and with each item alone | Latent: yes. Items: the median conditional estimate was positive for every item, but the item on elites as enemies was positive in only {{item('Q11_68')}} of adjusted specifications |
-| S5. Same signs with agreement tendency, left-right position, no identical answers, eight separate trust items | Yes for the conditional links (Tables S7 to S9) |
+| S5. Same signs with agreement tendency, left-right position, no identical answers, eight separate trust items | Yes for the conditional links (Tables S7 to S9). **No for the strict specificity of conspiracy beliefs**: with eight separate items, the contrast with police is {{C('complot', 'Police')}} (Table S8b), and with agreement tendency {{V('à tendance égale à dire oui', 'complot', 'écart : Police', 'replication', True)}}. For populism the contrast with scientists holds ({{C('populisme', 'Scientifiques')}}) |
 
 # S11. Deviations from the protocol and unannounced choices
 
-1. **Age.** The codebook announces years. The 2022 files hold the rank of the recorded age within each file, with a few atypical entries. We added 17. A constant shift changes no other coefficient, since age and its square are both in the model. The run with age groups is reported above.
+1. **Age.** The codebook announces years. The 2022 files hold the rank of the recorded age within each file, with a few atypical entries. We added 17. A constant shift changes no other coefficient, since age and its square are both in the model, but it does not turn ranks into years: we report no mean age for 2022, and the split at age 45 uses the supplied age groups. The run with age groups is reported above.
 
 2. **Code 99.** 27 people had 99 for gender or education. The protocol excluded out-of-scale values without naming this code.
 
-3. **Exploratory additions after the replication.** The second populism scale and the split at age 45. The second scale changed the interpretation of the descriptive link, and this is stated in the abstract.
+3. **Code.** The protocol was public before the analysis; the code was not. Fingerprints cover `confirmatoire.py` and `specificite.py` only. These import `analyse.py`, public since 24 December 2026 and unchanged, and `config.py`, changed twice since (file names of the replication, items of the second scale). `parse.py`, which reads the files and shifts the age rank, was written after the protocol.
+4. **Analyses added after review.** Tables S8a, S8c and S11a, the intervals in Table S15, and Holm's correction over seven tests. Table S8b had been announced and computed, but an earlier version of this manuscript did not report that H6 fails there.
+5. **Exploratory additions after the replication.** The second populism scale and the split at age 45. The second scale changed the interpretation of the descriptive link, and this is stated in the abstract.
 
-4. **Prior exposure.** See Methods. The declaration of the automated reviewer cannot be verified from outside.
+6. **Prior exposure.** See Methods. The declaration of the automated reviewer cannot be verified from outside.
 
-5. **Direct competitor not read in full.** A search engine returned the abstract of a presentation on trust in authorities and media and conspiracy beliefs in eight countries, four of them ours (Thórisdóttir, 2023). It reports that distrust goes with conspiracy beliefs, more so at low perceived social rank; the abstract mentions no change of sign, placebo object or public protocol. The page itself was not reachable, so we do not cite it as read. It must be checked before submission.
+7. **Closest prior work not read in full.** A search engine reported the abstract of a conference presentation on trust in authorities and media and conspiracy beliefs in eight countries, four of them ours [@thorisdottir2023]. As reported, active distrust goes with conspiracy beliefs, more so among people who place themselves low on the social ladder. The page itself was not reachable. We therefore cannot say what else it contains, and it must be read before submission.
 
 # S12. STROBE checklist (cross-sectional studies)
 

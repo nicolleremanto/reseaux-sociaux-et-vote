@@ -52,17 +52,21 @@ sapent la confiance dans les institutions, l'ajuster efface une partie de leur e
 **Une troisième quantité : l'écart aux autres objets.** Pour dire que les réseaux ont quelque chose de propre, il faut les comparer à la police, aux scientifiques, aux médias, chacun traité de la même façon. `specificite.ecarts` calcule la différence entre deux coefficients issus de modèles différents ; les fonctions d'influence donnent leur covariance, vérifiée par rééchantillonnage.
 
 **Suppression ou collision ?** Deux histoires donnent exactement les mêmes corrélations. Dans la première, la confiance générale masque un lien propre aux réseaux. Dans la seconde, ce lien n'existe pas : il est fabriqué par l'ajustement, parce que les réseaux et un facteur caché agissent tous deux sur la confiance.
-`specificite.deux_mondes` calcule ce que la seconde exige. Pour le populisme, elle reste possible partout. Pour les complots, elle supposerait dans quatre enquêtes que la confiance dans les institutions *nourrisse* la croyance aux complots.
+`specificite.deux_mondes` calcule ce que la seconde exige, et `complements.effet_requis` y ajoute un intervalle. Pour le populisme, elle reste possible partout, avec un facteur caché dont la corrélation avec le reste de la confiance et avec le populisme, *à confiance dans les réseaux égale*, irait de 0,29 à 0,56. Pour les complots, elle exige en France que la confiance dans les institutions *nourrisse* la croyance aux complots (+0,26 [0,14 ; 0,40]) : là, elle est peu crédible. Dans les deux enquêtes espagnoles et au Brésil, l'intervalle contient zéro : on ne peut pas trancher. Ailleurs, elle reste possible.
+
+**Un artefact de l'ajustement ?** Si les neuf confiances et l'attitude n'avaient qu'un facteur commun, le lien à confiance égale serait légèrement négatif (de −0,15 à −0,03 selon l'enquête). Un lien positif n'est donc pas fabriqué par l'ajustement seul. Avec deux facteurs, il reste en général loin du lien observé, sauf en Argentine.
 
 ![Deux histoires causales et ce que la seconde exige](../reports/figures/16_deux_mondes.png)
 
-**Tous les choix à la fois.** 5 120 calculs croisent enquête, question, covariables, poids, exclusions et façon de prendre en compte la confiance. Pour le populisme, ce dernier choix décide du signe : 7 % de résultats positifs sans, 87 % avec.
+**Tous les choix à la fois.** 5 120 calculs croisent enquête, question, covariables, poids, exclusions et façon de prendre en compte la confiance. Ce dernier choix pèse le plus. Pour le populisme : 7 % de résultats positifs sans, 87 % avec ; pour les complots, 40 % et 92 %.
 
 ![Courbe de spécifications](../reports/figures/15_specifications.png)
 
 **Synthèse.** Moyenne à effets aléatoires (Paule-Mandel), intervalle de Hartung-Knapp : avec huit enquêtes, il est plus large et plus honnête que l'intervalle classique.
 
-**Réplication.** Le [protocole](protocole.md) a été publié avant le calcul. Trois écarts : l'âge des fichiers de 2022 est un rang et non un nombre d'années (refait avec les tranches d'âge, mêmes verdicts) ; 27 personnes au code 99 sont écartées ; une seconde échelle de populisme et une coupe par âge ont été ajoutées après coup.
+**Réplication.** Le [protocole](protocole.md) a été publié avant le calcul, avec l'empreinte de `specificite.py` et `confirmatoire.py`. Le code a été publié ensuite. `analyse.py`, qu'ils importent, était public depuis la veille et n'a pas changé ; `config.py`, sans empreinte, a reçu deux ajouts. H1 à H5 tiennent quelle que soit l'enquête retirée. H6 et H7 sont fragiles : p = 0,080 si l'on corrige pour les sept tests, et H6 échoue quand les huit autres confiances entrent séparément, variante annoncée au protocole.
+
+Quatre écarts : l'âge des fichiers de 2022 est un rang et non un nombre d'années (refait avec les tranches d'âge, mêmes verdicts) ; 27 personnes au code 99 sont écartées ; une seconde échelle de populisme et une coupe par âge (par tranches en 2022) ont été ajoutées après coup ; les épreuves de fragilité ont été ajoutées en relecture. La puissance annoncée se recalcule par `python -m reseaux.puissance`.
 
 **Mesure.** Les échelles sont courtes et peu fiables (alpha de 0,54 à 0,76 pour les complots). Entre pays, les questions pèsent à peu près autant, mais les niveaux de réponse ne sont pas comparables : on compare des liens, jamais des moyennes. Le détail est dans le [supplément](../article/supplement.md).
 

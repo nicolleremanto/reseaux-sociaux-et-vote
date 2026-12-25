@@ -38,7 +38,7 @@
 | --- | --- |
 | Une seule question : le lien avec les réseaux leur est-il propre ? | le rapport en posait quatre, sans contribution unique |
 | Facebook, Reddit, pays et recension restent ici mais sortent de l'article | d'autres les ont mieux traités |
-| Publier prédictions et code avant d'ouvrir les enquêtes de 2022 | les cinq premières ont servi à trouver les idées ; elles ne peuvent pas les confirmer |
+| Publier prédictions et règles de décision avant d'analyser les enquêtes de 2022 | les cinq premières ont servi à trouver les idées ; elles ne peuvent pas les confirmer |
 | Tester les écarts, pas les comparer à l'œil | « significatif ici, pas là » n'est pas une différence |
 | Une seconde échelle de populisme, après la réplication | la nôtre a quatre phrases, surtout contre les élites ; décision tardive, donc exploratoire |
 
@@ -50,3 +50,14 @@
 * « Les réseaux vont avec moins de populisme » ne vaut que pour notre échelle : avec la seconde, le lien pris tel quel est proche de zéro.
 
 **Erreur vue en cours de route.** L'âge de 2022 semblait être un nombre d'années moins 17. C'est un rang, avec quelques saisies atypiques. Vérifié contre les tranches d'âge du fichier.
+
+**Corrections après seconde relecture indépendante**
+
+* « Prédictions et code publiés avant » : faux. Seuls le protocole et l'empreinte de deux fichiers l'étaient ; le code a suivi. Corrigé partout.
+* H6 échouait dans une variante annoncée au protocole (huit confiances séparées : police +0,10 [−0,10 ; 0,31]). Le résultat était dans nos tables, pas dans le texte. C'est l'oubli le plus sérieux.
+* « Six prédictions sur sept » cachait que H6 et H7 dépendent d'une seule enquête. Sans l'Italie, H6 tombe à −0,03 ; sans la Grèce, H7 n'est plus nette. Les verdicts restent, puisque la règle était fixée, mais on ne bâtit rien dessus.
+* « Le signe change dans les huit enquêtes » : vrai des estimations, net dans quatre seulement. Titre et figure refaits.
+* « La collision est difficile à croire pour les complots dans la moitié des enquêtes » : jugé sur des estimations sans intervalle. Seule la France l'exclut.
+* L'âge moyen de 2022 était calculé sur des rangs. Retiré ; la coupe à 45 ans utilise les tranches d'âge.
+* Les effectifs de la légende des spécifications étaient ceux du populisme pour les deux panneaux.
+* Le script de puissance n'était pas versionné. Il l'est, et redonne les chiffres du protocole.

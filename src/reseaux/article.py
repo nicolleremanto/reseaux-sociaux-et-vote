@@ -12,7 +12,8 @@ import time
 import numpy as np
 import pandas as pd
 
-from . import config, mesure
+from . import complements as co
+from . import config, mesure, puissance
 from . import confirmatoire as cf
 from . import specificite as sp
 
@@ -51,12 +52,19 @@ def par_echantillon(enq: pd.DataFrame, f) -> pd.DataFrame:
     return pd.concat(s, ignore_index=True)
 
 
+def moins_de_45(t: pd.DataFrame) -> pd.Series:
+    """D'après l'âge en 2023, d'après les tranches fournies (1 à 3 : 18 à 44 ans) en 2022, où l'âge n'est qu'un rang."""
+    tranche = t["tranche"] if "tranche" in t else pd.Series(np.nan, t.index)
+    return (t["age"] < 45).where(tranche.isna(), tranche.between(1, 3))
+
+
 def description(enq: pd.DataFrame) -> pd.DataFrame:
     lignes = []
     for pays, t in enq.groupby("pays", sort=False):
         w = t["poids"]
         m = lambda v: float(np.average(v, weights=w))
-        lignes.append({"pays": pays, "n": len(t), "age": m(t["age"]), "femmes": 100 * m(t["genre"] == 2), "effectif_efficace": w.sum() ** 2 / (w ** 2).sum(),
+        # L'âge de 2022 est un rang, pas un nombre d'années : pas d'âge moyen, mais la part des 45 ans et plus d'après les tranches.
+        lignes.append({"pays": pays, "n": len(t), "age": np.nan if pays in PHASES["replication"] else m(t["age"]), "plus_de_45": 100 * m(~moins_de_45(t)), "femmes": 100 * m(t["genre"] == 2), "effectif_efficace": w.sum() ** 2 / (w ** 2).sum(),
                        "ligne_droite": 100 * (t[sp.OBJETS].nunique(axis=1) == 1).mean(), "reseaux": m(t[sp.RESEAUX]), "autres": m(t[sp.AUTRES].mean(axis=1)),
                        "scientifiques": m(t["Q15_117"]), "complot": m(t["complot"]), "populisme": m(t["populisme"]),
                        "et_complot": t["complot"].std(), "et_populisme": t["populisme"].std(),
@@ -66,13 +74,15 @@ def description(enq: pd.DataFrame) -> pd.DataFrame:
 
 def variantes(enq: pd.DataFrame) -> pd.DataFrame:
     """Les cinq quantités principales sous d'autres réglages, avec leurs synthèses."""
+    jeune = moins_de_45(enq)
+    connu = enq["tranche"].ne(0) if "tranche" in enq else pd.Series(True, enq.index)       # 0 : tranche manquante
     droit = enq[sp.OBJETS].nunique(axis=1) == 1
     sans_politiciens = enq.assign(populisme=enq[[c for c in config.POPULISME if c != "Q11_74"]].mean(axis=1))
     jeux = {"principal": (enq, (), True), "sans poids": (enq, (), False), "à tendance égale à dire oui": (enq, ("accord",), True),
             "à position gauche-droite égale": (enq, ("droite",), True), "sans réponses en ligne droite": (enq[~droit], (), True),
             "populisme sans « politiciens immoraux »": (sans_politiciens, (), True),
             "populisme selon Akkerman": (enq.assign(populisme=enq["akkerman"]).dropna(subset=["populisme"]), (), True),
-            "moins de 45 ans": (enq[enq["age"] < 45], (), True), "45 ans et plus": (enq[enq["age"] >= 45], (), True)}
+            "moins de 45 ans": (enq[jeune & connu], (), True), "45 ans et plus": (enq[~jeune & connu], (), True)}
     s = []
     for nom, (t, plus, w) in jeux.items():
         m, e = sp.matrice(t, plus, w)
@@ -143,6 +153,9 @@ def calculer(d: dict[str, pd.DataFrame], tirages_latents: int = TIRAGES_LATENTS,
     deco = par_echantillon(enq, sp.decomposition)
     monde = par_echantillon(enq, lambda t, c: {**sp.deux_mondes(*sp.correlations(t, c))})
     T = {
+        "puissance": puissance.puissance(d["exploration"], max(tirages * 4, 40)), "retrait": co.retrait(est, v), "holm_sept": co.holm_sept(v),
+        "requis": par_echantillon(enq, lambda t, c: co.effet_requis(t, c, tirages)), "facteur_unique": par_echantillon(enq, co.lien_implique),
+        "sept_pays": co.espagne_reunie(m, e),
         "description": description(enq), "fiabilites": mesure.fiabilites(enq), "matrice": m, "ecarts": e, "rangs": rangs(m),
         "matrice_synthese": synthetiser(m, ["critere", "quantite", "objet", "libelle"]),
         "ecarts_synthese": synthetiser(e, ["critere", "quantite", "compare_a", "libelle"]),

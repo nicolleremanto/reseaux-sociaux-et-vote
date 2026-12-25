@@ -7,7 +7,7 @@ pour quitter Facebook avant une élection, des sondages dans sept pays, des foru
 
 Le rapport complet est le notebook [`notebooks/rapport.ipynb`](notebooks/rapport.ipynb). Ce README en donne la version courte, lisible sans connaissance en statistiques.
 
-La partie sur la confiance, le populisme et les complots fait l'objet d'un **article en anglais** : [manuscrit](article/manuscript.md), [supplément](article/supplement.md), [protocole public](docs/protocole.md) déposé avant l'analyse des trois dernières enquêtes. Le manuscrit attend la relecture et la signature d'un auteur humain.
+La partie sur la confiance, le populisme et les complots fait l'objet d'un **article en anglais** : [manuscrit](article/manuscript.md), [supplément](article/supplement.md), [protocole](docs/protocole.md) publié avant l'analyse des trois dernières enquêtes. Le manuscrit attend la relecture et la signature d'un auteur humain.
 
 ## Sommaire
 
@@ -33,9 +33,9 @@ Petit n'est pas négligeable : beaucoup d'élections se jouent à moins.**
 | Un réseau peut-il faire voter ? | Oui, un peu : un message montrant les amis qui ont voté a ajouté 0,39 point de participation, mesuré sur 6,3 millions de personnes retrouvées dans les listes électorales. Le même message sans les amis n'a rien changé | Qu'il fait voter *pour quelqu'un* |
 | Rend-il mieux informé ? | On connaît un peu mieux l'actualité avec Facebook, y compris en France | Qu'on est mieux informé au total : on distingue peut-être moins bien le vrai du faux |
 | Polarise-t-il ? | En 2018, quitter Facebook réduit la polarisation sur les sujets (étude d'origine) ; en 2020, rien de visible | L'effet de dix ans d'usage : ces expériences durent quelques semaines |
-| Ceux qui font confiance aux réseaux sont-ils plus populistes ? | Pris tels quels, non : plutôt moins, ou autant, selon les questions posées. À confiance égale dans tout le reste, oui, dans les huit enquêtes | Qu'une des deux réponses est « la bonne » : ce sont deux questions |
+| Ceux qui font confiance aux réseaux sont-ils plus populistes ? | Pris tels quels, non : plutôt moins, ou autant, selon les questions posées. À confiance égale dans tout le reste, plutôt oui : en moyenne, et nettement dans six enquêtes sur huit (au Brésil et en Italie, l'intervalle touche zéro) | Qu'une des deux réponses est « la bonne » : ce sont deux questions |
 | Plus complotistes ? | À confiance égale dans le reste, oui en moyenne ; très net en France et en Italie, nul en Argentine | Qui cause quoi : les réseaux peuvent créer ces croyances ou les attirer |
-| Les réseaux sont-ils un cas à part ? | Plus que la moyenne des autres objets de confiance, dans les huit enquêtes. Plus que *chacun* d'eux, dans cinq cas sur seize seulement | Que c'est propre aux réseaux : la police et les scientifiques les suivent de près |
+| Les réseaux sont-ils un cas à part ? | Plus que la moyenne des autres objets de confiance, dans les huit enquêtes. Plus que *chacun* d'eux : pas établi | Que c'est propre aux réseaux : la police et les scientifiques les suivent de près, et l'avance dépend des enquêtes gardées |
 | Internet nourrit-il le populisme ? | Selon le calcul : moins, plus, ou rien | La réponse : indécidable avec ces données |
 
 ## Contexte
@@ -59,7 +59,7 @@ Du plus solide au plus fragile :
 
 1. **Rejouer** une expérience avec tirage au sort sur 1 650 Américains, et mesurer ce qu'elle est *capable* de voir.
 2. **Confronter** à 20 études publiées, y compris celles qui contredisent nos résultats, dont chaque chiffre est recherché mot pour mot dans l'article.
-3. **Comparer** dans sept pays ceux qui font confiance aux réseaux et les autres, avec et sans prise en compte du reste de leur confiance ; refaire le calcul pour huit autres objets de confiance ; puis annoncer publiquement sept prédictions et les tester sur trois nouvelles enquêtes.
+3. **Comparer** dans sept pays ceux qui font confiance aux réseaux et les autres, avec et sans prise en compte du reste de leur confiance ; refaire le calcul pour huit autres objets de confiance ; puis publier sept prédictions et les tester sur trois nouvelles enquêtes.
 4. **Observer** qui parle et qui se tait dans des forums créés pour l'étude.
 5. **Tester** le lien entre internet et populisme avec un témoin absurde : l'internet de cinq ans *plus tard* ne peut pas agir sur une élection passée.
 
@@ -155,16 +155,17 @@ institutions que chez les autres. Il tombe à +11 [0 ; 21] si l'on compare des g
 
 **Limites.** On mesure la confiance dans les réseaux, pas le temps passé dessus. Et une corrélation ne dit pas ce qui vient en premier.
 
-### 7. Populisme et complots : la comparaison change la réponse
+### 7. Populisme et complots : la réponse dépend de ce qu'on tient égal
 
 ![Lien entre confiance dans les réseaux et attitudes, selon l'ajustement, dans huit enquêtes](reports/figures/07_signe.png)
 
 **Comment lire.** En gris, à âge, genre et études égaux. En bleu, on compare en plus des gens qui font la même confiance aux huit autres objets : Parlement, police, scientifiques, médias… À droite de zéro, plus on fait confiance aux réseaux, plus on adhère.
 
-**Ce qu'on en conclut.** Pour le **populisme**, le lien change de sens dans les huit enquêtes : −0,43 écart-type [−0,63 ; −0,22] pris tel quel, +0,34 [0,18 ; 0,49] à confiance égale. Pour les **complots**, il passe de rien du tout à +0,52 [0,22 ; 0,81], avec de grands écarts entre pays.
+**Ce qu'on en conclut.** À confiance égale, le lien remonte dans les huit enquêtes. Pour le **populisme**, il passe en moyenne de −0,43 écart-type [−0,63 ; −0,22] à +0,34 [0,18 ; 0,49]. Le changement de sens n'est net des deux côtés que dans quatre enquêtes sur huit : France, Pologne, Grèce, Espagne 2022. Pour les **complots**, pas de changement de sens en moyenne : de rien du tout à +0,52 [0,22 ; 0,81].
+Les pays diffèrent beaucoup : dans une nouvelle enquête, on pourrait trouver de −0,05 à +0,73 pour le populisme, de −0,34 à +1,38 pour les complots.
 Les deux calculs sont justes. Le premier décrit ceux qui font confiance aux réseaux. Le second isole ce que cette confiance a de particulier.
 
-**Vérifié sur des données neuves.** Ces résultats viennent d'abord de cinq enquêtes explorées librement. Sept prédictions ont ensuite été [publiées](docs/protocole.md) avant tout calcul sur l'Italie, la Grèce et l'Espagne de 2022. Six se sont vérifiées. La septième était fausse : nous pensions que, pour le populisme, les réseaux ne dépasseraient pas les scientifiques.
+**Vérifié sur des données neuves.** Ces résultats viennent d'abord de cinq enquêtes explorées librement. Sept prédictions ont ensuite été [publiées](docs/protocole.md) avant tout calcul sur l'Italie, la Grèce et l'Espagne de 2022, avec l'empreinte des deux fichiers qui font les tests ; le code lui-même n'a été publié qu'après. Selon la règle fixée d'avance, six se sont vérifiées et la septième était fausse : nous pensions que, pour le populisme, les réseaux ne dépasseraient pas les scientifiques. Les cinq premières sont solides, les deux dernières non.
 
 ![Le même calcul pour neuf objets de confiance](reports/figures/08_objets_de_confiance.png)
 
@@ -176,12 +177,12 @@ Les deux calculs sont justes. Le premier décrit ceux qui font confiance aux ré
 
 **Comment lire.** À droite de zéro, les réseaux ont un lien plus fort que cet objet. En bleu, les trois enquêtes de vérification.
 
-**Ce qu'on en conclut.** Dans la vérification, les réseaux dépassent chacun des huit autres objets, mais de justesse pour ces deux rivaux (p = 0,04 et 0,048). Enquête par enquête, ils ne les dépassent nettement tous que dans cinq cas sur seize.
+**Ce qu'on en conclut.** Dans la vérification, les réseaux dépassent chacun des huit autres objets, mais de justesse pour ces deux rivaux (p = 0,040 et 0,048), et cela ne résiste pas. Sans l'Italie, l'avance sur la police disparaît (−0,03 [−0,29 ; 0,23]) ; elle n'est pas nette non plus quand les neuf confiances entrent dans le même calcul (+0,10 [−0,10 ; 0,31]), contrôle pourtant annoncé. Sans la Grèce ou sans l'Italie, l'avance sur les scientifiques n'est plus nette. Enquête par enquête, les réseaux ne dépassent nettement tous les autres que dans cinq cas sur seize.
 
 **Limites.**
 
-* Une corrélation : les réseaux ont pu nourrir ces idées, ou accueillir ceux qui les avaient déjà. Pour le populisme, un facteur caché pourrait même tout expliquer.
-* Avec une autre série de questions sur le populisme, le lien pris tel quel est proche de zéro au lieu d'être négatif. Celui à confiance égale reste positif partout.
+* Une corrélation : les réseaux ont pu nourrir ces idées, ou accueillir ceux qui les avaient déjà. Un facteur caché pourrait même tout expliquer, sauf pour les complots en France.
+* Avec une autre série de questions sur le populisme, le lien pris tel quel est proche de zéro en moyenne (−0,07), mais négatif dans les trois enquêtes de vérification (−0,20 [−0,35 ; −0,06]). Celui à confiance égale reste positif partout.
 * Un lien plus fort chez les gens confiants en général : tentant à interpréter, mais la plupart des autres objets montrent la même chose.
 * L'échantillon n'est pas tiré au sort dans la population : ce sont des volontaires de panels en ligne.
 
@@ -231,7 +232,7 @@ Les deux calculs sont justes. Le premier décrit ceux qui font confiance aux ré
 | **Puissance** | Probabilité de voir un effet quand il existe. |
 | **Correction pour onze tests** | En posant onze questions, le hasard en rend souvent une « significative ». On relève donc l'exigence. |
 | **À confiance égale** | On compare des gens qui font la même confiance à tout le reste, pour isoler ce que la confiance dans les réseaux a de particulier. |
-| **Protocole public** | Les prédictions et le calcul sont publiés avant de regarder les données. On ne peut donc pas les ajuster après coup. |
+| **Protocole public** | Les prédictions et les règles de décision sont publiées avant l'analyse. Ici, le code ne l'était pas : seules les empreintes de deux fichiers l'étaient, ce qui permet de vérifier qu'ils n'ont pas changé. |
 | **Polarisation affective** | Écart entre la sympathie pour son camp et pour l'autre. |
 | **Témoin** | Question dont on connaît la réponse. Si le calcul se trompe dessus, on se méfie du reste. |
 
@@ -267,7 +268,9 @@ src/reseaux/
 ├── viz.py           figures du rapport
 ├── specificite.py   lien propre aux réseaux : écarts, décomposition, deux mondes, synthèses
 ├── mesure.py        fiabilité et analyse factorielle entre pays
-├── confirmatoire.py les sept tests du protocole, figés avant l'analyse
+├── confirmatoire.py les sept tests du protocole (empreinte publiée avant l'analyse)
+├── puissance.py     puissance annoncée dans le protocole
+├── complements.py   fragilité des tests, collision, facteur unique : ajouts de relecture
 ├── article.py       toutes les tables de l'article
 ├── viz_article.py   ses figures, en anglais et en français
 └── pipeline.py      orchestration (python -m reseaux.pipeline)

@@ -1,0 +1,17 @@
+requis,requis_bas,requis_haut,force,force_bas,force_haut,exclu,statut,pays,critere
+0.2636,0.13791,0.40165,0.72747,0.66205,0.78285,True,exclu,France,complot
+-0.20892,-0.32798,-0.10151,0.53267,0.40935,0.61999,False,compatible,France,populisme
+0.0365,-0.08461,0.1516,0.50959,0.38266,0.60556,False,douteux,Espagne,complot
+-0.10443,-0.22404,2e-05,0.55506,0.43964,0.62938,False,compatible,Espagne,populisme
+-0.12038,-0.2325,-0.01492,0.35376,0.13882,0.47893,False,compatible,Pologne,complot
+-0.10758,-0.2083,0.00076,0.4496,0.31279,0.54896,False,compatible,Pologne,populisme
+0.091,-0.02116,0.20447,0.45864,0.32171,0.55814,False,douteux,Brésil,complot
+-0.21572,-0.30366,-0.10156,0.28683,0.08155,0.42893,False,compatible,Brésil,populisme
+-0.12418,-0.24542,0.00057,0.12699,0.04068,0.38296,False,compatible,Argentine,complot
+-0.11784,-0.24418,0.00298,0.33308,0.10261,0.46712,False,compatible,Argentine,populisme
+-0.07456,-0.19927,0.06957,0.63735,0.54446,0.7148,False,compatible,Italie,complot
+-0.49271,-0.60305,-0.39305,0.34601,0.09936,0.48555,False,compatible,Italie,populisme
+-0.16684,-0.3285,0.01409,0.46196,0.21966,0.62232,False,compatible,Grèce,complot
+-0.50949,-0.63387,-0.36033,0.43713,0.18686,0.59883,False,compatible,Grèce,populisme
+0.0141,-0.10543,0.15242,0.53288,0.40981,0.63423,False,douteux,Espagne 2022,complot
+-0.29393,-0.42185,-0.16429,0.41981,0.20844,0.55895,False,compatible,Espagne 2022,populisme
