@@ -1,0 +1,289 @@
+modele,objet,libelle,effet,es,bas,haut,p,pays,critere
+simple,Q15_111,Parlement,0.36228,0.05343,0.25756,0.46701,0.0,France,complot
+courbe,Q15_111,Parlement,-0.03368,0.12729,-0.28317,0.21581,0.79133,France,complot
+simple,Q15_112,Justice,0.3186,0.05624,0.20838,0.42882,0.0,France,complot
+courbe,Q15_112,Justice,-0.05904,0.11449,-0.28343,0.16536,0.6061,France,complot
+simple,Q15_113,Police,0.2366,0.05645,0.12597,0.34723,3e-05,France,complot
+courbe,Q15_113,Police,-0.0572,0.06701,-0.18853,0.07414,0.39335,France,complot
+simple,Q15_114,Responsables politiques,0.45727,0.05829,0.34302,0.57152,0.0,France,complot
+courbe,Q15_114,Responsables politiques,0.42701,0.16624,0.10118,0.75284,0.01021,France,complot
+simple,Q15_115,Partis politiques,0.43829,0.05649,0.32758,0.54901,0.0,France,complot
+courbe,Q15_115,Partis politiques,0.36073,0.14532,0.07592,0.64555,0.01305,France,complot
+simple,Q15_116,Union européenne,0.3608,0.05165,0.25957,0.46203,0.0,France,complot
+courbe,Q15_116,Union européenne,0.07167,0.09116,-0.107,0.25034,0.43172,France,complot
+simple,Q15_117,Scientifiques,0.21277,0.05768,0.09973,0.32581,0.00023,France,complot
+courbe,Q15_117,Scientifiques,0.02268,0.08104,-0.13615,0.18152,0.77955,France,complot
+simple,Q15_118,Médias traditionnels,0.37124,0.05478,0.26387,0.4786,0.0,France,complot
+courbe,Q15_118,Médias traditionnels,0.13314,0.14547,-0.15197,0.41825,0.36005,France,complot
+simple,Q15_119,Réseaux sociaux,0.2487,0.04926,0.15215,0.34524,0.0,France,complot
+courbe,Q15_119,Réseaux sociaux,0.15348,0.05487,0.04594,0.26101,0.00515,France,complot
+simple,Q15_111,Parlement,0.22893,0.06143,0.10854,0.34933,0.00019,France,populisme
+courbe,Q15_111,Parlement,-0.36157,0.15264,-0.66074,-0.06241,0.01784,France,populisme
+simple,Q15_112,Justice,0.21169,0.0631,0.08802,0.33537,0.00079,France,populisme
+courbe,Q15_112,Justice,-0.27931,0.12901,-0.53216,-0.02646,0.03038,France,populisme
+simple,Q15_113,Police,0.12756,0.06095,0.0081,0.24701,0.03636,France,populisme
+courbe,Q15_113,Police,-0.15842,0.06116,-0.27829,-0.03854,0.00959,France,populisme
+simple,Q15_114,Responsables politiques,0.45174,0.06365,0.32698,0.5765,0.0,France,populisme
+courbe,Q15_114,Responsables politiques,0.40282,0.15853,0.09212,0.71353,0.01105,France,populisme
+simple,Q15_115,Partis politiques,0.34681,0.06267,0.22399,0.46963,0.0,France,populisme
+courbe,Q15_115,Partis politiques,0.26246,0.12791,0.01176,0.51316,0.04018,France,populisme
+simple,Q15_116,Union européenne,0.24051,0.05783,0.12717,0.35385,3e-05,France,populisme
+courbe,Q15_116,Union européenne,-0.0718,0.13202,-0.33056,0.18696,0.58656,France,populisme
+simple,Q15_117,Scientifiques,0.10603,0.06725,-0.02579,0.23784,0.1149,France,populisme
+courbe,Q15_117,Scientifiques,-0.15307,0.06588,-0.28219,-0.02396,0.02014,France,populisme
+simple,Q15_118,Médias traditionnels,0.25559,0.06012,0.13775,0.37342,2e-05,France,populisme
+courbe,Q15_118,Médias traditionnels,-0.0917,0.10706,-0.30154,0.11814,0.39172,France,populisme
+simple,Q15_119,Réseaux sociaux,0.22498,0.05379,0.11956,0.3304,3e-05,France,populisme
+courbe,Q15_119,Réseaux sociaux,0.13538,0.05688,0.02389,0.24687,0.01731,France,populisme
+simple,Q15_111,Parlement,0.25066,0.05884,0.13534,0.36598,2e-05,Espagne,complot
+courbe,Q15_111,Parlement,-0.05339,0.15963,-0.36626,0.25948,0.73805,Espagne,complot
+simple,Q15_112,Justice,0.26602,0.0568,0.15469,0.37734,0.0,Espagne,complot
+courbe,Q15_112,Justice,0.12895,0.09946,-0.06599,0.32389,0.1948,Espagne,complot
+simple,Q15_113,Police,0.23414,0.05965,0.11722,0.35105,9e-05,Espagne,complot
+courbe,Q15_113,Police,0.08314,0.0788,-0.0713,0.23757,0.29138,Espagne,complot
+simple,Q15_114,Responsables politiques,0.35309,0.05862,0.2382,0.46798,0.0,Espagne,complot
+courbe,Q15_114,Responsables politiques,0.30225,0.09782,0.11052,0.49398,0.002,Espagne,complot
+simple,Q15_115,Partis politiques,0.31513,0.06049,0.19657,0.43369,0.0,Espagne,complot
+courbe,Q15_115,Partis politiques,0.03731,0.11981,-0.19752,0.27214,0.75548,Espagne,complot
+simple,Q15_116,Union européenne,0.22745,0.0582,0.11337,0.34153,9e-05,Espagne,complot
+courbe,Q15_116,Union européenne,-0.08624,0.15402,-0.38811,0.21562,0.5755,Espagne,complot
+simple,Q15_117,Scientifiques,0.12856,0.06757,-0.00387,0.26099,0.05708,Espagne,complot
+courbe,Q15_117,Scientifiques,0.00861,0.07364,-0.13573,0.15294,0.90696,Espagne,complot
+simple,Q15_118,Médias traditionnels,0.31089,0.05662,0.19992,0.42185,0.0,Espagne,complot
+courbe,Q15_118,Médias traditionnels,0.2114,0.10564,0.00436,0.41845,0.04537,Espagne,complot
+simple,Q15_119,Réseaux sociaux,0.21546,0.05491,0.10784,0.32307,9e-05,Espagne,complot
+courbe,Q15_119,Réseaux sociaux,0.09572,0.0656,-0.03287,0.2243,0.14456,Espagne,complot
+simple,Q15_111,Parlement,0.30341,0.06186,0.18216,0.42465,0.0,Espagne,populisme
+courbe,Q15_111,Parlement,0.10487,0.16921,-0.22677,0.43651,0.5354,Espagne,populisme
+simple,Q15_112,Justice,0.24943,0.06263,0.12667,0.37218,7e-05,Espagne,populisme
+courbe,Q15_112,Justice,0.04506,0.10964,-0.16984,0.25995,0.68112,Espagne,populisme
+simple,Q15_113,Police,0.18309,0.06558,0.05455,0.31164,0.00524,Espagne,populisme
+courbe,Q15_113,Police,-0.10836,0.07765,-0.26055,0.04383,0.16287,Espagne,populisme
+simple,Q15_114,Responsables politiques,0.41125,0.06243,0.28889,0.5336,0.0,Espagne,populisme
+courbe,Q15_114,Responsables politiques,0.31369,0.13264,0.05371,0.57367,0.01804,Espagne,populisme
+simple,Q15_115,Partis politiques,0.39401,0.06218,0.27215,0.51588,0.0,Espagne,populisme
+courbe,Q15_115,Partis politiques,-0.00604,0.13117,-0.26314,0.25106,0.96328,Espagne,populisme
+simple,Q15_116,Union européenne,0.2196,0.06428,0.09361,0.34558,0.00063,Espagne,populisme
+courbe,Q15_116,Union européenne,-0.35746,0.10491,-0.56307,-0.15184,0.00066,Espagne,populisme
+simple,Q15_117,Scientifiques,0.16224,0.0794,0.00661,0.31786,0.04103,Espagne,populisme
+courbe,Q15_117,Scientifiques,-0.0453,0.08161,-0.20526,0.11466,0.57885,Espagne,populisme
+simple,Q15_118,Médias traditionnels,0.32006,0.06019,0.20208,0.43803,0.0,Espagne,populisme
+courbe,Q15_118,Médias traditionnels,0.00732,0.11464,-0.21738,0.23201,0.94912,Espagne,populisme
+simple,Q15_119,Réseaux sociaux,0.24743,0.05577,0.13812,0.35674,1e-05,Espagne,populisme
+courbe,Q15_119,Réseaux sociaux,0.13005,0.05399,0.02423,0.23587,0.01601,Espagne,populisme
+simple,Q15_111,Parlement,0.20046,0.05619,0.09032,0.3106,0.00036,Pologne,complot
+courbe,Q15_111,Parlement,-0.06372,0.14793,-0.35365,0.22622,0.66667,Pologne,complot
+simple,Q15_112,Justice,0.23131,0.05645,0.12067,0.34195,4e-05,Pologne,complot
+courbe,Q15_112,Justice,0.08467,0.10552,-0.12215,0.29148,0.42233,Pologne,complot
+simple,Q15_113,Police,0.21195,0.05558,0.10301,0.32088,0.00014,Pologne,complot
+courbe,Q15_113,Police,0.11315,0.09907,-0.08103,0.30733,0.25343,Pologne,complot
+simple,Q15_114,Responsables politiques,0.32641,0.05679,0.21511,0.43771,0.0,Pologne,complot
+courbe,Q15_114,Responsables politiques,0.29725,0.15352,-0.00365,0.59814,0.05285,Pologne,complot
+simple,Q15_115,Partis politiques,0.30217,0.05694,0.19057,0.41377,0.0,Pologne,complot
+courbe,Q15_115,Partis politiques,0.3034,0.15545,-0.00128,0.60807,0.05097,Pologne,complot
+simple,Q15_116,Union européenne,0.07412,0.04843,-0.0208,0.16903,0.12591,Pologne,complot
+courbe,Q15_116,Union européenne,-0.06358,0.06352,-0.18807,0.06092,0.31688,Pologne,complot
+simple,Q15_117,Scientifiques,0.00019,0.05941,-0.11625,0.11663,0.99742,Pologne,complot
+courbe,Q15_117,Scientifiques,-0.08863,0.08855,-0.26219,0.08493,0.31688,Pologne,complot
+simple,Q15_118,Médias traditionnels,0.22779,0.0557,0.11861,0.33697,4e-05,Pologne,complot
+courbe,Q15_118,Médias traditionnels,0.03056,0.08975,-0.14535,0.20647,0.73349,Pologne,complot
+simple,Q15_119,Réseaux sociaux,0.11055,0.05377,0.00517,0.21593,0.03978,Pologne,complot
+courbe,Q15_119,Réseaux sociaux,-0.07834,0.07603,-0.22734,0.07067,0.30284,Pologne,complot
+simple,Q15_111,Parlement,0.11886,0.06625,-0.01099,0.24871,0.07281,Pologne,populisme
+courbe,Q15_111,Parlement,-0.0307,0.12609,-0.27783,0.21643,0.80763,Pologne,populisme
+simple,Q15_112,Justice,0.0676,0.06731,-0.06433,0.19953,0.31524,Pologne,populisme
+courbe,Q15_112,Justice,-0.19381,0.09626,-0.38248,-0.00514,0.04408,Pologne,populisme
+simple,Q15_113,Police,0.12832,0.06375,0.00337,0.25327,0.04413,Pologne,populisme
+courbe,Q15_113,Police,0.01594,0.09983,-0.17973,0.2116,0.87317,Pologne,populisme
+simple,Q15_114,Responsables politiques,0.29131,0.08492,0.12487,0.45774,0.0006,Pologne,populisme
+courbe,Q15_114,Responsables politiques,0.20617,0.14095,-0.07009,0.48242,0.14355,Pologne,populisme
+simple,Q15_115,Partis politiques,0.15878,0.07865,0.00463,0.31293,0.04351,Pologne,populisme
+courbe,Q15_115,Partis politiques,-0.09998,0.1678,-0.42886,0.2289,0.55129,Pologne,populisme
+simple,Q15_116,Union européenne,0.01037,0.05201,-0.09156,0.1123,0.84192,Pologne,populisme
+courbe,Q15_116,Union européenne,-0.12082,0.05758,-0.23367,-0.00798,0.03586,Pologne,populisme
+simple,Q15_117,Scientifiques,-0.01086,0.06198,-0.13233,0.11061,0.86093,Pologne,populisme
+courbe,Q15_117,Scientifiques,-0.11381,0.07703,-0.26478,0.03717,0.13956,Pologne,populisme
+simple,Q15_118,Médias traditionnels,0.1486,0.06832,0.0147,0.2825,0.02962,Pologne,populisme
+courbe,Q15_118,Médias traditionnels,0.11522,0.12269,-0.12524,0.35568,0.34766,Pologne,populisme
+simple,Q15_119,Réseaux sociaux,0.08305,0.05534,-0.02542,0.19152,0.13344,Pologne,populisme
+courbe,Q15_119,Réseaux sociaux,-0.02915,0.08105,-0.188,0.12971,0.71913,Pologne,populisme
+simple,Q15_111,Parlement,0.15165,0.04485,0.06375,0.23956,0.00072,Brésil,complot
+courbe,Q15_111,Parlement,0.05383,0.08028,-0.10352,0.21118,0.50255,Brésil,complot
+simple,Q15_112,Justice,0.12186,0.04217,0.03921,0.20451,0.00386,Brésil,complot
+courbe,Q15_112,Justice,0.01993,0.08207,-0.14092,0.18077,0.80816,Brésil,complot
+simple,Q15_113,Police,0.1065,0.04461,0.01905,0.19394,0.01698,Brésil,complot
+courbe,Q15_113,Police,0.00792,0.06365,-0.11683,0.13267,0.901,Brésil,complot
+simple,Q15_114,Responsables politiques,0.22786,0.05019,0.1295,0.32622,1e-05,Brésil,complot
+courbe,Q15_114,Responsables politiques,0.19144,0.08608,0.02273,0.36015,0.02615,Brésil,complot
+simple,Q15_115,Partis politiques,0.17071,0.04803,0.07658,0.26484,0.00038,Brésil,complot
+courbe,Q15_115,Partis politiques,0.12331,0.10195,-0.0765,0.32313,0.22644,Brésil,complot
+simple,Q15_116,Union européenne,0.09556,0.04493,0.00749,0.18363,0.03344,Brésil,complot
+courbe,Q15_116,Union européenne,-0.0543,0.08285,-0.21668,0.10808,0.51222,Brésil,complot
+simple,Q15_117,Scientifiques,0.00816,0.04589,-0.08179,0.09811,0.8589,Brésil,complot
+courbe,Q15_117,Scientifiques,-0.07095,0.05958,-0.18772,0.04582,0.23369,Brésil,complot
+simple,Q15_118,Médias traditionnels,0.08874,0.04572,-0.00087,0.17836,0.05228,Brésil,complot
+courbe,Q15_118,Médias traditionnels,-0.11198,0.06406,-0.23753,0.01358,0.08046,Brésil,complot
+simple,Q15_119,Réseaux sociaux,0.17106,0.04242,0.08792,0.25419,6e-05,Brésil,complot
+courbe,Q15_119,Réseaux sociaux,0.1531,0.0584,0.03864,0.26756,0.00875,Brésil,complot
+simple,Q15_111,Parlement,0.15481,0.04547,0.06569,0.24393,0.00066,Brésil,populisme
+courbe,Q15_111,Parlement,0.05645,0.06766,-0.07617,0.18906,0.40413,Brésil,populisme
+simple,Q15_112,Justice,0.05531,0.04262,-0.02823,0.13885,0.19442,Brésil,populisme
+courbe,Q15_112,Justice,-0.17387,0.10481,-0.3793,0.03156,0.09714,Brésil,populisme
+simple,Q15_113,Police,0.06672,0.04274,-0.01704,0.15049,0.11848,Brésil,populisme
+courbe,Q15_113,Police,-0.02123,0.06118,-0.14115,0.09868,0.72855,Brésil,populisme
+simple,Q15_114,Responsables politiques,0.29046,0.05068,0.19112,0.3898,0.0,Brésil,populisme
+courbe,Q15_114,Responsables politiques,0.27772,0.07111,0.13836,0.41709,9e-05,Brésil,populisme
+simple,Q15_115,Partis politiques,0.18253,0.04785,0.08875,0.27631,0.00014,Brésil,populisme
+courbe,Q15_115,Partis politiques,0.0304,0.11519,-0.19536,0.25617,0.79182,Brésil,populisme
+simple,Q15_116,Union européenne,0.05259,0.04449,-0.03462,0.13979,0.23723,Brésil,populisme
+courbe,Q15_116,Union européenne,-0.17502,0.07626,-0.32449,-0.02555,0.02173,Brésil,populisme
+simple,Q15_117,Scientifiques,0.02413,0.04497,-0.06402,0.11227,0.59164,Brésil,populisme
+courbe,Q15_117,Scientifiques,-0.12622,0.05198,-0.22809,-0.02435,0.01517,Brésil,populisme
+simple,Q15_118,Médias traditionnels,0.07368,0.04208,-0.0088,0.15616,0.07999,Brésil,populisme
+courbe,Q15_118,Médias traditionnels,-0.06639,0.05476,-0.17372,0.04094,0.22539,Brésil,populisme
+simple,Q15_119,Réseaux sociaux,0.08135,0.0408,0.00138,0.16131,0.04617,Brésil,populisme
+courbe,Q15_119,Réseaux sociaux,0.00931,0.05162,-0.09185,0.11048,0.8568,Brésil,populisme
+simple,Q15_111,Parlement,-0.00182,0.05349,-0.10666,0.10303,0.9729,Argentine,complot
+courbe,Q15_111,Parlement,-0.03987,0.1053,-0.24625,0.16652,0.70499,Argentine,complot
+simple,Q15_112,Justice,0.02391,0.05229,-0.07859,0.1264,0.64755,Argentine,complot
+courbe,Q15_112,Justice,-0.00109,0.0757,-0.14946,0.14727,0.98848,Argentine,complot
+simple,Q15_113,Police,-0.01226,0.05388,-0.11786,0.09333,0.81998,Argentine,complot
+courbe,Q15_113,Police,-0.07774,0.07259,-0.22001,0.06454,0.28421,Argentine,complot
+simple,Q15_114,Responsables politiques,-0.01281,0.05444,-0.11951,0.09388,0.81393,Argentine,complot
+courbe,Q15_114,Responsables politiques,-0.17386,0.08269,-0.33593,-0.01178,0.03552,Argentine,complot
+simple,Q15_115,Partis politiques,0.00555,0.0544,-0.10107,0.11217,0.91874,Argentine,complot
+courbe,Q15_115,Partis politiques,-0.04067,0.09906,-0.23484,0.15349,0.68139,Argentine,complot
+simple,Q15_116,Union européenne,0.00208,0.05263,-0.10108,0.10524,0.96845,Argentine,complot
+courbe,Q15_116,Union européenne,0.00141,0.0747,-0.145,0.14782,0.98493,Argentine,complot
+simple,Q15_117,Scientifiques,-0.01839,0.0548,-0.12579,0.089,0.73713,Argentine,complot
+courbe,Q15_117,Scientifiques,-0.05059,0.06094,-0.17004,0.06886,0.40648,Argentine,complot
+simple,Q15_118,Médias traditionnels,0.00572,0.05107,-0.09437,0.10582,0.91075,Argentine,complot
+courbe,Q15_118,Médias traditionnels,-0.02312,0.07913,-0.1782,0.13197,0.77018,Argentine,complot
+simple,Q15_119,Réseaux sociaux,-0.00243,0.04999,-0.10041,0.09555,0.96119,Argentine,complot
+courbe,Q15_119,Réseaux sociaux,-0.04213,0.06786,-0.17513,0.09087,0.53467,Argentine,complot
+simple,Q15_111,Parlement,0.04859,0.05614,-0.06144,0.15862,0.38672,Argentine,populisme
+courbe,Q15_111,Parlement,0.01918,0.10449,-0.18563,0.22398,0.8544,Argentine,populisme
+simple,Q15_112,Justice,0.07561,0.0548,-0.03179,0.18302,0.16765,Argentine,populisme
+courbe,Q15_112,Justice,0.09043,0.07717,-0.06082,0.24169,0.24127,Argentine,populisme
+simple,Q15_113,Police,0.00218,0.05524,-0.10609,0.11044,0.96855,Argentine,populisme
+courbe,Q15_113,Police,-0.08236,0.07396,-0.22731,0.06259,0.26542,Argentine,populisme
+simple,Q15_114,Responsables politiques,0.10408,0.0587,-0.01098,0.21914,0.07623,Argentine,populisme
+courbe,Q15_114,Responsables politiques,-0.15689,0.09872,-0.35037,0.03659,0.112,Argentine,populisme
+simple,Q15_115,Partis politiques,0.06377,0.0582,-0.05029,0.17784,0.27317,Argentine,populisme
+courbe,Q15_115,Partis politiques,-0.10717,0.09598,-0.29528,0.08095,0.26417,Argentine,populisme
+simple,Q15_116,Union européenne,0.03501,0.05439,-0.0716,0.14162,0.51981,Argentine,populisme
+courbe,Q15_116,Union européenne,0.01987,0.06546,-0.10842,0.14817,0.76144,Argentine,populisme
+simple,Q15_117,Scientifiques,-0.03287,0.0569,-0.14439,0.07865,0.56344,Argentine,populisme
+courbe,Q15_117,Scientifiques,-0.13376,0.06574,-0.2626,-0.00491,0.04189,Argentine,populisme
+simple,Q15_118,Médias traditionnels,-0.02159,0.0535,-0.12645,0.08326,0.68648,Argentine,populisme
+courbe,Q15_118,Médias traditionnels,-0.16558,0.07289,-0.30843,-0.02272,0.0231,Argentine,populisme
+simple,Q15_119,Réseaux sociaux,0.01997,0.04973,-0.0775,0.11744,0.688,Argentine,populisme
+courbe,Q15_119,Réseaux sociaux,-0.02648,0.05213,-0.12864,0.07569,0.61148,Argentine,populisme
+simple,Q15_111,Parlement,0.19917,0.05591,0.08958,0.30875,0.00037,Italie,complot
+courbe,Q15_111,Parlement,0.18383,0.21031,-0.22837,0.59602,0.38207,Italie,complot
+simple,Q15_112,Justice,0.21451,0.05323,0.11018,0.31884,6e-05,Italie,complot
+courbe,Q15_112,Justice,0.18592,0.1156,-0.04065,0.41249,0.10777,Italie,complot
+simple,Q15_113,Police,0.14189,0.05426,0.03554,0.24824,0.00893,Italie,complot
+courbe,Q15_113,Police,-0.13468,0.08295,-0.29726,0.0279,0.10446,Italie,complot
+simple,Q15_114,Responsables politiques,0.21855,0.06147,0.09808,0.33902,0.00038,Italie,complot
+courbe,Q15_114,Responsables politiques,-0.12259,0.15767,-0.43161,0.18643,0.43685,Italie,complot
+simple,Q15_115,Partis politiques,0.20568,0.06321,0.0818,0.32956,0.00114,Italie,complot
+courbe,Q15_115,Partis politiques,-0.18076,0.14484,-0.46463,0.10311,0.21201,Italie,complot
+simple,Q15_116,Union européenne,0.16842,0.04916,0.07207,0.26476,0.00061,Italie,complot
+courbe,Q15_116,Union européenne,0.09661,0.10317,-0.1056,0.29881,0.34907,Italie,complot
+simple,Q15_117,Scientifiques,-0.06277,0.05405,-0.16871,0.04316,0.24546,Italie,complot
+courbe,Q15_117,Scientifiques,-0.20478,0.09109,-0.38332,-0.02624,0.02458,Italie,complot
+simple,Q15_118,Médias traditionnels,0.28517,0.04974,0.18769,0.38266,0.0,Italie,complot
+courbe,Q15_118,Médias traditionnels,0.18563,0.10997,-0.02992,0.40118,0.09142,Italie,complot
+simple,Q15_119,Réseaux sociaux,0.19818,0.0448,0.11037,0.28598,1e-05,Italie,complot
+courbe,Q15_119,Réseaux sociaux,0.15538,0.04721,0.06285,0.24791,0.001,Italie,complot
+simple,Q15_111,Parlement,0.06782,0.05439,-0.03878,0.17442,0.21244,Italie,populisme
+courbe,Q15_111,Parlement,0.02434,0.17319,-0.31511,0.36378,0.88824,Italie,populisme
+simple,Q15_112,Justice,0.08488,0.05059,-0.01427,0.18404,0.09337,Italie,populisme
+courbe,Q15_112,Justice,0.07094,0.10765,-0.14006,0.28193,0.50993,Italie,populisme
+simple,Q15_113,Police,0.00688,0.05022,-0.09154,0.1053,0.89107,Italie,populisme
+courbe,Q15_113,Police,-0.20073,0.07152,-0.3409,-0.06056,0.005,Italie,populisme
+simple,Q15_114,Responsables politiques,0.18949,0.06337,0.06529,0.31368,0.00279,Italie,populisme
+courbe,Q15_114,Responsables politiques,-0.09068,0.16527,-0.41461,0.23324,0.58321,Italie,populisme
+simple,Q15_115,Partis politiques,0.1721,0.06138,0.0518,0.29241,0.00505,Italie,populisme
+courbe,Q15_115,Partis politiques,0.02538,0.13551,-0.24022,0.29098,0.85144,Italie,populisme
+simple,Q15_116,Union européenne,0.01829,0.0492,-0.07815,0.11473,0.71007,Italie,populisme
+courbe,Q15_116,Union européenne,-0.25302,0.10351,-0.45589,-0.05015,0.01451,Italie,populisme
+simple,Q15_117,Scientifiques,-0.0454,0.05012,-0.14363,0.05283,0.36505,Italie,populisme
+courbe,Q15_117,Scientifiques,-0.16655,0.05867,-0.28155,-0.05156,0.00453,Italie,populisme
+simple,Q15_118,Médias traditionnels,0.12244,0.05048,0.0235,0.22138,0.01528,Italie,populisme
+courbe,Q15_118,Médias traditionnels,0.11131,0.11843,-0.1208,0.34342,0.34727,Italie,populisme
+simple,Q15_119,Réseaux sociaux,0.11107,0.04436,0.02414,0.19801,0.01227,Italie,populisme
+courbe,Q15_119,Réseaux sociaux,0.10535,0.04895,0.0094,0.2013,0.0314,Italie,populisme
+simple,Q15_111,Parlement,0.04784,0.05085,-0.05183,0.1475,0.34684,Grèce,complot
+courbe,Q15_111,Parlement,-0.17602,0.16487,-0.49917,0.14712,0.28568,Grèce,complot
+simple,Q15_112,Justice,0.04542,0.05005,-0.05268,0.14351,0.36418,Grèce,complot
+courbe,Q15_112,Justice,-0.02205,0.14201,-0.30038,0.25628,0.8766,Grèce,complot
+simple,Q15_113,Police,0.07505,0.04735,-0.01776,0.16786,0.11299,Grèce,complot
+courbe,Q15_113,Police,0.10125,0.07063,-0.03718,0.23969,0.15171,Grèce,complot
+simple,Q15_114,Responsables politiques,0.05912,0.05404,-0.04679,0.16503,0.27391,Grèce,complot
+courbe,Q15_114,Responsables politiques,-0.14335,0.14153,-0.42073,0.13404,0.31112,Grèce,complot
+simple,Q15_115,Partis politiques,0.03822,0.05605,-0.07164,0.14809,0.49529,Grèce,complot
+courbe,Q15_115,Partis politiques,-0.34122,0.21522,-0.76305,0.08061,0.11287,Grèce,complot
+simple,Q15_116,Union européenne,0.05317,0.04567,-0.03634,0.14267,0.24433,Grèce,complot
+courbe,Q15_116,Union européenne,0.02668,0.10945,-0.18784,0.2412,0.80744,Grèce,complot
+simple,Q15_117,Scientifiques,-0.03101,0.05451,-0.13784,0.07582,0.5694,Grèce,complot
+courbe,Q15_117,Scientifiques,-0.00787,0.09244,-0.18904,0.17331,0.93219,Grèce,complot
+simple,Q15_118,Médias traditionnels,0.02299,0.05466,-0.08414,0.13013,0.674,Grèce,complot
+courbe,Q15_118,Médias traditionnels,-0.1642,0.14101,-0.44057,0.11217,0.24423,Grèce,complot
+simple,Q15_119,Réseaux sociaux,0.02366,0.04795,-0.07033,0.11765,0.62174,Grèce,complot
+courbe,Q15_119,Réseaux sociaux,-0.01197,0.06412,-0.13763,0.1137,0.85192,Grèce,complot
+simple,Q15_111,Parlement,-0.07196,0.04218,-0.15463,0.0107,0.08795,Grèce,populisme
+courbe,Q15_111,Parlement,-0.25837,0.15507,-0.5623,0.04555,0.09567,Grèce,populisme
+simple,Q15_112,Justice,-0.06016,0.04193,-0.14235,0.02203,0.15138,Grèce,populisme
+courbe,Q15_112,Justice,-0.12904,0.10457,-0.33399,0.07592,0.21721,Grèce,populisme
+simple,Q15_113,Police,-0.06375,0.04372,-0.14944,0.02194,0.14481,Grèce,populisme
+courbe,Q15_113,Police,-0.15314,0.07459,-0.29934,-0.00693,0.04008,Grèce,populisme
+simple,Q15_114,Responsables politiques,0.00836,0.04633,-0.08245,0.09918,0.85674,Grèce,populisme
+courbe,Q15_114,Responsables politiques,-0.04993,0.10895,-0.26346,0.1636,0.64677,Grèce,populisme
+simple,Q15_115,Partis politiques,-0.026,0.04672,-0.11757,0.06558,0.57795,Grèce,populisme
+courbe,Q15_115,Partis politiques,0.01469,0.16743,-0.31346,0.34284,0.9301,Grèce,populisme
+simple,Q15_116,Union européenne,-0.07083,0.03879,-0.14685,0.0052,0.06786,Grèce,populisme
+courbe,Q15_116,Union européenne,-0.14375,0.09778,-0.33539,0.04789,0.14153,Grèce,populisme
+simple,Q15_117,Scientifiques,0.0032,0.0498,-0.0944,0.1008,0.94883,Grèce,populisme
+courbe,Q15_117,Scientifiques,-0.01461,0.0867,-0.18453,0.15532,0.86621,Grèce,populisme
+simple,Q15_118,Médias traditionnels,-0.04494,0.04562,-0.13436,0.04447,0.32455,Grèce,populisme
+courbe,Q15_118,Médias traditionnels,-0.09727,0.11466,-0.322,0.12746,0.39626,Grèce,populisme
+simple,Q15_119,Réseaux sociaux,-0.04184,0.04074,-0.1217,0.03801,0.30443,Grèce,populisme
+courbe,Q15_119,Réseaux sociaux,-0.00568,0.04734,-0.09847,0.08711,0.90453,Grèce,populisme
+simple,Q15_111,Parlement,0.19002,0.05836,0.07563,0.30441,0.00113,Espagne 2022,complot
+courbe,Q15_111,Parlement,-0.04945,0.13553,-0.31508,0.21619,0.71523,Espagne 2022,complot
+simple,Q15_112,Justice,0.16565,0.05843,0.05113,0.28016,0.00458,Espagne 2022,complot
+courbe,Q15_112,Justice,-0.07517,0.14046,-0.35046,0.20012,0.59253,Espagne 2022,complot
+simple,Q15_113,Police,0.2076,0.05808,0.09375,0.32144,0.00035,Espagne 2022,complot
+courbe,Q15_113,Police,0.1063,0.07984,-0.05019,0.26279,0.18307,Espagne 2022,complot
+simple,Q15_114,Responsables politiques,0.20523,0.06449,0.07882,0.33163,0.00146,Espagne 2022,complot
+courbe,Q15_114,Responsables politiques,-0.1314,0.1395,-0.40481,0.14201,0.34622,Espagne 2022,complot
+simple,Q15_115,Partis politiques,0.22097,0.06362,0.09627,0.34568,0.00051,Espagne 2022,complot
+courbe,Q15_115,Partis politiques,0.0522,0.15147,-0.24467,0.34907,0.73037,Espagne 2022,complot
+simple,Q15_116,Union européenne,0.24336,0.06034,0.1251,0.36161,5e-05,Espagne 2022,complot
+courbe,Q15_116,Union européenne,0.31213,0.1467,0.02461,0.59965,0.03336,Espagne 2022,complot
+simple,Q15_117,Scientifiques,0.11491,0.07246,-0.02711,0.25693,0.11277,Espagne 2022,complot
+courbe,Q15_117,Scientifiques,-0.04584,0.09857,-0.23904,0.14736,0.64192,Espagne 2022,complot
+simple,Q15_118,Médias traditionnels,0.1364,0.0579,0.02292,0.24988,0.01848,Espagne 2022,complot
+courbe,Q15_118,Médias traditionnels,-0.08833,0.10872,-0.30141,0.12475,0.4165,Espagne 2022,complot
+simple,Q15_119,Réseaux sociaux,0.18634,0.05558,0.0774,0.29528,0.0008,Espagne 2022,complot
+courbe,Q15_119,Réseaux sociaux,0.15337,0.06658,0.02286,0.28387,0.02126,Espagne 2022,complot
+simple,Q15_111,Parlement,0.02758,0.06193,-0.09381,0.14896,0.65612,Espagne 2022,populisme
+courbe,Q15_111,Parlement,-0.19924,0.18652,-0.5648,0.16633,0.28542,Espagne 2022,populisme
+simple,Q15_112,Justice,-0.00529,0.05844,-0.11983,0.10924,0.92785,Espagne 2022,populisme
+courbe,Q15_112,Justice,-0.26287,0.13047,-0.51859,-0.00715,0.04393,Espagne 2022,populisme
+simple,Q15_113,Police,-0.00855,0.0571,-0.12047,0.10336,0.88094,Espagne 2022,populisme
+courbe,Q15_113,Police,-0.14141,0.07958,-0.29738,0.01457,0.07559,Espagne 2022,populisme
+simple,Q15_114,Responsables politiques,0.12339,0.07027,-0.01433,0.26111,0.07908,Espagne 2022,populisme
+courbe,Q15_114,Responsables politiques,-0.1505,0.15944,-0.463,0.16199,0.34519,Espagne 2022,populisme
+simple,Q15_115,Partis politiques,0.10965,0.06706,-0.02177,0.24108,0.102,Espagne 2022,populisme
+courbe,Q15_115,Partis politiques,-0.0718,0.16487,-0.39495,0.25135,0.66321,Espagne 2022,populisme
+simple,Q15_116,Union européenne,0.03981,0.06005,-0.07788,0.15751,0.50732,Espagne 2022,populisme
+courbe,Q15_116,Union européenne,-0.10328,0.12152,-0.34146,0.1349,0.39537,Espagne 2022,populisme
+simple,Q15_117,Scientifiques,0.07283,0.06809,-0.06062,0.20628,0.28477,Espagne 2022,populisme
+courbe,Q15_117,Scientifiques,-0.02144,0.09806,-0.21363,0.17075,0.82691,Espagne 2022,populisme
+simple,Q15_118,Médias traditionnels,0.05871,0.05984,-0.05858,0.176,0.32659,Espagne 2022,populisme
+courbe,Q15_118,Médias traditionnels,0.01178,0.12061,-0.22461,0.24818,0.92217,Espagne 2022,populisme
+simple,Q15_119,Réseaux sociaux,0.098,0.05244,-0.00478,0.20078,0.06165,Espagne 2022,populisme
+courbe,Q15_119,Réseaux sociaux,0.11646,0.06773,-0.01628,0.2492,0.0855,Espagne 2022,populisme

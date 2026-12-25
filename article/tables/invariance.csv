@@ -1,0 +1,19 @@
+modele,chi2,ddl,p,cfi,rmsea,srmr,converge,delta_cfi,delta_rmsea,phase,structure
+configural,4854.31901,365,0.0,0.88979,0.09059,0.05999,True,,,exploration,trois facteurs
+charges,5221.26869,409,0.0,0.88187,0.0886,0.07052,True,-0.00793,-0.00199,exploration,trois facteurs
+constantes,7109.93479,453,0.0,0.83658,0.09902,0.07142,True,-0.04528,0.01042,exploration,trois facteurs
+configural,4201.91726,355,0.0,0.90556,0.08503,0.05642,True,,,exploration,quatre facteurs
+charges,4536.44095,395,0.0,0.89833,0.08364,0.06582,True,-0.00723,-0.00139,exploration,quatre facteurs
+constantes,6143.38504,435,0.0,0.85987,0.09357,0.06776,True,-0.03847,0.00993,exploration,quatre facteurs
+configural,2089.08874,219,0.0,0.92396,0.08921,0.0521,True,,,replication,trois facteurs
+charges,2188.61885,241,0.0,0.92081,0.08678,0.06163,True,-0.00315,-0.00242,replication,trois facteurs
+constantes,2910.39539,263,0.0,0.89235,0.09686,0.06277,True,-0.02845,0.01007,replication,trois facteurs
+configural,2389.02991,213,0.0,0.91152,0.09758,0.05436,True,,,replication,quatre facteurs
+charges,2486.22271,233,0.0,0.90838,0.09493,0.06095,True,-0.00314,-0.00264,replication,quatre facteurs
+constantes,3093.03719,253,0.0,0.88452,0.10228,0.06251,True,-0.02386,0.00735,replication,quatre facteurs
+configural,6943.40775,584,0.0,0.90266,0.09018,0.05762,True,,,ensemble,trois facteurs
+charges,7472.66567,661,0.0,0.89573,0.08772,0.0684,True,-0.00692,-0.00245,ensemble,trois facteurs
+constantes,10621.30393,738,0.0,0.84872,0.1,0.07002,True,-0.04702,0.01228,ensemble,trois facteurs
+configural,6590.94718,568,0.0,0.90781,0.08899,0.0558,True,,,ensemble,quatre facteurs
+charges,7064.7953,638,0.0,0.90162,0.08673,0.06502,True,-0.00618,-0.00225,ensemble,quatre facteurs
+constantes,9889.72907,708,0.0,0.85945,0.09841,0.06689,True,-0.04217,0.01168,ensemble,quatre facteurs

@@ -12,7 +12,7 @@ import pandas as pd
 from . import analyse, collect, config, litterature, parse, quality, robustesse
 
 ETAPES = ["collecte", "tables", "qualite", "resultats", "robustesse", "figures"]
-TABLES = ["facebook", "enquetes", "participants", "avis", "suivi", "scrutins"]
+TABLES = ["facebook", "enquetes", "replication", "participants", "avis", "suivi", "scrutins"]
 
 
 def charger(nom: str) -> pd.DataFrame:

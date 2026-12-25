@@ -1,0 +1,39 @@
+critere,ajuste,n,mediane,minimum,maximum,positifs,sig_pos,sig_neg,coupe,institutions,phase,mesure
+complot,False,384,-0.0411,-0.36902,0.6358,0.40365,0.13021,0.16927,ensemble,,,
+complot,True,1536,0.3694,-0.19807,1.25382,0.92448,0.72331,0.0,ensemble,,,
+populisme,False,640,-0.30179,-0.90385,0.16048,0.06875,0.0,0.66719,ensemble,,,
+populisme,True,2560,0.21094,-0.28885,0.97897,0.86797,0.47461,0.01406,ensemble,,,
+complot,,384,-0.0411,-0.36902,0.6358,0.40365,0.13021,0.16927,institutions,aucune,,
+complot,,384,0.40341,-0.15511,1.25382,0.95833,0.78125,0.0,institutions,moyenne des huit,,
+complot,,384,0.41999,-0.15715,1.2094,0.91667,0.79427,0.0,institutions,huit séparées,,
+complot,,384,0.27164,-0.18571,1.11615,0.88542,0.61979,0.0,institutions,trois politiques,,
+complot,,384,0.35495,-0.19807,1.14202,0.9375,0.69792,0.0,institutions,cinq non politiques,,
+populisme,,640,-0.30179,-0.90385,0.16048,0.06875,0.0,0.66719,institutions,aucune,,
+populisme,,640,0.25773,-0.22809,0.92068,0.89062,0.62656,0.00625,institutions,moyenne des huit,,
+populisme,,640,0.25037,-0.2509,0.97897,0.91562,0.54062,0.0125,institutions,huit séparées,,
+populisme,,640,0.18395,-0.25061,0.83207,0.875,0.42812,0.0125,institutions,trois politiques,,
+populisme,,640,0.12439,-0.28885,0.70174,0.79062,0.30312,0.025,institutions,cinq non politiques,,
+complot,False,240,-0.01042,-0.34379,0.6358,0.49583,0.2,0.17917,phase,,exploration,
+complot,True,960,0.33109,-0.19807,1.25382,0.87917,0.63438,0.0,phase,,exploration,
+populisme,False,400,-0.20603,-0.5186,0.16048,0.11,0.0,0.5275,phase,,exploration,
+populisme,True,1600,0.29931,-0.25859,0.97897,0.87125,0.61312,0.0175,phase,,exploration,
+complot,False,144,-0.18175,-0.36902,0.26135,0.25,0.01389,0.15278,phase,,replication,
+complot,True,576,0.40856,0.13742,0.85782,1.0,0.87153,0.0,phase,,replication,
+populisme,False,240,-0.59303,-0.90385,-0.1697,0.0,0.0,0.9,phase,,replication,
+populisme,True,960,0.16002,-0.28885,0.64913,0.8625,0.24375,0.00833,phase,,replication,
+complot,False,128,-0.04448,-0.24662,0.51217,0.41406,0.125,0.08594,mesure,,,moyenne
+complot,True,512,0.41999,-0.04827,1.25382,0.92188,0.83984,0.0,mesure,,,moyenne
+complot,False,128,0.12565,-0.21049,0.6358,0.64062,0.21094,0.0,mesure,,,Q9_61
+complot,True,512,0.48208,0.06417,1.22704,1.0,0.82422,0.0,mesure,,,Q9_61
+complot,False,128,-0.21917,-0.36902,0.2785,0.15625,0.05469,0.42188,mesure,,,Q9_62
+complot,True,512,0.24534,-0.19807,0.98599,0.85156,0.50586,0.0,mesure,,,Q9_62
+populisme,False,128,-0.36306,-0.90385,-0.08818,0.0,0.0,0.75,mesure,,,moyenne
+populisme,True,512,0.22354,-0.06163,0.97897,0.96289,0.55859,0.0,mesure,,,moyenne
+populisme,False,128,-0.21186,-0.64963,0.16048,0.23438,0.0,0.5,mesure,,,Q11_68
+populisme,True,512,0.15994,-0.25859,0.82375,0.64062,0.375,0.05273,mesure,,,Q11_68
+populisme,False,128,-0.30829,-0.64924,-0.00365,0.0,0.0,0.70312,mesure,,,Q11_71
+populisme,True,512,0.12451,-0.20893,0.56432,0.79883,0.21094,0.00195,mesure,,,Q11_71
+populisme,False,128,-0.19935,-0.76481,0.08464,0.10938,0.0,0.46875,mesure,,,Q11_72
+populisme,True,512,0.36682,-0.00967,0.89633,0.99219,0.76953,0.0,mesure,,,Q11_72
+populisme,False,128,-0.37905,-0.78962,-0.17313,0.0,0.0,0.91406,mesure,,,Q11_74
+populisme,True,512,0.20074,-0.28885,0.90352,0.94531,0.45898,0.01562,mesure,,,Q11_74

@@ -25,11 +25,11 @@ def fabriquer_facebook(n=1600, effet_vote=0.0, graine=0):
         "croit_polarise": r.integers(0, 11, n).astype(float)})
 
 
-def fabriquer_enquetes(n=1500, graine=0):
+def fabriquer_enquetes(n=1500, graine=0, liste=tuple(config.ENQUETES)):
     """Confiance générale commune à toutes les institutions ; seul l'excès de confiance dans les réseaux nourrit les complots."""
     r = np.random.default_rng(graine)
     t = []
-    for pays in config.ENQUETES:
+    for pays in liste:
         generale = r.normal(5, 2, n)
         d = pd.DataFrame({c: np.clip(generale + r.normal(0, 1, n), 0, 10) for c in config.CONFIANCES})
         exces = d[config.RESEAUX] - generale
@@ -39,7 +39,9 @@ def fabriquer_enquetes(n=1500, graine=0):
         poids = np.array([*config.RESULTAT_2022.values(), 100 - sum(config.RESULTAT_2022.values())])
         t.append(d.assign(pays=pays, age=r.integers(18, 80, n), genre=r.integers(1, 3, n), etudes=r.integers(1, 6, n), poids=1.0, accord=r.uniform(1, 5, n),
                           droite=r.integers(0, 11, n), vote_2022=r.choice(votes, n, p=poids / poids.sum()) if pays == "France" else None))
-    return pd.concat(t, ignore_index=True)
+    t = pd.concat(t, ignore_index=True)
+    items = {c: (t[k] + r.normal(0, 0.4, len(t))).round().clip(1, 5) for k, cs in (("complot", config.COMPLOT), ("populisme", config.POPULISME)) for c in cs}
+    return t.assign(**items, interet=1.0, tranche=pd.cut(t["age"], [0, 24, 34, 44, 54, 100], labels=False) + 1)
 
 
 def fabriquer_reddit(n=400, graine=0):
@@ -78,5 +80,6 @@ def fabriquer_scrutins(effet=0.0, graine=0, pays=80):
 
 @pytest.fixture(scope="session")
 def jeu():
-    return {"facebook": fabriquer_facebook(), "enquetes": fabriquer_enquetes(), "participants": fabriquer_reddit(),
+    return {"facebook": fabriquer_facebook(), "enquetes": fabriquer_enquetes(),
+            "replication": fabriquer_enquetes(800, 1, tuple(config.FICHIERS_REPLICATION)), "participants": fabriquer_reddit(),
             "avis": fabriquer_avis(), "scrutins": fabriquer_scrutins()}

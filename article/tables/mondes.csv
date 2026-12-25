@@ -1,0 +1,17 @@
+r_reseaux_institutions,r_reseaux_attitude,r_institutions_attitude,ajuste_A,institutions_vers_attitude_B,force_B,sens_U,B_possible,B_credible,pays,critere
+0.45822,0.12079,-0.2522,0.29917,0.2636,0.72747,-1.0,True,False,France,complot
+0.45822,-0.09573,-0.44262,0.13555,-0.20892,0.53267,-1.0,True,True,France,populisme
+0.47189,0.01722,-0.19422,0.14006,0.0365,0.50959,-1.0,True,False,Espagne,complot
+0.47189,-0.04928,-0.36698,0.15939,-0.10443,0.55506,-1.0,True,True,Espagne,populisme
+0.52941,-0.06373,-0.22443,0.07653,-0.12038,0.35376,-1.0,True,True,Pologne,complot
+0.52941,-0.05695,-0.27494,0.12311,-0.10758,0.4496,-1.0,True,True,Pologne,populisme
+0.507,0.04613,-0.09258,0.12527,0.091,0.45864,-1.0,True,False,Brésil,complot
+0.507,-0.10937,-0.28388,0.04652,-0.21572,0.28683,-1.0,True,True,Brésil,populisme
+0.4812,-0.05976,-0.13819,0.00877,-0.12418,0.12699,-1.0,True,True,Argentine,complot
+0.4812,-0.05671,-0.21331,0.05978,-0.11784,0.33308,-1.0,True,True,Argentine,populisme
+0.465,-0.03467,-0.42368,0.20712,-0.07456,0.63735,-1.0,True,True,Italie,complot
+0.465,-0.22911,-0.57957,0.05154,-0.49271,0.34601,-1.0,True,True,Italie,populisme
+0.36451,-0.06081,-0.3563,0.07964,-0.16684,0.46196,-1.0,True,True,Grèce,complot
+0.36451,-0.18571,-0.64731,0.05794,-0.50949,0.43713,-1.0,True,True,Grèce,populisme
+0.45863,0.00646,-0.23911,0.14706,0.0141,0.53288,-1.0,True,False,Espagne 2022,complot
+0.45863,-0.1348,-0.43658,0.08285,-0.29393,0.41981,-1.0,True,True,Espagne 2022,populisme

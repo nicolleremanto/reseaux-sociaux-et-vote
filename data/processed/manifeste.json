@@ -78,5 +78,21 @@
  "reddit/pre_survey_anon.csv": {
   "octets": 260309,
   "sha256": "500831d85502da6ba0a66577b0404c5e6a32d362694299a6258bb605b6d48e6f"
+ },
+ "replication/df_south.csv": {
+  "octets": 1238337,
+  "sha256": "3662cf662f2cd2f7006d813427712ebc05d1ecf26ab8f156edab7b523ef40f8e"
+ },
+ "replication/esp.csv": {
+  "octets": 269234,
+  "sha256": "0068f25d3994b9aa73650d2e3c8e47571f7e1dc26527401452f81b434f169b27"
+ },
+ "replication/grc.csv": {
+  "octets": 260925,
+  "sha256": "ee7cc976caf51573c3d4588784fb9fb069ac7c98610dcd196c23cf99ce56aa4d"
+ },
+ "replication/ita.csv": {
+  "octets": 256184,
+  "sha256": "4c4d926722d048e1a5d57c5fa504240e62039aad682fd6625683e2ce7506935b"
  }
 }

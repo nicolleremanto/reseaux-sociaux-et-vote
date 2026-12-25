@@ -1,0 +1,33 @@
+monde,effet_direct_vrai,coefficient_sans,coefficient_avec,pays,critere
+suppression,0.29917,0.12215,0.30042,France,complot
+collision,0.0,0.12433,0.30191,France,complot
+suppression,0.13555,-0.09444,0.13675,France,populisme
+collision,0.0,-0.09139,0.13875,France,populisme
+suppression,0.14006,0.01862,0.14136,Espagne,complot
+collision,0.0,0.02097,0.14366,Espagne,complot
+suppression,0.15939,-0.04797,0.16062,Espagne,populisme
+collision,0.0,-0.04511,0.16266,Espagne,populisme
+suppression,0.07653,-0.06247,0.07779,Pologne,complot
+collision,0.0,-0.05991,0.08068,Pologne,complot
+suppression,0.12311,-0.05574,0.12434,Pologne,populisme
+collision,0.0,-0.05296,0.12694,Pologne,populisme
+suppression,0.12527,0.0475,0.12657,Brésil,complot
+collision,0.0,0.04963,0.12916,Brésil,complot
+suppression,0.04652,-0.10808,0.04777,Brésil,populisme
+collision,0.0,-0.1055,0.05066,Brésil,populisme
+suppression,0.00877,-0.05834,0.01008,Argentine,complot
+collision,0.0,-0.05654,0.01308,Argentine,complot
+suppression,0.05978,-0.05532,0.06108,Argentine,populisme
+collision,0.0,-0.05293,0.06384,Argentine,populisme
+suppression,0.20712,-0.0334,0.20831,Italie,complot
+collision,0.0,-0.03047,0.21003,Italie,complot
+suppression,0.05154,-0.22796,0.05263,Italie,populisme
+collision,0.0,-0.22466,0.05486,Italie,populisme
+suppression,0.07964,-0.05918,0.08098,Grèce,complot
+collision,0.0,-0.05663,0.083,Grèce,complot
+suppression,0.05794,-0.18426,0.05903,Grèce,populisme
+collision,0.0,-0.18103,0.06072,Grèce,populisme
+suppression,0.14706,0.00788,0.14835,Espagne 2022,complot
+collision,0.0,0.01032,0.15053,Espagne 2022,complot
+suppression,0.08285,-0.1335,0.08406,Espagne 2022,populisme
+collision,0.0,-0.13047,0.08636,Espagne 2022,populisme

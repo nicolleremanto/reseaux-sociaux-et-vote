@@ -1,0 +1,33 @@
+quantite,es_tirages,bas,haut,pays,critere
+descriptif,0.1087,0.25949,0.6811,France,complot
+conditionnel,0.10971,0.95774,1.38557,France,complot
+descriptif,0.1127,-0.6055,-0.15748,France,populisme
+conditionnel,0.10929,0.31894,0.74049,France,populisme
+descriptif,0.10951,-0.15144,0.27922,Espagne,complot
+conditionnel,0.12235,0.30684,0.79155,Espagne,complot
+descriptif,0.11289,-0.42948,0.01024,Espagne,populisme
+conditionnel,0.11459,0.41418,0.851,Espagne,populisme
+descriptif,0.1109,-0.46417,-0.02857,Pologne,complot
+conditionnel,0.12984,0.05616,0.54698,Pologne,complot
+descriptif,0.10858,-0.44572,-0.00117,Pologne,populisme
+conditionnel,0.12471,0.25134,0.72888,Pologne,populisme
+descriptif,0.0956,-0.02916,0.32761,Brésil,complot
+conditionnel,0.10676,0.21038,0.61476,Brésil,complot
+descriptif,0.09336,-0.54872,-0.17913,Brésil,populisme
+conditionnel,0.10041,-0.04347,0.35458,Brésil,populisme
+descriptif,0.10454,-0.41754,-0.00821,Argentine,complot
+conditionnel,0.112,-0.19773,0.24449,Argentine,complot
+descriptif,0.10428,-0.40015,0.00704,Argentine,populisme
+conditionnel,0.10215,-0.00027,0.40296,Argentine,populisme
+descriptif,0.12211,-0.38342,0.09906,Italie,complot
+conditionnel,0.11606,0.5438,1.01062,Italie,complot
+descriptif,0.11952,-1.10309,-0.6209,Italie,populisme
+conditionnel,0.10772,-0.02064,0.39954,Italie,populisme
+descriptif,0.12292,-0.46139,0.00863,Grèce,complot
+conditionnel,0.11931,0.09417,0.53895,Grèce,complot
+descriptif,0.12929,-0.9741,-0.478,Grèce,populisme
+conditionnel,0.10262,0.03532,0.41394,Grèce,populisme
+descriptif,0.12368,-0.21973,0.26169,Espagne 2022,complot
+conditionnel,0.13148,0.31537,0.81833,Espagne 2022,complot
+descriptif,0.12288,-0.75387,-0.28642,Espagne 2022,populisme
+conditionnel,0.12748,0.07018,0.55301,Espagne 2022,populisme

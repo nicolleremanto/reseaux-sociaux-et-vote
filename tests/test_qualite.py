@@ -57,4 +57,4 @@ def test_citations(monkeypatch):
 
 def test_controler_tout(jeu):
     bilan = quality.controler_tout({**jeu, "citations": litterature.extraits().assign(trouve=True)})
-    assert len(bilan) == 22 and (bilan["statut"] != quality.ECHEC).all(), bilan[bilan["statut"] == quality.ECHEC]
+    assert len(bilan) == 24 and (bilan["statut"] != quality.ECHEC).all(), bilan[bilan["statut"] == quality.ECHEC]

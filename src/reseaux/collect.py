@@ -54,6 +54,11 @@ def enquetes() -> None:
             telecharger(f"{url}/files/{requests.utils.quote(nom)}/content", chemin)
 
 
+def replication() -> None:
+    for nom in [*config.FICHIERS_REPLICATION.values(), "df_south"]:
+        telecharger(f"{config.ZENODO.format(fiche=config.REPLICATION)}/files/{nom}.csv/content", config.RAW / "replication" / f"{nom}.csv")
+
+
 def articles() -> None:
     """Résumés PubMed et textes intégraux en accès libre : ils servent à vérifier les citations."""
     dossier = config.RAW / "articles"
@@ -99,6 +104,7 @@ def manifeste() -> None:
 def collecter() -> None:
     facebook()
     enquetes()
+    replication()
     for nom in config.FICHIERS_REDDIT:
         telecharger(f"{config.ZENODO.format(fiche=config.REDDIT)}/files/{nom}.csv/content",
                     config.RAW / "reddit" / f"{nom}.csv")

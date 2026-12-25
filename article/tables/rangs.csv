@@ -1,0 +1,17 @@
+pays,critere,rang_reseaux,en_tete,second
+France,complot,1,Réseaux sociaux,Partis politiques
+France,populisme,1,Réseaux sociaux,Scientifiques
+Espagne,complot,1,Réseaux sociaux,Police
+Espagne,populisme,1,Réseaux sociaux,Scientifiques
+Pologne,complot,2,Police,Réseaux sociaux
+Pologne,populisme,1,Réseaux sociaux,Médias traditionnels
+Brésil,complot,1,Réseaux sociaux,Police
+Brésil,populisme,3,Médias traditionnels,Scientifiques
+Argentine,complot,3,Médias traditionnels,Police
+Argentine,populisme,2,Scientifiques,Réseaux sociaux
+Italie,complot,1,Réseaux sociaux,Médias traditionnels
+Italie,populisme,1,Réseaux sociaux,Médias traditionnels
+Grèce,complot,2,Police,Réseaux sociaux
+Grèce,populisme,1,Réseaux sociaux,Scientifiques
+Espagne 2022,complot,1,Réseaux sociaux,Police
+Espagne 2022,populisme,1,Réseaux sociaux,Scientifiques

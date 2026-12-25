@@ -15,6 +15,8 @@ FACEBOOK = "https://raw.githubusercontent.com/chrishwiggins/facebook-deactivatio
 ZENODO = "https://zenodo.org/api/records/{fiche}"
 ENQUETES = {"France": 12706958, "Espagne": 12706315, "Pologne": 20560547, "Brésil": 20559913,
             "Argentine": 20557661}
+REPLICATION = 20772797          # Italie, Grèce, Espagne 2022 : voir docs/protocole.md, déposé avant l'analyse
+FICHIERS_REPLICATION = {"Italie": "ita", "Grèce": "grc", "Espagne 2022": "esp"}
 REDDIT = 16109520
 FICHIERS_REDDIT = ["pre_survey_anon", "post_surveys_anon", "discussions_anon"]
 VPARTY = "https://raw.githubusercontent.com/vdeminstitute/vdemdata/f4dd26922e658442524dfd954bf14f7ebe622d5d/data/vparty.RData"

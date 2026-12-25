@@ -85,11 +85,11 @@ def poids(enq: pd.DataFrame) -> dict:
     return _controle("poids de sondage", f"moyenne {m['mean'].min():.2f} à {m['mean'].max():.2f}, maximum {m['max'].max():.1f}", OK if bon else ECHEC)
 
 
-def memes_questions(enq: pd.DataFrame) -> dict:
+def memes_questions(enq: pd.DataFrame, nom: str = "les cinq pays") -> dict:
     """Si une question était inversée dans un pays, la confiance entre institutions n'irait plus ensemble."""
     r = {p: t[["Q15_111", "Q15_114", "Q15_115"]].corr().to_numpy()[0, 1:].min() for p, t in enq.groupby("pays")}
     pire = min(r, key=r.get)
-    return _controle("échelles de même sens dans les cinq pays", f"corrélation minimale {r[pire]:.2f} ({pire})", OK if r[pire] > 0.4 else ECHEC)
+    return _controle(f"échelles de même sens dans {nom}", f"corrélation minimale {r[pire]:.2f} ({pire})", OK if r[pire] > 0.4 else ECHEC)
 
 
 # --- Reddit ------------------------------------------------------------------------------------------
@@ -134,12 +134,13 @@ def citations(articles: tuple[str, dict] | None, versionnees: pd.DataFrame | Non
 
 
 def controler_tout(d: dict) -> pd.DataFrame:
-    fb, enq, part, avis, scr = (d[k] for k in ("facebook", "enquetes", "participants", "avis", "scrutins"))
+    fb, enq, rep, part, avis, scr = (d[k] for k in ("facebook", "enquetes", "replication", "participants", "avis", "scrutins"))
+    echelles = {**{c: (0, 10) for c in config.CONFIANCES}, "complot": (1, 5), "populisme": (1, 5), "age": (18, 110)}
     return pd.DataFrame([
         unicite(fb, ["id"], "des participants (Facebook)"), unicite(part, ["ParticipantID"], "des participants (Reddit)"),
         unicite(avis, ["id", "semaine", "sujet"], "des avis"), unicite(scr, ["code", "annee"], "des scrutins"),
         bornes(fb, {"minutes": (0, 1440), "conviction": (0, 100), "note_trump": (0, 10), "polar_affective": (-100, 100)}, "Facebook"),
-        bornes(enq, {**{c: (0, 10) for c in config.CONFIANCES}, "complot": (1, 5), "populisme": (1, 5), "age": (18, 110)}, "enquêtes"),
+        bornes(enq, echelles, "enquêtes"), bornes(rep, echelles, "réplication"), memes_questions(rep, "la réplication"),
         bornes(avis, {"moi": (1, 6), "autres": (1, 6)}, "Reddit"),
         bornes(scr, {"score": (0, 100), "internet": (0, 100), "voix": (50, 101)}, "pays"),
         manipulation(fb), equilibre(fb), reponses_manquantes(fb), quiz(fb), camps(fb), echantillon_penche(fb),

@@ -1,0 +1,33 @@
+critere,quantite,effet,es,bas,haut,pays
+complot,descriptif,0.53263,0.13528,0.28605,0.7871,France
+complot,conditionnel,1.49008,0.14496,1.21761,1.78353,France
+populisme,descriptif,-0.4744,0.13258,-0.75601,-0.24201,France
+populisme,conditionnel,0.73225,0.13433,0.44884,1.00716,France
+complot,descriptif,0.0896,0.15406,-0.20044,0.39329,Espagne
+complot,conditionnel,0.96622,0.18643,0.61749,1.34815,Espagne
+populisme,descriptif,-0.28213,0.13765,-0.58872,-0.0211,Espagne
+populisme,conditionnel,1.17478,0.13466,0.88891,1.39606,Espagne
+complot,descriptif,-0.2997,0.13373,-0.5477,-0.05214,Pologne
+complot,conditionnel,0.35162,0.1618,0.01829,0.6552,Pologne
+populisme,descriptif,-0.27227,0.13745,-0.52928,0.00091,Pologne
+populisme,conditionnel,0.68919,0.1657,0.36062,1.01198,Pologne
+complot,descriptif,0.14722,0.12986,-0.13005,0.40242,Brésil
+complot,conditionnel,0.5661,0.156,0.24547,0.81915,Brésil
+populisme,descriptif,-0.43135,0.11417,-0.63317,-0.19249,Brésil
+populisme,conditionnel,0.44684,0.12857,0.18964,0.67456,Brésil
+complot,descriptif,-0.28757,0.14235,-0.56769,-0.01658,Argentine
+complot,conditionnel,0.08648,0.17277,-0.2533,0.38813,Argentine
+populisme,descriptif,-0.25644,0.14217,-0.54071,0.02403,Argentine
+populisme,conditionnel,0.51936,0.1801,0.13181,0.85601,Argentine
+complot,descriptif,-0.21708,0.15234,-0.51294,0.11258,Italie
+complot,conditionnel,0.90011,0.14754,0.61003,1.18453,Italie
+populisme,descriptif,-0.93461,0.12653,-1.18668,-0.71468,Italie
+populisme,conditionnel,0.42065,0.12464,0.17949,0.65309,Italie
+complot,descriptif,-0.27588,0.13912,-0.54669,-0.02251,Grèce
+complot,conditionnel,0.37341,0.13745,0.09407,0.61577,Grèce
+populisme,descriptif,-0.80096,0.132,-1.05583,-0.55214,Grèce
+populisme,conditionnel,0.35751,0.10565,0.17493,0.5935,Grèce
+complot,descriptif,-0.05877,0.16617,-0.3384,0.30591,Espagne 2022
+complot,conditionnel,0.77394,0.20099,0.41821,1.15462,Espagne 2022
+populisme,descriptif,-0.5959,0.1449,-0.86099,-0.30616,Espagne 2022
+populisme,conditionnel,0.59342,0.17217,0.27307,0.9367,Espagne 2022

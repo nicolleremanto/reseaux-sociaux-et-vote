@@ -1,0 +1,8 @@
+hypothese,critere,quantite,sens,effet,es,bas,haut,p,echantillons_dans_le_sens,echantillons_contraires,echantillons,p_holm,verdict,borne_haute_90
+H1,populisme,conditionnel,1,0.23686,0.063,0.11337,0.36034,0.00017,3.0,0.0,3,0.00017,confirmée,
+H2,complot,conditionnel,1,0.5645,0.06954,0.42819,0.7008,0.0,3.0,0.0,3,0.0,confirmée,
+H3,populisme,descriptif,-1,-0.70261,0.07115,-0.84206,-0.56316,0.0,3.0,0.0,3,0.0,confirmée,
+H4,complot,écart à la moyenne des huit,1,0.93802,0.08436,0.77268,1.10335,0.0,3.0,0.0,3,0.0,confirmée,
+H5,populisme,écart à la moyenne des huit,1,0.75954,0.0766,0.6094,0.90968,0.0,3.0,0.0,3,0.0,confirmée,
+H6,complot,écart : Police,1,0.22745,0.11062,0.01063,0.44427,0.03978,,,3,,confirmée,0.40942
+H7,populisme,écart : Scientifiques,0,0.19802,0.10006,0.0019,0.39413,0.04782,,,3,,infirmée,0.36261

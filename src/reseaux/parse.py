@@ -87,6 +87,27 @@ def enquete(d: pd.DataFrame, pays: str) -> pd.DataFrame:
     return s
 
 
+def replication() -> pd.DataFrame:
+    """Italie, Grèce, Espagne 2022. Deux particularités absentes du codebook, à déclarer comme écarts au protocole :
+
+    * l'âge n'est pas en années : c'est le rang de l'âge saisi, propre à chaque fichier. On ajoute 17 (le plus jeune a
+      18 ans), ce qui ne change aucun lien ; quelques saisies atypiques y ont un rang faux. « tranche », fiable,
+      sert donc de contre-épreuve ;
+    * 99 au genre ou aux études n'est pas une réponse prévue : personne écartée, comme toute valeur hors échelle.
+    """
+    from . import confirmatoire
+
+    s = []
+    for pays, nom in config.FICHIERS_REPLICATION.items():
+        d = pd.read_csv(config.RAW / "replication" / f"{nom}.csv")
+        d = d.assign(age_yrs=d["age_yrs"] + 17, gender=d["gender"].where(d["gender"].isin([1, 2])), education=d["education"].where(d["education"].between(1, 5)))
+        t = confirmatoire.replication(d, pays)
+        # Même filtre, donc mêmes lignes : la tranche d'âge emprunte la colonne gauche-droite, qui n'exclut personne.
+        t["tranche"] = confirmatoire.replication(d.assign(lrscale=d["age_groups"].fillna(0)), pays)["droite"].astype(int)
+        s.append(t)
+    return pd.concat(s, ignore_index=True)
+
+
 # --- 3. Reddit -----------------------------------------------------------------------------------------
 def participants(avant: pd.DataFrame, fils: pd.DataFrame) -> pd.DataFrame:
     s = avant[["ParticipantID", "subreddit", "condition", "on_reddit", "age", "leftright", "polinterest",
@@ -160,6 +181,6 @@ def tout() -> dict[str, pd.DataFrame]:
         "facebook": tables_facebook(),
         "enquetes": pd.concat([enquete(pyreadstat.read_sav(config.RAW / "enquetes" / f"{p}.sav")[0], p)
                                for p in config.ENQUETES], ignore_index=True),
-        "participants": participants(avant, fils), "avis": avis(apres), "suivi": suivi(avant, apres),
+        "replication": replication(), "participants": participants(avant, fils), "avis": avis(apres), "suivi": suivi(avant, apres),
         "scrutins": scrutins(partis, lire("pays", "internet.csv")),
     }
